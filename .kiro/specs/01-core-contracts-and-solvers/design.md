@@ -113,6 +113,7 @@ class Verdict(str, Enum):
     MANUAL_CHECK = "MANUAL_CHECK"
     NA = "NA"
 
+
 class AegisMode(str, Enum):
     AIRGAPPED = "airgapped"
     CLOUD = "cloud"
@@ -133,8 +134,12 @@ All shared contracts inherit `FrozenModel` unless explicitly noted as mutable (n
 ```python
 class ProvenanceCitation(FrozenModel):
     source_type: Literal[
-        "pdf_text", "pdf_table", "ifc_bim",
-        "cwicr_db", "oem_catalog", "prequal_registry",
+        "pdf_text",
+        "pdf_table",
+        "ifc_bim",
+        "cwicr_db",
+        "oem_catalog",
+        "prequal_registry",
     ]
     doc_id: str
     page_no: int | None = None
@@ -198,6 +203,7 @@ class BimPropertyValue(FrozenModel):
     value: str | float | int | bool | None
     unit: str | None = None
 
+
 class BimElementSnapshot(FrozenModel):
     ifc_guid: str
     ifc_class: str
@@ -209,6 +215,7 @@ class BimElementSnapshot(FrozenModel):
     quantities: dict[str, float] = Field(default_factory=dict)
     revision_id: str
 
+
 class BimChangeType(str, Enum):
     ADDED = "ADDED"
     DELETED = "DELETED"
@@ -217,17 +224,21 @@ class BimChangeType(str, Enum):
     TYPE_CHANGED = "TYPE_CHANGED"
     CONTAINER_CHANGED = "CONTAINER_CHANGED"
 
+
 class BimDiffDelta(FrozenModel):
     ifc_guid: str
-    change_types: list[BimChangeType]          # one delta may carry multiple flags
-    property_changes: dict[str, tuple[Any, Any]] = Field(default_factory=dict)   # name -> (old, new)
-    quantity_changes: dict[str, tuple[float, float]] = Field(default_factory=dict)  # name -> (old, new)
+    change_types: list[BimChangeType]  # one delta may carry multiple flags
+    property_changes: dict[str, tuple[Any, Any]] = Field(default_factory=dict)  # name -> (old, new)
+    quantity_changes: dict[str, tuple[float, float]] = Field(
+        default_factory=dict
+    )  # name -> (old, new)
     old_ifc_class: str | None = None
     new_ifc_class: str | None = None
     old_container: str | None = None
     new_container: str | None = None
     revision_from: str
     revision_to: str
+
 
 class SpecRequirement(FrozenModel):
     requirement_id: str
@@ -236,14 +247,16 @@ class SpecRequirement(FrozenModel):
     operator: Literal[">=", "<=", "==", "range", "flag", "enum_in"]
     required_value: str | float | bool | list[str]
     unit: str | None = None
-    timestamp: datetime | None = None   # UTC-aware when present
+    timestamp: datetime | None = None  # UTC-aware when present
     citation: ProvenanceCitation
+
 
 class SubmittalClaim(FrozenModel):
     requirement_id: str
     claimed_value: str | float | bool | None
     unit: str | None = None
     citation: ProvenanceCitation
+
 
 class ClauseAuditResult(FrozenModel):
     requirement_id: str
@@ -253,6 +266,7 @@ class ClauseAuditResult(FrozenModel):
     unit_normalized: bool
     citations: list[ProvenanceCitation]
     rationale: str
+
 
 class ComplianceReport(FrozenModel):
     report_id: str
@@ -277,12 +291,16 @@ class QuoteLineItem(FrozenModel):
     unit_price: float | None = None
     extended_amount: float | None = None
     price_status: Literal[
-        "PRICED", "INCLUDED_ZERO", "BLANK_MISSING",
-        "FOOTNOTE_EXCLUDED", "AMBIGUOUS_TBD",
+        "PRICED",
+        "INCLUDED_ZERO",
+        "BLANK_MISSING",
+        "FOOTNOTE_EXCLUDED",
+        "AMBIGUOUS_TBD",
     ]
     footnote_text: str | None = None
     cwicr_id: str | None = None
     citation: ProvenanceCitation
+
 
 class PlugCostAdjustment(FrozenModel):
     line_id: str
@@ -290,6 +308,7 @@ class PlugCostAdjustment(FrozenModel):
     plug_amount_usd: float
     cwicr_id: str | None = None
     citation: ProvenanceCitation
+
 
 class CnpMessage(FrozenModel):
     round_no: int = Field(ge=1, le=2)
@@ -299,12 +318,14 @@ class CnpMessage(FrozenModel):
     payload: dict[str, Any]
     timestamp: datetime
 
+
 class CnpClarificationTrace(FrozenModel):
     line_id: str
     vendor_id: str
     messages: list[CnpMessage]
     terminated: bool
     termination_reason: Literal["ACCEPTED", "ROUND_LIMIT_REACHED", "VENDOR_REFUSED"]
+
 
 class VendorLeveledBid(FrozenModel):
     vendor_id: str
@@ -315,6 +336,7 @@ class VendorLeveledBid(FrozenModel):
     plug_cost_total_usd: float
     revision_adjustment_total_usd: float
     true_landed_cost_usd: float
+
 
 class BidLevelingReport(FrozenModel):
     report_id: str
@@ -335,6 +357,7 @@ class BomScheduleNode(FrozenModel):
     is_critical_path: bool
     supplier_lead_time_weeks_p50: float = Field(ge=0)
 
+
 class LeadTimeForecast(FrozenModel):
     node_id: str
     p50_weeks: float = Field(ge=0)
@@ -345,12 +368,14 @@ class LeadTimeForecast(FrozenModel):
     ld_exposure_usd: float = Field(ge=0)
     risk_drivers: list[str]
 
+
 class OemEquivalentMatch(FrozenModel):
     original_requirement_id: str
     candidate_oem_sku: str
     candidate_description: str
     match_confidence: float = Field(ge=0, le=1)
     citation: ProvenanceCitation
+
 
 class ScheduleRiskReport(FrozenModel):
     report_id: str
@@ -379,6 +404,7 @@ class VendorPrequalScorecard(FrozenModel):
     citations: list[ProvenanceCitation]
     verdict: Verdict
 
+
 class PrequalificationReport(FrozenModel):
     report_id: str
     package_id: str
@@ -398,12 +424,14 @@ class HcailGateDecision(FrozenModel):
     triggering_verdicts: list[Verdict]
     decided_at: datetime
 
+
 class AuditValidationReport(FrozenModel):
     report_id: str
     checks_performed: list[str]
     inconsistencies_found: list[str]
     is_valid: bool
     generated_at: datetime
+
 
 class ProcurementPipelineResult(FrozenModel):
     pipeline_id: str
@@ -417,6 +445,7 @@ class ProcurementPipelineResult(FrozenModel):
     provenance: list[ProvenanceCitation]
     telemetry: list[TelemetryRecord]
     completed_at: datetime
+
 
 class ArcherBenchmarkMetrics(FrozenModel):
     union_accuracy: float = Field(ge=0, le=1)
@@ -458,14 +487,14 @@ Tests construct `AegisSettings(_env_file=None, **overrides)` or pass an explicit
 
 ```python
 class AirGapViolationError(RuntimeError):
-    def __init__(self, destination: str, *, reason: str = "non-localhost destination blocked"):
-        ...
+    def __init__(self, destination: str, *, reason: str = "non-localhost destination blocked"): ...
 ```
 
 #### 2.3 `enforce_airgap_guard`
 
 ```python
 _ALLOWED_HOSTS = {"127.0.0.1", "localhost", "::1"}
+
 
 @contextmanager
 def enforce_airgap_guard(settings: AegisSettings) -> Iterator[None]:
@@ -476,6 +505,7 @@ def enforce_airgap_guard(settings: AegisSettings) -> Iterator[None]:
     Restores the original callables on exit, including on exception.
     """
     ...
+
 
 def is_allowed_destination(host: str) -> bool:
     """Normalizes host (strips brackets/scope id, lowercases) and checks
@@ -496,6 +526,7 @@ class ModelTierSelection(FrozenModel):
     backend: Literal["ollama", "gemini", "deterministic"]
     model_name: str | None
     keep_alive: str | None
+
 
 class ModelRouter:
     def __init__(self, settings: AegisSettings) -> None: ...
@@ -523,6 +554,7 @@ class ModelRouter:
 ```python
 def load_ifc(path: str | Path) -> ifcopenshell.file: ...
 
+
 def extract_snapshot(ifc_file, element, revision_id: str) -> BimElementSnapshot:
     """Reads GlobalId, is_a(), Name, containing storey/room (via
     ifcopenshell.util.element.get_container / get_pset), psets via
@@ -530,11 +562,15 @@ def extract_snapshot(ifc_file, element, revision_id: str) -> BimElementSnapshot:
     same API's quantity sets."""
     ...
 
+
 def extract_all_snapshots(ifc_file, revision_id: str) -> list[BimElementSnapshot]: ...
 
+
 def diff_revisions(
-    file_a_path: str | Path, file_b_path: str | Path,
-    revision_from: str, revision_to: str,
+    file_a_path: str | Path,
+    file_b_path: str | Path,
+    revision_from: str,
+    revision_to: str,
 ) -> list[BimDiffDelta]:
     """
     1. Attempt ifcdiff.IfcDiff(file_a_path, file_b_path,
@@ -574,10 +610,12 @@ def parse_pdf(path: str | Path, *, settings: AegisSettings) -> list[ProvenanceCi
     except DoclingUnavailableError:
         return _parse_with_pdfplumber(path)
 
+
 def _docling_artifacts_cached() -> bool:
     """Checks the local Docling/Hugging Face cache directory for the
     required model artifacts without making a network call."""
     ...
+
 
 def _parse_with_docling(path) -> list[ProvenanceCitation]: ...
 def _parse_with_pdfplumber(path) -> list[ProvenanceCitation]: ...
@@ -592,10 +630,12 @@ Both backends populate `doc_id` (derived from filename), `page_no`, `row_idx` (f
 ```python
 _AUTHORITY_RANK = {"RFI": 3, "ADDENDUM": 2, "BIM_REV_B": 1, "BASE_SPEC": 0}
 
+
 class PrecedenceResolution(FrozenModel):
     parameter: str
     winning_requirement: SpecRequirement
     superseded_requirements: list[SpecRequirement]
+
 
 def resolve_precedence(candidates: list[SpecRequirement]) -> PrecedenceResolution:
     """
@@ -620,18 +660,22 @@ Every input `SpecRequirement` ends up in exactly one of `winning_requirement` or
 ```python
 _UNIT_DIMENSIONS: dict[str, tuple[str, float]] = {
     # unit -> (dimension, factor to SI base unit)
-    "A": ("current", 1.0), "kA": ("current", 1_000.0),
-    "V": ("voltage", 1.0), "kV": ("voltage", 1_000.0),
+    "A": ("current", 1.0),
+    "kA": ("current", 1_000.0),
+    "V": ("voltage", 1.0),
+    "kV": ("voltage", 1_000.0),
     "kW": ("power", 1_000.0),
-    "Tons": ("cooling_capacity", 3.5168),   # refrigeration tons -> kW_th
-    "GPM": ("flow", 0.0630902),             # -> L/s
+    "Tons": ("cooling_capacity", 3.5168),  # refrigeration tons -> kW_th
+    "GPM": ("flow", 0.0630902),  # -> L/s
     "L/s": ("flow", 1.0),
 }
+
 
 def normalize(value: float, unit: str) -> tuple[float, str]:
     """Returns (value_in_dimension_base_unit, dimension). Raises
     UnsupportedUnitError for an unknown unit string."""
     ...
+
 
 def evaluate_clause(requirement: SpecRequirement, claim: SubmittalClaim) -> ClauseAuditResult:
     """
@@ -671,25 +715,30 @@ def evaluate_clause(requirement: SpecRequirement, claim: SubmittalClaim) -> Clau
 class CwicrRepository(Protocol):
     def lookup(self, cwicr_id: str) -> CwicrRate | None: ...
 
+
 class CwicrRate(FrozenModel):
     cwicr_id: str
     description: str
     unit: str
     unit_cost_usd: float = Field(ge=0)
 
+
 class SqliteCwicrRepository:
     """Backed by a temp SQLite file in tests; Spec 2 supplies the real catalog."""
+
     def __init__(self, db_path: str | Path) -> None: ...
     def lookup(self, cwicr_id: str) -> CwicrRate | None: ...
 
+
 _QUANTITY_UNIT_FACTORS = {
     ("ft", "m"): 0.3048,
-    ("Tons", "kW_th"): 3.5168,   # documented convention: refrigeration ton -> kW thermal
+    ("Tons", "kW_th"): 3.5168,  # documented convention: refrigeration ton -> kW thermal
 }
 
-def classify_price_status(raw_cell: RawVendorCell) -> Literal[
-    "PRICED", "INCLUDED_ZERO", "BLANK_MISSING", "FOOTNOTE_EXCLUDED", "AMBIGUOUS_TBD"
-]:
+
+def classify_price_status(
+    raw_cell: RawVendorCell,
+) -> Literal["PRICED", "INCLUDED_ZERO", "BLANK_MISSING", "FOOTNOTE_EXCLUDED", "AMBIGUOUS_TBD"]:
     """RawVendorCell carries: value_text, explicit_zero_included: bool,
     footnote_text: str | None. Mapping:
       - blank/None value_text -> BLANK_MISSING
@@ -700,13 +749,17 @@ def classify_price_status(raw_cell: RawVendorCell) -> Literal[
     """
     ...
 
+
 def convert_quantity(value: float, from_unit: str, to_unit: str) -> float:
     """Looks up (from_unit, to_unit) or its inverse in _QUANTITY_UNIT_FACTORS;
     raises IncompatibleUnitError if the pair is not a documented conversion."""
     ...
 
+
 def reconcile_revision_quantity(
-    quoted_quantity: float, revised_quantity: float, unit_price: float,
+    quoted_quantity: float,
+    revised_quantity: float,
+    unit_price: float,
 ) -> RevisionAdjustment:
     """
     additional_quantity = max(0, revised_quantity - quoted_quantity)
@@ -718,16 +771,17 @@ def reconcile_revision_quantity(
     """
     ...
 
+
 def compute_true_landed_cost(
     base_quoted_total_usd: float,
     plug_adjustments: list[PlugCostAdjustment],
     revision_adjustments: list[RevisionAdjustment],
 ) -> LandedCostBreakdown:
     """true_landed_cost_usd = base_quoted_total_usd
-         + sum(a.plug_amount_usd for a in plug_adjustments)
-         + sum(r.additional_cost_usd for r in revision_adjustments)
-       All three components remain separately accessible on the
-       LandedCostBreakdown result."""
+      + sum(a.plug_amount_usd for a in plug_adjustments)
+      + sum(r.additional_cost_usd for r in revision_adjustments)
+    All three components remain separately accessible on the
+    LandedCostBreakdown result."""
     ...
 ```
 
@@ -738,6 +792,7 @@ def compute_true_landed_cost(
 ```python
 SEED = 42
 TRIALS = 5000
+
 
 class RiskDistribution(FrozenModel):
     node_id: str
@@ -751,6 +806,7 @@ class RiskDistribution(FrozenModel):
     def _ordered(self) -> "RiskDistribution":
         # low <= mode <= high
         ...
+
 
 def simulate(
     nodes: list[BomScheduleNode],
@@ -782,15 +838,23 @@ def simulate(
 
 ```python
 _WEIGHTS = {
-    "license": 0.20, "osha": 0.15, "emr": 0.25,
-    "bonding": 0.15, "schedule_variance": 0.25,
+    "license": 0.20,
+    "osha": 0.15,
+    "emr": 0.25,
+    "bonding": 0.15,
+    "schedule_variance": 0.25,
 }
 
+
 def classify_emr(emr: float | None) -> Literal["PASS_BAND", "FLAG_BAND", "FAIL_BAND", "MISSING"]:
-    if emr is None: return "MISSING"
-    if emr <= 1.0: return "PASS_BAND"
-    if emr <= 1.25: return "FLAG_BAND"
+    if emr is None:
+        return "MISSING"
+    if emr <= 1.0:
+        return "PASS_BAND"
+    if emr <= 1.25:
+        return "FLAG_BAND"
     return "FAIL_BAND"
+
 
 def score_vendor(evidence: VendorEvidenceInput) -> VendorPrequalScorecard:
     """

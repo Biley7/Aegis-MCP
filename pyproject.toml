@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aegis_procure"
+version = "0.1.0"
+description = "AEGIS-PROCURE MCP: deterministic procurement compliance and verification"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "pydantic-settings",
+    "z3-solver",
+    "numpy",
+    "ifcopenshell",
+    "docling",
+    "pdfplumber",
+    "httpx",
+    "mcp",
+    "fastmcp",
+    "fastapi",
+    "uvicorn",
+    "reportlab",
+    "pytest",
+    "pytest-asyncio",
+]
+
+[dependency-groups]
+dev = [
+    "ruff",
+    "hypothesis",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aegis_procure"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "SIM", "RUF"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+pythonpath = ["src"]

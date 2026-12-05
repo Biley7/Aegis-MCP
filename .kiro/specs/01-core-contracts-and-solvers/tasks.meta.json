@@ -11,6 +11,11 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454259315
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796454773769
       }
     ],
     "2.1 Implement `Verdict`, `AegisMode`, `FrozenModel` base, `ProvenanceCitation`, `TelemetryRecord`, `ContextTuple` in `src/aegis_procure/contracts.py`": [
@@ -18,6 +23,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454249745
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796454781173
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796454854512
       }
     ],
     "2.2 Write contract tests for frozen/forbid-extra behavior, JSON round-trip, and non-negative field validation for the models above in `tests/test_contracts.py`": [
@@ -25,6 +40,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454249771
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796454862962
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796454947717
       }
     ],
     "3.1 Implement `BimPropertyValue`, `BimElementSnapshot`, `BimChangeType`, `BimDiffDelta`, `SpecRequirement`, `SubmittalClaim`, `ClauseAuditResult`, `ComplianceReport` in `contracts.py`": [
@@ -32,6 +57,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454249802
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796454864213
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455040222
       }
     ],
     "3.2 Extend `tests/test_contracts.py` with structural/round-trip tests for the BIM and compliance models": [
@@ -39,6 +74,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454249828
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455048422
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455124751
       }
     ],
     "4.1 Implement `QuoteLineItem`, `PlugCostAdjustment`, `CnpMessage`, `CnpClarificationTrace`, `VendorLeveledBid`, `BidLevelingReport` in `contracts.py`": [
@@ -46,6 +91,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454249850
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455132539
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455219919
       }
     ],
     "4.2 Extend `tests/test_contracts.py` with structural/round-trip tests for these models, including explicit `price_status` and `message_type` literal coverage": [
@@ -53,6 +108,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454249872
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455229959
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455330596
       }
     ],
     "5.1 Implement `BomScheduleNode`, `LeadTimeForecast`, `OemEquivalentMatch`, `ScheduleRiskReport` in `contracts.py`": [
@@ -60,6 +125,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454249895
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455337736
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455403443
       }
     ],
     "5.2 Implement `VendorPrequalScorecard`, `PrequalificationReport` in `contracts.py`": [
@@ -67,6 +142,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454249933
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455410359
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455479369
       }
     ],
     "5.3 Implement `HcailGateDecision`, `AuditValidationReport`, `ProcurementPipelineResult`, `ArcherBenchmarkMetrics` in `contracts.py`": [
@@ -74,6 +159,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454249954
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455510511
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455590834
       }
     ],
     "5.4 Write the Contract Compatibility Gate integration test: construct one instance of each of `ComplianceReport`, `BidLevelingReport`, `ScheduleRiskReport`, `PrequalificationReport`, `AuditValidationReport`, `HcailGateDecision`, and assemble a `ProcurementPipelineResult` without any adapter layer": [
@@ -81,6 +176,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454249980
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455598328
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455698308
       }
     ],
     "5.5 Checkpoint: run `uv run pytest tests/test_contracts.py -q` and confirm `contracts.py` is complete and internally consistent before starting configuration and solver work": [
@@ -88,6 +193,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250003
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455705724
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455808393
       }
     ],
     "6.1 Implement `AegisSettings` in `src/aegis_procure/config.py` using `pydantic-settings`, with documented defaults, redacted `__repr__`/`__str__`, and construction from an explicit mapping for tests": [
@@ -95,6 +210,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250026
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455816572
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456152555
       }
     ],
     "6.2 Write `tests/test_airgap_guard.py` setup fixtures and settings-construction tests (defaults, overrides, no real env mutation)": [
@@ -102,6 +227,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250049
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456343530
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456480160
       }
     ],
     "7.1 Implement `AirGapViolationError` and `is_allowed_destination` in `config.py`": [
@@ -109,6 +244,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250072
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456163615
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456334439
       }
     ],
     "7.2 Implement `enforce_airgap_guard` context manager patching `socket.socket.connect`, `httpx.HTTPTransport.handle_request`, and `httpx.AsyncHTTPTransport.handle_async_request`, including DNS-resolution-based blocking and full restoration on exit": [
@@ -116,6 +261,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250102
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456574444
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457080540
       }
     ],
     "7.3 Write mock-based tests in `tests/test_airgap_guard.py` covering blocked/allowed sync socket, blocked/allowed httpx sync, blocked/allowed httpx async, restoration after exit, and strict-mode-disabled passthrough": [
@@ -123,6 +278,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250130
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457108989
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457227232
       }
     ],
     "7.7 Checkpoint: run `uv run pytest tests/test_airgap_guard.py -q` and confirm no real outbound network call occurred during the run": [
@@ -130,6 +295,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250162
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457351664
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457450794
       }
     ],
     "8.1 Implement `ModelTierSelection` and `ModelRouter` (`route`, `load`, `currently_loaded_ollama_model`) in `config.py`, raising `AirGapViolationError` on disallowed cloud selection": [
@@ -137,6 +312,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250188
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457352400
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457452008
       }
     ],
     "8.2 Write unit tests for routing decisions across `airgapped`/`cloud`/`hybrid_pareto` modes and tiers, and for sequential load/unload bookkeeping": [
@@ -144,6 +329,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250220
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457461475
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457553192
       }
     ],
     "8.5 Verify no module under `solvers/` imports an LLM SDK (static check as part of the test suite, e.g. an import-scan test)": [
@@ -151,6 +346,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250241
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457561859
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457726982
       }
     ],
     "9.1 Implement `load_ifc`, `extract_snapshot`, `extract_all_snapshots` in `src/aegis_procure/ingestion/ifc_bridge.py` using IfcOpenShell, populating `BimElementSnapshot`": [
@@ -158,6 +363,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250268
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455818044
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456151094
       }
     ],
     "9.2 Implement `diff_revisions`: runtime-introspected `IfcDiff` attempt plus independent deterministic `get_psets()`-based comparison, unioned into `BimDiffDelta` records": [
@@ -165,6 +380,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250292
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456164619
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456333496
       }
     ],
     "9.3 Write `tests/test_ingestion.py` fixtures that programmatically generate two small temporary IFC4 models (Revision A: 2 switchgear assemblies at 65kA SCCR; Revision B: 3 assemblies at 100kA SCCR) via `ifcopenshell.api`": [
@@ -172,6 +397,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250319
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456344548
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456478395
       }
     ],
     "9.4 Write IFC ingestion tests: correct GUID extraction, added/deleted element handling, property-set change detection, quantity change detection, and exact GUID provenance on the regression fixture": [
@@ -179,6 +414,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250351
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456575564
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457081681
       }
     ],
     "9.5 Write a test forcing the `IfcDiff` attempt to fail/be unsupported and confirming the independent comparison still detects all changes": [
@@ -186,6 +431,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250373
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457107869
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457225925
       }
     ],
     "10.1 Implement `_docling_artifacts_cached`, `_parse_with_docling`, `_parse_with_pdfplumber`, and `parse_pdf` in `src/aegis_procure/ingestion/docling_parser.py`": [
@@ -193,6 +448,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250394
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455819262
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456153473
       }
     ],
     "10.2 Write a `tests/test_ingestion.py` fixture generating a temporary PDF via ReportLab containing a small table with identifiable cells across at least one page": [
@@ -200,6 +465,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250413
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456489761
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456564624
       }
     ],
     "10.3 Write PDF ingestion tests: correct doc_id/page_no/row_idx/bbox extraction via `pdfplumber`, deterministic fallback when Docling artifacts are absent, and no network call attempted under strict air-gap mode (mock-verified)": [
@@ -207,6 +482,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250436
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457253025
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457342822
       }
     ],
     "11.1 Implement `_AUTHORITY_RANK`, `PrecedenceResolution`, and `resolve_precedence` in `src/aegis_procure/solvers/precedence_graph.py`": [
@@ -214,6 +499,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250461
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457735444
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457921624
       }
     ],
     "11.2 Write the named regression test: Base Spec SCCR>=65kA vs RFI #104 SCCR>=100kA resolves to RFI #104 with Base Spec citation retained as superseded": [
@@ -221,6 +516,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250489
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457936991
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458128773
       }
     ],
     "12.1 Implement `_UNIT_DIMENSIONS` and `normalize` in `src/aegis_procure/solvers/compliance_z3.py`": [
@@ -228,6 +533,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250519
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457736499
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457922712
       }
     ],
     "12.2 Implement `evaluate_clause` covering `>=`/`<=`/`==`/range, flag, enum_in, missing/ambiguous/NA handling, and Z3-backed numeric constraint checking": [
@@ -235,6 +550,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250546
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457937028
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458130059
       }
     ],
     "12.3 Write the named regression tests: 65kA vs required 100kA -> FAIL; Aluminum vs required Copper -> FAIL; missing property -> ALERT; \"TBD\" -> MANUAL_CHECK; valid satisfaction -> PASS; not-applicable -> NA": [
@@ -242,6 +567,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250570
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458143673
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458238957
       }
     ],
     "13.1 Implement `CwicrRate`, `CwicrRepository` protocol, `SqliteCwicrRepository`, `_QUANTITY_UNIT_FACTORS`, `classify_price_status`, `convert_quantity` in `src/aegis_procure/solvers/bid_accounting.py`": [
@@ -249,6 +584,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250592
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457738008
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457924199
       }
     ],
     "13.2 Implement `reconcile_revision_quantity`, `LandedCostBreakdown`, `compute_true_landed_cost`": [
@@ -256,6 +601,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250615
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457937295
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458127159
       }
     ],
     "13.3 Write temp-SQLite fixture-backed tests for `SqliteCwicrRepository` lookups preserving exact `cwicr_id`": [
@@ -263,6 +618,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250644
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458249155
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458419129
       }
     ],
     "13.4 Write the named pricing-table regression test: explicit `$0.00` included vs blank vs footnote-excluded vs `TBD` vs explicit numeric price, each classified correctly, with `AMBIGUOUS_TBD` mapped to `MANUAL_CHECK` at the report layer": [
@@ -270,6 +635,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250669
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458428009
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458527446
       }
     ],
     "13.5 Write the named revision reconciliation regression test: quoted quantity 2, revised quantity 3, unit price $10,000 -> additional cost $10,000, no double counting": [
@@ -277,6 +652,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250700
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458535682
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458634338
       }
     ],
     "14.1 Implement `RiskDistribution` (with ordering validator) and the fixed `SEED`/`TRIALS` constants in `src/aegis_procure/solvers/schedule_mc.py`": [
@@ -284,6 +669,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250730
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457739156
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457925617
       }
     ],
     "14.2 Implement `simulate`: sampling, dependency-scoped delay propagation, percentile calculation, slip probability, LD exposure, and traced risk drivers": [
@@ -291,6 +686,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250757
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457938327
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458131516
       }
     ],
     "14.3 Write tests confirming exactly 5000 trials are executed and seed=42 is used": [
@@ -298,6 +703,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250835
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458248334
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458418064
       }
     ],
     "15.1 Implement `_WEIGHTS`, `classify_emr`, and `score_vendor` in `src/aegis_procure/solvers/prequal_scorer.py`, including re-normalized weighting over available evidence and explicit missing-evidence handling": [
@@ -305,6 +720,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250861
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457740260
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457926821
       }
     ],
     "15.2 Write EMR boundary regression tests at exactly 1.0 and 1.25": [
@@ -312,6 +737,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250883
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457939355
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458132322
       }
     ],
     "16.1 Run `uv run pytest tests/ -q` for the full suite and record passed/failed/skipped counts": [
@@ -319,6 +754,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250908
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458644548
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458681670
       }
     ],
     "16.2 Run `uv run ruff check .` and `uv run ruff format --check .`, fixing real issues rather than suppressing rules": [
@@ -326,6 +771,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250927
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458701036
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458866188
       }
     ],
     "16.3 Audit `contracts.py`, `config.py`, `ingestion/`, and `solvers/` against this design's public interfaces and confirm no Spec 2/3 functionality (specialists, FastMCP server, FastAPI, UI, datasets, benchmark) was implemented": [
@@ -333,6 +788,16 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250951
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458702616
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458867205
       }
     ],
     "16.4 Document final contract/public-interface summary and any environmental blockers encountered during `uv sync`/test execution": [
@@ -340,6 +805,121 @@
         "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
         "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
         "timestamp": 1796454250974
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458875822
+      },
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796459011219
+      }
+    ],
+    "2. Core contracts: enums, base model, and simple shared models": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796454947750
+      }
+    ],
+    "3. Core contracts: BIM and compliance models": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455124773
+      }
+    ],
+    "4. Core contracts: bid leveling and CNP models": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455330617
+      }
+    ],
+    "5. Core contracts: schedule, prequal, governance, and pipeline models": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796455808418
+      }
+    ],
+    "6. Configuration: `AegisSettings`": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796456480184
+      }
+    ],
+    "9. IFC ingestion": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457225952
+      }
+    ],
+    "10. PDF ingestion": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457342854
+      }
+    ],
+    "7. Configuration: air-gap guard": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457450822
+      }
+    ],
+    "8. Configuration: `ModelRouter`": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796457727016
+      }
+    ],
+    "11. Precedence resolver solver": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458128797
+      }
+    ],
+    "15. Vendor prequalification scorer": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458132360
+      }
+    ],
+    "12. Compliance Z3 solver": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458238994
+      }
+    ],
+    "14. Schedule Monte Carlo solver": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458418105
+      }
+    ],
+    "13. Bid accounting solver": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796458634372
+      }
+    ],
+    "16. Final quality gates and scope audit": [
+      {
+        "executionId": "61ae6b8d-7e7e-4340-bcda-6209cbd540bd",
+        "chatSessionId": "sess_aceaf026-0b01-4327-aad3-47f66181fc86",
+        "timestamp": 1796459011242
       }
     ]
   }
