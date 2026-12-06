@@ -1,0 +1,27 @@
+# Secrets and local configuration: never enter the build context.
+.env
+.env.*
+!.env.example
+
+# Environments and caches
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.hypothesis
+
+# VCS and tooling
+.git
+.gitignore
+.kiro
+
+# Run database (created at runtime in a volume)
+data/aegis_runs.sqlite*
+**/__pycache__
+
+# Not needed in the API image
+tests
+ui

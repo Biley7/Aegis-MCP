@@ -1,0 +1,2443 @@
+{
+  "benchmark_notice": "Synthetic fixtures and modeled costs are not real-world measurements. Modeled cost is an assumption from benchmarks/modeled_assumptions.json, not a Gemini API charge.",
+  "execution_backend": "deterministic_test",
+  "generated_at": "2026-12-06T11:10:52Z",
+  "hardware_info": {
+    "cpu_count": 10,
+    "machine": "arm64",
+    "memory_bytes": 17179869184,
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "python": "3.12.14"
+  },
+  "metrics": [
+    {
+      "metrics": {
+        "avg_cost_usd": 0.0,
+        "avg_latency_ms": 800.0,
+        "hallucination_rate": 0.0,
+        "union_accuracy": 0.2932692307692308
+      },
+      "package_id": "aggregate",
+      "profile_id": "naive_single_prompt"
+    },
+    {
+      "metrics": {
+        "avg_cost_usd": 0.0,
+        "avg_latency_ms": 800.0,
+        "hallucination_rate": 0.0,
+        "union_accuracy": 0.2926829268292683
+      },
+      "package_id": "package_a_switchgear",
+      "profile_id": "naive_single_prompt"
+    },
+    {
+      "metrics": {
+        "avg_cost_usd": 0.0,
+        "avg_latency_ms": 800.0,
+        "hallucination_rate": 0.0,
+        "union_accuracy": 0.29411764705882354
+      },
+      "package_id": "package_b_chiller_ood",
+      "profile_id": "naive_single_prompt"
+    },
+    {
+      "metrics": {
+        "avg_cost_usd": 0.0,
+        "avg_latency_ms": 157500.0,
+        "hallucination_rate": 0.0,
+        "union_accuracy": 1.0
+      },
+      "package_id": "aggregate",
+      "profile_id": "aegis_airgapped_local"
+    },
+    {
+      "metrics": {
+        "avg_cost_usd": 0.0,
+        "avg_latency_ms": 157500.0,
+        "hallucination_rate": 0.0,
+        "union_accuracy": 1.0
+      },
+      "package_id": "package_a_switchgear",
+      "profile_id": "aegis_airgapped_local"
+    },
+    {
+      "metrics": {
+        "avg_cost_usd": 0.0,
+        "avg_latency_ms": 157500.0,
+        "hallucination_rate": 0.0,
+        "union_accuracy": 1.0
+      },
+      "package_id": "package_b_chiller_ood",
+      "profile_id": "aegis_airgapped_local"
+    },
+    {
+      "metrics": {
+        "avg_cost_usd": 0.0637,
+        "avg_latency_ms": 33500.0,
+        "hallucination_rate": 0.0,
+        "union_accuracy": 1.0
+      },
+      "package_id": "aggregate",
+      "profile_id": "aegis_cloud_frontier"
+    },
+    {
+      "metrics": {
+        "avg_cost_usd": 0.0637,
+        "avg_latency_ms": 33500.0,
+        "hallucination_rate": 0.0,
+        "union_accuracy": 1.0
+      },
+      "package_id": "package_a_switchgear",
+      "profile_id": "aegis_cloud_frontier"
+    },
+    {
+      "metrics": {
+        "avg_cost_usd": 0.0637,
+        "avg_latency_ms": 33500.0,
+        "hallucination_rate": 0.0,
+        "union_accuracy": 1.0
+      },
+      "package_id": "package_b_chiller_ood",
+      "profile_id": "aegis_cloud_frontier"
+    },
+    {
+      "metrics": {
+        "avg_cost_usd": 0.02,
+        "avg_latency_ms": 167500.0,
+        "hallucination_rate": 0.0,
+        "union_accuracy": 1.0
+      },
+      "package_id": "aggregate",
+      "profile_id": "aegis_hybrid_pareto"
+    },
+    {
+      "metrics": {
+        "avg_cost_usd": 0.02,
+        "avg_latency_ms": 167500.0,
+        "hallucination_rate": 0.0,
+        "union_accuracy": 1.0
+      },
+      "package_id": "package_a_switchgear",
+      "profile_id": "aegis_hybrid_pareto"
+    },
+    {
+      "metrics": {
+        "avg_cost_usd": 0.02,
+        "avg_latency_ms": 167500.0,
+        "hallucination_rate": 0.0,
+        "union_accuracy": 1.0
+      },
+      "package_id": "package_b_chiller_ood",
+      "profile_id": "aegis_hybrid_pareto"
+    }
+  ],
+  "packages": [
+    "package_a_switchgear",
+    "package_b_chiller_ood"
+  ],
+  "pareto_frontier": {
+    "aggregate": {
+      "dominated": {
+        "aegis_hybrid_pareto": [
+          "aegis_airgapped_local"
+        ]
+      },
+      "excluded": {},
+      "optimal": [
+        "aegis_airgapped_local",
+        "aegis_cloud_frontier",
+        "naive_single_prompt"
+      ]
+    },
+    "per_package": {
+      "package_a_switchgear": {
+        "dominated": {
+          "aegis_hybrid_pareto": [
+            "aegis_airgapped_local"
+          ]
+        },
+        "excluded": {},
+        "optimal": [
+          "aegis_airgapped_local",
+          "aegis_cloud_frontier",
+          "naive_single_prompt"
+        ]
+      },
+      "package_b_chiller_ood": {
+        "dominated": {
+          "aegis_hybrid_pareto": [
+            "aegis_airgapped_local"
+          ]
+        },
+        "excluded": {},
+        "optimal": [
+          "aegis_airgapped_local",
+          "aegis_cloud_frontier",
+          "naive_single_prompt"
+        ]
+      }
+    }
+  },
+  "profiles": [
+    {
+      "aggregate": {
+        "cost_status": "zero_local",
+        "hallucination": {
+          "count": 0,
+          "inconsistencies": 0,
+          "measurement": "not_applicable_deterministic_baseline",
+          "rate": 0.0,
+          "rate_basis": "not_applicable_deterministic_baseline",
+          "total_citations": 0,
+          "verified_citations": 0
+        },
+        "metrics": {
+          "avg_cost_usd": 0.0,
+          "avg_latency_ms": 800.0,
+          "hallucination_rate": 0.0,
+          "union_accuracy": 0.2932692307692308
+        },
+        "per_dimension_breakdown": {
+          "denominator": 208,
+          "macro_accuracy": 0.14474159146841675,
+          "micro_accuracy": 0.2932692307692308,
+          "numerator": 61,
+          "per_dimension": {
+            "bid": {
+              "accuracy": 0.3652173913043478,
+              "denominator": 115,
+              "numerator": 42,
+              "vacuous": false
+            },
+            "compliance": {
+              "accuracy": 0.3584905660377358,
+              "denominator": 53,
+              "numerator": 19,
+              "vacuous": false
+            },
+            "governance": {
+              "accuracy": 0.0,
+              "denominator": 22,
+              "numerator": 0,
+              "vacuous": false
+            },
+            "prequal": {
+              "accuracy": 0.0,
+              "denominator": 7,
+              "numerator": 0,
+              "vacuous": false
+            },
+            "schedule": {
+              "accuracy": 0.0,
+              "denominator": 11,
+              "numerator": 0,
+              "vacuous": false
+            }
+          },
+          "vacuous": false
+        },
+        "verdict_calibration": {
+          "per_verdict": {
+            "ALERT": {
+              "fn": 2,
+              "fp": 0,
+              "precision": null,
+              "precision_reason": "no predicted ALERT verdicts (TP + FP = 0)",
+              "recall": 0.0,
+              "recall_reason": null,
+              "tp": 0
+            },
+            "FAIL": {
+              "fn": 3,
+              "fp": 1,
+              "precision": 0.5,
+              "precision_reason": null,
+              "recall": 0.25,
+              "recall_reason": null,
+              "tp": 1
+            },
+            "MANUAL_CHECK": {
+              "fn": 1,
+              "fp": 0,
+              "precision": null,
+              "precision_reason": "no predicted MANUAL_CHECK verdicts (TP + FP = 0)",
+              "recall": 0.0,
+              "recall_reason": null,
+              "tp": 0
+            }
+          },
+          "total_gold": 53,
+          "total_predicted": 27,
+          "verdict_distribution": {
+            "ALERT": 0,
+            "FAIL": 2,
+            "MANUAL_CHECK": 0,
+            "NA": 0,
+            "PASS": 25
+          }
+        }
+      },
+      "cost_basis": "modeled",
+      "cost_status": "zero_local",
+      "description": "Single unguided prompt (live) or documented deterministic text baseline.",
+      "execution_backend": "deterministic_test",
+      "latency_basis": "modeled",
+      "models": {
+        "inference": "deterministic_fixture"
+      },
+      "per_package": {
+        "package_a_switchgear": {
+          "cost_status": "zero_local",
+          "hallucination": {
+            "count": 0,
+            "inconsistencies": 0,
+            "measurement": "not_applicable_deterministic_baseline",
+            "rate": 0.0,
+            "rate_basis": "not_applicable_deterministic_baseline",
+            "total_citations": 0,
+            "verified_citations": 0
+          },
+          "metrics": {
+            "avg_cost_usd": 0.0,
+            "avg_latency_ms": 800.0,
+            "hallucination_rate": 0.0,
+            "union_accuracy": 0.2926829268292683
+          },
+          "per_dimension_breakdown": {
+            "denominator": 123,
+            "macro_accuracy": 0.13295019157088123,
+            "micro_accuracy": 0.2926829268292683,
+            "numerator": 36,
+            "per_dimension": {
+              "bid": {
+                "accuracy": 0.3888888888888889,
+                "denominator": 72,
+                "matched": [
+                  "landed::VEND-APEX-001",
+                  "landed::VEND-MERIDIAN-003",
+                  "line::VEND-APEX-001::A-01",
+                  "line::VEND-APEX-001::A-02",
+                  "line::VEND-APEX-001::A-03",
+                  "line::VEND-APEX-001::A-04",
+                  "line::VEND-APEX-001::A-05",
+                  "line::VEND-APEX-001::A-06",
+                  "line::VEND-APEX-001::A-07",
+                  "line::VEND-APEX-001::A-08",
+                  "line::VEND-MERIDIAN-003::A-01",
+                  "line::VEND-MERIDIAN-003::A-02",
+                  "line::VEND-MERIDIAN-003::A-03",
+                  "line::VEND-MERIDIAN-003::A-04",
+                  "line::VEND-MERIDIAN-003::A-05",
+                  "line::VEND-MERIDIAN-003::A-06",
+                  "line::VEND-MERIDIAN-003::A-07",
+                  "line::VEND-MERIDIAN-003::A-08",
+                  "line::VEND-NEXUS-004::A-01",
+                  "line::VEND-NEXUS-004::A-03",
+                  "line::VEND-NEXUS-004::A-04",
+                  "line::VEND-NEXUS-004::A-05",
+                  "line::VEND-NEXUS-004::A-06",
+                  "line::VEND-NEXUS-004::A-07",
+                  "line::VEND-NEXUS-004::A-08",
+                  "line::VEND-VOLTCORE-002::A-01",
+                  "line::VEND-VOLTCORE-002::A-02",
+                  "line::VEND-VOLTCORE-002::A-08"
+                ],
+                "mismatched": [
+                  "landed::VEND-NEXUS-004",
+                  "landed::VEND-VOLTCORE-002",
+                  "line::VEND-VOLTCORE-002::A-03"
+                ],
+                "missing": [
+                  "line::VEND-NEXUS-004::A-02",
+                  "line::VEND-VOLTCORE-002::A-04",
+                  "line::VEND-VOLTCORE-002::A-05",
+                  "line::VEND-VOLTCORE-002::A-06",
+                  "line::VEND-VOLTCORE-002::A-07",
+                  "plug::VEND-VOLTCORE-002::A-04",
+                  "plug::VEND-VOLTCORE-002::A-05",
+                  "plug::VEND-VOLTCORE-002::A-06",
+                  "plug::VEND-VOLTCORE-002::A-07",
+                  "qty::VEND-APEX-001::A-01",
+                  "qty::VEND-APEX-001::A-02",
+                  "qty::VEND-APEX-001::A-03",
+                  "qty::VEND-APEX-001::A-04",
+                  "qty::VEND-APEX-001::A-05",
+                  "qty::VEND-APEX-001::A-06",
+                  "qty::VEND-APEX-001::A-07",
+                  "qty::VEND-APEX-001::A-08",
+                  "qty::VEND-MERIDIAN-003::A-01",
+                  "qty::VEND-MERIDIAN-003::A-02",
+                  "qty::VEND-MERIDIAN-003::A-03",
+                  "qty::VEND-MERIDIAN-003::A-04",
+                  "qty::VEND-MERIDIAN-003::A-05",
+                  "qty::VEND-MERIDIAN-003::A-06",
+                  "qty::VEND-MERIDIAN-003::A-07",
+                  "qty::VEND-MERIDIAN-003::A-08",
+                  "qty::VEND-NEXUS-004::A-01",
+                  "qty::VEND-NEXUS-004::A-02",
+                  "qty::VEND-NEXUS-004::A-03",
+                  "qty::VEND-NEXUS-004::A-04",
+                  "qty::VEND-NEXUS-004::A-05",
+                  "qty::VEND-NEXUS-004::A-06",
+                  "qty::VEND-NEXUS-004::A-07",
+                  "qty::VEND-NEXUS-004::A-08",
+                  "qty::VEND-VOLTCORE-002::A-01",
+                  "qty::VEND-VOLTCORE-002::A-02",
+                  "qty::VEND-VOLTCORE-002::A-03",
+                  "qty::VEND-VOLTCORE-002::A-04",
+                  "qty::VEND-VOLTCORE-002::A-05",
+                  "qty::VEND-VOLTCORE-002::A-06",
+                  "qty::VEND-VOLTCORE-002::A-07",
+                  "qty::VEND-VOLTCORE-002::A-08"
+                ],
+                "numerator": 28,
+                "spurious": [],
+                "vacuous": false
+              },
+              "compliance": {
+                "accuracy": 0.27586206896551724,
+                "denominator": 29,
+                "matched": [
+                  "VEND-APEX-001::26-2413-2.2.A",
+                  "VEND-APEX-001::26-2413-2.3.A",
+                  "VEND-MERIDIAN-003::26-2413-2.2.A",
+                  "VEND-MERIDIAN-003::26-2413-2.3.A",
+                  "VEND-NEXUS-004::26-2413-2.2.A",
+                  "VEND-NEXUS-004::26-2413-2.3.A",
+                  "VEND-VOLTCORE-002::26-2413-2.2.A",
+                  "VEND-VOLTCORE-002::26-2413-2.3.A"
+                ],
+                "mismatched": [],
+                "missing": [
+                  "14NhcO_iTUJRCyZG8md27j::26-2413-2.2.A",
+                  "14NhcO_iTUJRCyZG8md27j::26-2413-2.3.A",
+                  "14NhcO_iTUJRCyZG8md27j::RFI-104-R1",
+                  "1N3Vl1uLzTEgTQoA9i0Dzr::26-2413-2.2.A",
+                  "1N3Vl1uLzTEgTQoA9i0Dzr::26-2413-2.3.A",
+                  "1N3Vl1uLzTEgTQoA9i0Dzr::RFI-104-R1",
+                  "1Q4_STdCHQVQs4ezkZYiOA::26-2413-2.2.A",
+                  "1Q4_STdCHQVQs4ezkZYiOA::26-2413-2.3.A",
+                  "1Q4_STdCHQVQs4ezkZYiOA::RFI-104-R1",
+                  "VEND-APEX-001::RFI-104-R1",
+                  "VEND-APEX-001::RFI-104-R2",
+                  "VEND-MERIDIAN-003::RFI-104-R1",
+                  "VEND-MERIDIAN-003::RFI-104-R2",
+                  "VEND-NEXUS-004::RFI-104-R1",
+                  "VEND-NEXUS-004::RFI-104-R2",
+                  "VEND-VOLTCORE-002::RFI-104-R1",
+                  "VEND-VOLTCORE-002::RFI-104-R2"
+                ],
+                "numerator": 8,
+                "spurious": [
+                  "VEND-APEX-001::26-2413-2.2.B",
+                  "VEND-MERIDIAN-003::26-2413-2.2.B",
+                  "VEND-NEXUS-004::26-2413-2.2.B",
+                  "VEND-VOLTCORE-002::26-2413-2.2.B"
+                ],
+                "vacuous": false
+              },
+              "governance": {
+                "accuracy": 0.0,
+                "denominator": 12,
+                "matched": [],
+                "mismatched": [],
+                "missing": [
+                  "package::decision",
+                  "package::findings",
+                  "package::recommended_vendor",
+                  "package::requires_human_approval",
+                  "vendor::VEND-APEX-001::decision",
+                  "vendor::VEND-APEX-001::reasons",
+                  "vendor::VEND-MERIDIAN-003::decision",
+                  "vendor::VEND-MERIDIAN-003::reasons",
+                  "vendor::VEND-NEXUS-004::decision",
+                  "vendor::VEND-NEXUS-004::reasons",
+                  "vendor::VEND-VOLTCORE-002::decision",
+                  "vendor::VEND-VOLTCORE-002::reasons"
+                ],
+                "numerator": 0,
+                "spurious": [],
+                "vacuous": false
+              },
+              "prequal": {
+                "accuracy": 0.0,
+                "denominator": 4,
+                "matched": [],
+                "mismatched": [],
+                "missing": [
+                  "VEND-APEX-001",
+                  "VEND-MERIDIAN-003",
+                  "VEND-NEXUS-004",
+                  "VEND-VOLTCORE-002"
+                ],
+                "numerator": 0,
+                "spurious": [],
+                "vacuous": false
+              },
+              "schedule": {
+                "accuracy": 0.0,
+                "denominator": 6,
+                "matched": [],
+                "mismatched": [],
+                "missing": [
+                  "VEND-APEX-001::M-14",
+                  "VEND-MERIDIAN-003::M-14",
+                  "VEND-NEXUS-004::M-14",
+                  "VEND-VOLTCORE-002::M-14",
+                  "equiv::VEND-MERIDIAN-003::SWGR-DELIVERY::ABB-RELIAGEAR-SG",
+                  "equiv::VEND-MERIDIAN-003::SWGR-DELIVERY::EATON-MAGNUM-PXR"
+                ],
+                "numerator": 0,
+                "spurious": [],
+                "vacuous": false
+              }
+            },
+            "vacuous": false
+          },
+          "verdict_calibration": {
+            "per_verdict": {
+              "ALERT": {
+                "fn": 1,
+                "fp": 0,
+                "precision": null,
+                "precision_reason": "no predicted ALERT verdicts (TP + FP = 0)",
+                "recall": 0.0,
+                "recall_reason": null,
+                "tp": 0
+              },
+              "FAIL": {
+                "fn": 1,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 0.5,
+                "recall_reason": null,
+                "tp": 1
+              },
+              "MANUAL_CHECK": {
+                "fn": 0,
+                "fp": 0,
+                "precision": null,
+                "precision_reason": "no predicted MANUAL_CHECK verdicts (TP + FP = 0)",
+                "recall": null,
+                "recall_reason": "no gold MANUAL_CHECK verdicts (TP + FN = 0)",
+                "tp": 0
+              }
+            },
+            "total_gold": 29,
+            "total_predicted": 12,
+            "verdict_distribution": {
+              "ALERT": 0,
+              "FAIL": 1,
+              "MANUAL_CHECK": 0,
+              "NA": 0,
+              "PASS": 11
+            }
+          }
+        },
+        "package_b_chiller_ood": {
+          "cost_status": "zero_local",
+          "hallucination": {
+            "count": 0,
+            "inconsistencies": 0,
+            "measurement": "not_applicable_deterministic_baseline",
+            "rate": 0.0,
+            "rate_basis": "not_applicable_deterministic_baseline",
+            "total_citations": 0,
+            "verified_citations": 0
+          },
+          "metrics": {
+            "avg_cost_usd": 0.0,
+            "avg_latency_ms": 800.0,
+            "hallucination_rate": 0.0,
+            "union_accuracy": 0.29411764705882354
+          },
+          "per_dimension_breakdown": {
+            "denominator": 85,
+            "macro_accuracy": 0.15678294573643412,
+            "micro_accuracy": 0.29411764705882354,
+            "numerator": 25,
+            "per_dimension": {
+              "bid": {
+                "accuracy": 0.32558139534883723,
+                "denominator": 43,
+                "matched": [
+                  "landed::VEND-CASCADE-103",
+                  "line::VEND-BOREAL-102::B-01",
+                  "line::VEND-BOREAL-102::B-02",
+                  "line::VEND-BOREAL-102::B-06",
+                  "line::VEND-CASCADE-103::B-01",
+                  "line::VEND-CASCADE-103::B-02",
+                  "line::VEND-CASCADE-103::B-03",
+                  "line::VEND-CASCADE-103::B-05",
+                  "line::VEND-CASCADE-103::B-06",
+                  "line::VEND-GLACIER-101::B-01",
+                  "line::VEND-GLACIER-101::B-03",
+                  "line::VEND-GLACIER-101::B-04",
+                  "line::VEND-GLACIER-101::B-05",
+                  "line::VEND-GLACIER-101::B-06"
+                ],
+                "mismatched": [
+                  "landed::VEND-BOREAL-102",
+                  "landed::VEND-GLACIER-101",
+                  "line::VEND-CASCADE-103::B-04"
+                ],
+                "missing": [
+                  "line::VEND-BOREAL-102::B-03",
+                  "line::VEND-BOREAL-102::B-04",
+                  "line::VEND-BOREAL-102::B-05",
+                  "line::VEND-GLACIER-101::B-02",
+                  "plug::VEND-BOREAL-102::B-03",
+                  "plug::VEND-BOREAL-102::B-04",
+                  "plug::VEND-BOREAL-102::B-05",
+                  "plug::VEND-GLACIER-101::B-02",
+                  "qty::VEND-BOREAL-102::B-01",
+                  "qty::VEND-BOREAL-102::B-02",
+                  "qty::VEND-BOREAL-102::B-03",
+                  "qty::VEND-BOREAL-102::B-04",
+                  "qty::VEND-BOREAL-102::B-05",
+                  "qty::VEND-BOREAL-102::B-06",
+                  "qty::VEND-CASCADE-103::B-01",
+                  "qty::VEND-CASCADE-103::B-02",
+                  "qty::VEND-CASCADE-103::B-03",
+                  "qty::VEND-CASCADE-103::B-04",
+                  "qty::VEND-CASCADE-103::B-05",
+                  "qty::VEND-CASCADE-103::B-06",
+                  "qty::VEND-GLACIER-101::B-01",
+                  "qty::VEND-GLACIER-101::B-02",
+                  "qty::VEND-GLACIER-101::B-03",
+                  "qty::VEND-GLACIER-101::B-04",
+                  "qty::VEND-GLACIER-101::B-05",
+                  "qty::VEND-GLACIER-101::B-06"
+                ],
+                "numerator": 14,
+                "spurious": [],
+                "vacuous": false
+              },
+              "compliance": {
+                "accuracy": 0.4583333333333333,
+                "denominator": 24,
+                "matched": [
+                  "VEND-BOREAL-102::23-6416-2.3.A",
+                  "VEND-BOREAL-102::23-6416-2.4.A",
+                  "VEND-BOREAL-102::23-6416-2.5.A",
+                  "VEND-CASCADE-103::23-6416-2.2.A",
+                  "VEND-CASCADE-103::23-6416-2.3.A",
+                  "VEND-CASCADE-103::23-6416-2.4.A",
+                  "VEND-CASCADE-103::23-6416-2.5.A",
+                  "VEND-GLACIER-101::23-6416-2.2.A",
+                  "VEND-GLACIER-101::23-6416-2.3.A",
+                  "VEND-GLACIER-101::23-6416-2.4.A",
+                  "VEND-GLACIER-101::23-6416-2.5.A"
+                ],
+                "mismatched": [
+                  "VEND-BOREAL-102::23-6416-2.2.A"
+                ],
+                "missing": [
+                  "1U71FRTAPHGPV0j8ZbysPy::23-6416-2.2.A",
+                  "1U71FRTAPHGPV0j8ZbysPy::RFI-209-R1",
+                  "24iNCLh2XRoOLnCl_iRd1x::23-6416-2.2.A",
+                  "24iNCLh2XRoOLnCl_iRd1x::RFI-209-R1",
+                  "2h3te5_n5S1PVPsLavlH8L::23-6416-2.2.A",
+                  "2h3te5_n5S1PVPsLavlH8L::RFI-209-R1",
+                  "VEND-BOREAL-102::RFI-209-R1",
+                  "VEND-CASCADE-103::RFI-209-R1",
+                  "VEND-GLACIER-101::RFI-209-R1"
+                ],
+                "numerator": 11,
+                "spurious": [
+                  "VEND-BOREAL-102::23-6416-2.2.B",
+                  "VEND-CASCADE-103::23-6416-2.2.B",
+                  "VEND-GLACIER-101::23-6416-2.2.B"
+                ],
+                "vacuous": false
+              },
+              "governance": {
+                "accuracy": 0.0,
+                "denominator": 10,
+                "matched": [],
+                "mismatched": [],
+                "missing": [
+                  "package::decision",
+                  "package::findings",
+                  "package::recommended_vendor",
+                  "package::requires_human_approval",
+                  "vendor::VEND-BOREAL-102::decision",
+                  "vendor::VEND-BOREAL-102::reasons",
+                  "vendor::VEND-CASCADE-103::decision",
+                  "vendor::VEND-CASCADE-103::reasons",
+                  "vendor::VEND-GLACIER-101::decision",
+                  "vendor::VEND-GLACIER-101::reasons"
+                ],
+                "numerator": 0,
+                "spurious": [],
+                "vacuous": false
+              },
+              "prequal": {
+                "accuracy": 0.0,
+                "denominator": 3,
+                "matched": [],
+                "mismatched": [],
+                "missing": [
+                  "VEND-BOREAL-102",
+                  "VEND-CASCADE-103",
+                  "VEND-GLACIER-101"
+                ],
+                "numerator": 0,
+                "spurious": [],
+                "vacuous": false
+              },
+              "schedule": {
+                "accuracy": 0.0,
+                "denominator": 5,
+                "matched": [],
+                "mismatched": [],
+                "missing": [
+                  "VEND-BOREAL-102::M-22",
+                  "VEND-CASCADE-103::M-22",
+                  "VEND-GLACIER-101::M-22",
+                  "equiv::VEND-CASCADE-103::CH-DELIVERY::TRANE-CENTRAVAC",
+                  "equiv::VEND-CASCADE-103::CH-DELIVERY::YORK-YK"
+                ],
+                "numerator": 0,
+                "spurious": [],
+                "vacuous": false
+              }
+            },
+            "vacuous": false
+          },
+          "verdict_calibration": {
+            "per_verdict": {
+              "ALERT": {
+                "fn": 1,
+                "fp": 0,
+                "precision": null,
+                "precision_reason": "no predicted ALERT verdicts (TP + FP = 0)",
+                "recall": 0.0,
+                "recall_reason": null,
+                "tp": 0
+              },
+              "FAIL": {
+                "fn": 2,
+                "fp": 1,
+                "precision": 0.0,
+                "precision_reason": null,
+                "recall": 0.0,
+                "recall_reason": null,
+                "tp": 0
+              },
+              "MANUAL_CHECK": {
+                "fn": 1,
+                "fp": 0,
+                "precision": null,
+                "precision_reason": "no predicted MANUAL_CHECK verdicts (TP + FP = 0)",
+                "recall": 0.0,
+                "recall_reason": null,
+                "tp": 0
+              }
+            },
+            "total_gold": 24,
+            "total_predicted": 15,
+            "verdict_distribution": {
+              "ALERT": 0,
+              "FAIL": 1,
+              "MANUAL_CHECK": 0,
+              "NA": 0,
+              "PASS": 14
+            }
+          }
+        }
+      },
+      "profile_id": "naive_single_prompt",
+      "skipped_reason": null,
+      "status": "executed"
+    },
+    {
+      "aggregate": {
+        "cost_status": "zero_local",
+        "hallucination": {
+          "count": 0,
+          "inconsistencies": 0,
+          "measurement": "validator_service",
+          "rate": 0.0,
+          "rate_basis": "invalid_over_total_citations",
+          "total_citations": 261,
+          "verified_citations": 261
+        },
+        "metrics": {
+          "avg_cost_usd": 0.0,
+          "avg_latency_ms": 157500.0,
+          "hallucination_rate": 0.0,
+          "union_accuracy": 1.0
+        },
+        "per_dimension_breakdown": {
+          "denominator": 201,
+          "macro_accuracy": 1.0,
+          "micro_accuracy": 1.0,
+          "numerator": 201,
+          "per_dimension": {
+            "bid": {
+              "accuracy": 1.0,
+              "denominator": 115,
+              "numerator": 115,
+              "vacuous": false
+            },
+            "compliance": {
+              "accuracy": 1.0,
+              "denominator": 46,
+              "numerator": 46,
+              "vacuous": false
+            },
+            "governance": {
+              "accuracy": 1.0,
+              "denominator": 22,
+              "numerator": 22,
+              "vacuous": false
+            },
+            "prequal": {
+              "accuracy": 1.0,
+              "denominator": 7,
+              "numerator": 7,
+              "vacuous": false
+            },
+            "schedule": {
+              "accuracy": 1.0,
+              "denominator": 11,
+              "numerator": 11,
+              "vacuous": false
+            }
+          },
+          "vacuous": false
+        },
+        "verdict_calibration": {
+          "per_verdict": {
+            "ALERT": {
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "precision_reason": null,
+              "recall": 1.0,
+              "recall_reason": null,
+              "tp": 2
+            },
+            "FAIL": {
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "precision_reason": null,
+              "recall": 1.0,
+              "recall_reason": null,
+              "tp": 4
+            },
+            "MANUAL_CHECK": {
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "precision_reason": null,
+              "recall": 1.0,
+              "recall_reason": null,
+              "tp": 1
+            }
+          },
+          "total_gold": 53,
+          "total_predicted": 53,
+          "verdict_distribution": {
+            "ALERT": 2,
+            "FAIL": 4,
+            "MANUAL_CHECK": 1,
+            "NA": 0,
+            "PASS": 46
+          }
+        }
+      },
+      "cost_basis": "modeled",
+      "cost_status": "zero_local",
+      "description": "Full AEGIS pipeline, strict air-gap, local Ollama models loaded sequentially.",
+      "execution_backend": "deterministic_test",
+      "latency_basis": "modeled",
+      "models": {
+        "inference": "deterministic_fixture"
+      },
+      "per_package": {
+        "package_a_switchgear": {
+          "cost_status": "zero_local",
+          "hallucination": {
+            "count": 0,
+            "inconsistencies": 0,
+            "measurement": "validator_service",
+            "rate": 0.0,
+            "rate_basis": "invalid_over_total_citations",
+            "total_citations": 150,
+            "verified_citations": 150
+          },
+          "metrics": {
+            "avg_cost_usd": 0.0,
+            "avg_latency_ms": 157500.0,
+            "hallucination_rate": 0.0,
+            "union_accuracy": 1.0
+          },
+          "per_dimension_breakdown": {
+            "denominator": 119,
+            "macro_accuracy": 1.0,
+            "micro_accuracy": 1.0,
+            "numerator": 119,
+            "per_dimension": {
+              "bid": {
+                "accuracy": 1.0,
+                "denominator": 72,
+                "matched": [
+                  "landed::VEND-APEX-001",
+                  "landed::VEND-MERIDIAN-003",
+                  "landed::VEND-NEXUS-004",
+                  "landed::VEND-VOLTCORE-002",
+                  "line::VEND-APEX-001::A-01",
+                  "line::VEND-APEX-001::A-02",
+                  "line::VEND-APEX-001::A-03",
+                  "line::VEND-APEX-001::A-04",
+                  "line::VEND-APEX-001::A-05",
+                  "line::VEND-APEX-001::A-06",
+                  "line::VEND-APEX-001::A-07",
+                  "line::VEND-APEX-001::A-08",
+                  "line::VEND-MERIDIAN-003::A-01",
+                  "line::VEND-MERIDIAN-003::A-02",
+                  "line::VEND-MERIDIAN-003::A-03",
+                  "line::VEND-MERIDIAN-003::A-04",
+                  "line::VEND-MERIDIAN-003::A-05",
+                  "line::VEND-MERIDIAN-003::A-06",
+                  "line::VEND-MERIDIAN-003::A-07",
+                  "line::VEND-MERIDIAN-003::A-08",
+                  "line::VEND-NEXUS-004::A-01",
+                  "line::VEND-NEXUS-004::A-02",
+                  "line::VEND-NEXUS-004::A-03",
+                  "line::VEND-NEXUS-004::A-04",
+                  "line::VEND-NEXUS-004::A-05",
+                  "line::VEND-NEXUS-004::A-06",
+                  "line::VEND-NEXUS-004::A-07",
+                  "line::VEND-NEXUS-004::A-08",
+                  "line::VEND-VOLTCORE-002::A-01",
+                  "line::VEND-VOLTCORE-002::A-02",
+                  "line::VEND-VOLTCORE-002::A-03",
+                  "line::VEND-VOLTCORE-002::A-04",
+                  "line::VEND-VOLTCORE-002::A-05",
+                  "line::VEND-VOLTCORE-002::A-06",
+                  "line::VEND-VOLTCORE-002::A-07",
+                  "line::VEND-VOLTCORE-002::A-08",
+                  "plug::VEND-VOLTCORE-002::A-04",
+                  "plug::VEND-VOLTCORE-002::A-05",
+                  "plug::VEND-VOLTCORE-002::A-06",
+                  "plug::VEND-VOLTCORE-002::A-07",
+                  "qty::VEND-APEX-001::A-01",
+                  "qty::VEND-APEX-001::A-02",
+                  "qty::VEND-APEX-001::A-03",
+                  "qty::VEND-APEX-001::A-04",
+                  "qty::VEND-APEX-001::A-05",
+                  "qty::VEND-APEX-001::A-06",
+                  "qty::VEND-APEX-001::A-07",
+                  "qty::VEND-APEX-001::A-08",
+                  "qty::VEND-MERIDIAN-003::A-01",
+                  "qty::VEND-MERIDIAN-003::A-02",
+                  "qty::VEND-MERIDIAN-003::A-03",
+                  "qty::VEND-MERIDIAN-003::A-04",
+                  "qty::VEND-MERIDIAN-003::A-05",
+                  "qty::VEND-MERIDIAN-003::A-06",
+                  "qty::VEND-MERIDIAN-003::A-07",
+                  "qty::VEND-MERIDIAN-003::A-08",
+                  "qty::VEND-NEXUS-004::A-01",
+                  "qty::VEND-NEXUS-004::A-02",
+                  "qty::VEND-NEXUS-004::A-03",
+                  "qty::VEND-NEXUS-004::A-04",
+                  "qty::VEND-NEXUS-004::A-05",
+                  "qty::VEND-NEXUS-004::A-06",
+                  "qty::VEND-NEXUS-004::A-07",
+                  "qty::VEND-NEXUS-004::A-08",
+                  "qty::VEND-VOLTCORE-002::A-01",
+                  "qty::VEND-VOLTCORE-002::A-02",
+                  "qty::VEND-VOLTCORE-002::A-03",
+                  "qty::VEND-VOLTCORE-002::A-04",
+                  "qty::VEND-VOLTCORE-002::A-05",
+                  "qty::VEND-VOLTCORE-002::A-06",
+                  "qty::VEND-VOLTCORE-002::A-07",
+                  "qty::VEND-VOLTCORE-002::A-08"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 72,
+                "spurious": [],
+                "vacuous": false
+              },
+              "compliance": {
+                "accuracy": 1.0,
+                "denominator": 25,
+                "matched": [
+                  "14NhcO_iTUJRCyZG8md27j::26-2413-2.2.A",
+                  "14NhcO_iTUJRCyZG8md27j::26-2413-2.3.A",
+                  "14NhcO_iTUJRCyZG8md27j::RFI-104-R1",
+                  "1N3Vl1uLzTEgTQoA9i0Dzr::26-2413-2.2.A",
+                  "1N3Vl1uLzTEgTQoA9i0Dzr::26-2413-2.3.A",
+                  "1N3Vl1uLzTEgTQoA9i0Dzr::RFI-104-R1",
+                  "1Q4_STdCHQVQs4ezkZYiOA::26-2413-2.2.A",
+                  "1Q4_STdCHQVQs4ezkZYiOA::26-2413-2.3.A",
+                  "1Q4_STdCHQVQs4ezkZYiOA::RFI-104-R1",
+                  "VEND-APEX-001::26-2413-2.2.A",
+                  "VEND-APEX-001::26-2413-2.3.A",
+                  "VEND-APEX-001::RFI-104-R1",
+                  "VEND-APEX-001::RFI-104-R2",
+                  "VEND-MERIDIAN-003::26-2413-2.2.A",
+                  "VEND-MERIDIAN-003::26-2413-2.3.A",
+                  "VEND-MERIDIAN-003::RFI-104-R1",
+                  "VEND-MERIDIAN-003::RFI-104-R2",
+                  "VEND-NEXUS-004::26-2413-2.2.A",
+                  "VEND-NEXUS-004::26-2413-2.3.A",
+                  "VEND-NEXUS-004::RFI-104-R1",
+                  "VEND-NEXUS-004::RFI-104-R2",
+                  "VEND-VOLTCORE-002::26-2413-2.2.A",
+                  "VEND-VOLTCORE-002::26-2413-2.3.A",
+                  "VEND-VOLTCORE-002::RFI-104-R1",
+                  "VEND-VOLTCORE-002::RFI-104-R2"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 25,
+                "spurious": [],
+                "vacuous": false
+              },
+              "governance": {
+                "accuracy": 1.0,
+                "denominator": 12,
+                "matched": [
+                  "package::decision",
+                  "package::findings",
+                  "package::recommended_vendor",
+                  "package::requires_human_approval",
+                  "vendor::VEND-APEX-001::decision",
+                  "vendor::VEND-APEX-001::reasons",
+                  "vendor::VEND-MERIDIAN-003::decision",
+                  "vendor::VEND-MERIDIAN-003::reasons",
+                  "vendor::VEND-NEXUS-004::decision",
+                  "vendor::VEND-NEXUS-004::reasons",
+                  "vendor::VEND-VOLTCORE-002::decision",
+                  "vendor::VEND-VOLTCORE-002::reasons"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 12,
+                "spurious": [],
+                "vacuous": false
+              },
+              "prequal": {
+                "accuracy": 1.0,
+                "denominator": 4,
+                "matched": [
+                  "VEND-APEX-001",
+                  "VEND-MERIDIAN-003",
+                  "VEND-NEXUS-004",
+                  "VEND-VOLTCORE-002"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 4,
+                "spurious": [],
+                "vacuous": false
+              },
+              "schedule": {
+                "accuracy": 1.0,
+                "denominator": 6,
+                "matched": [
+                  "VEND-APEX-001::M-14",
+                  "VEND-MERIDIAN-003::M-14",
+                  "VEND-NEXUS-004::M-14",
+                  "VEND-VOLTCORE-002::M-14",
+                  "equiv::VEND-MERIDIAN-003::SWGR-DELIVERY::ABB-RELIAGEAR-SG",
+                  "equiv::VEND-MERIDIAN-003::SWGR-DELIVERY::EATON-MAGNUM-PXR"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 6,
+                "spurious": [],
+                "vacuous": false
+              }
+            },
+            "vacuous": false
+          },
+          "verdict_calibration": {
+            "per_verdict": {
+              "ALERT": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 1
+              },
+              "FAIL": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 2
+              },
+              "MANUAL_CHECK": {
+                "fn": 0,
+                "fp": 0,
+                "precision": null,
+                "precision_reason": "no predicted MANUAL_CHECK verdicts (TP + FP = 0)",
+                "recall": null,
+                "recall_reason": "no gold MANUAL_CHECK verdicts (TP + FN = 0)",
+                "tp": 0
+              }
+            },
+            "total_gold": 29,
+            "total_predicted": 29,
+            "verdict_distribution": {
+              "ALERT": 1,
+              "FAIL": 2,
+              "MANUAL_CHECK": 0,
+              "NA": 0,
+              "PASS": 26
+            }
+          }
+        },
+        "package_b_chiller_ood": {
+          "cost_status": "zero_local",
+          "hallucination": {
+            "count": 0,
+            "inconsistencies": 0,
+            "measurement": "validator_service",
+            "rate": 0.0,
+            "rate_basis": "invalid_over_total_citations",
+            "total_citations": 111,
+            "verified_citations": 111
+          },
+          "metrics": {
+            "avg_cost_usd": 0.0,
+            "avg_latency_ms": 157500.0,
+            "hallucination_rate": 0.0,
+            "union_accuracy": 1.0
+          },
+          "per_dimension_breakdown": {
+            "denominator": 82,
+            "macro_accuracy": 1.0,
+            "micro_accuracy": 1.0,
+            "numerator": 82,
+            "per_dimension": {
+              "bid": {
+                "accuracy": 1.0,
+                "denominator": 43,
+                "matched": [
+                  "landed::VEND-BOREAL-102",
+                  "landed::VEND-CASCADE-103",
+                  "landed::VEND-GLACIER-101",
+                  "line::VEND-BOREAL-102::B-01",
+                  "line::VEND-BOREAL-102::B-02",
+                  "line::VEND-BOREAL-102::B-03",
+                  "line::VEND-BOREAL-102::B-04",
+                  "line::VEND-BOREAL-102::B-05",
+                  "line::VEND-BOREAL-102::B-06",
+                  "line::VEND-CASCADE-103::B-01",
+                  "line::VEND-CASCADE-103::B-02",
+                  "line::VEND-CASCADE-103::B-03",
+                  "line::VEND-CASCADE-103::B-04",
+                  "line::VEND-CASCADE-103::B-05",
+                  "line::VEND-CASCADE-103::B-06",
+                  "line::VEND-GLACIER-101::B-01",
+                  "line::VEND-GLACIER-101::B-02",
+                  "line::VEND-GLACIER-101::B-03",
+                  "line::VEND-GLACIER-101::B-04",
+                  "line::VEND-GLACIER-101::B-05",
+                  "line::VEND-GLACIER-101::B-06",
+                  "plug::VEND-BOREAL-102::B-03",
+                  "plug::VEND-BOREAL-102::B-04",
+                  "plug::VEND-BOREAL-102::B-05",
+                  "plug::VEND-GLACIER-101::B-02",
+                  "qty::VEND-BOREAL-102::B-01",
+                  "qty::VEND-BOREAL-102::B-02",
+                  "qty::VEND-BOREAL-102::B-03",
+                  "qty::VEND-BOREAL-102::B-04",
+                  "qty::VEND-BOREAL-102::B-05",
+                  "qty::VEND-BOREAL-102::B-06",
+                  "qty::VEND-CASCADE-103::B-01",
+                  "qty::VEND-CASCADE-103::B-02",
+                  "qty::VEND-CASCADE-103::B-03",
+                  "qty::VEND-CASCADE-103::B-04",
+                  "qty::VEND-CASCADE-103::B-05",
+                  "qty::VEND-CASCADE-103::B-06",
+                  "qty::VEND-GLACIER-101::B-01",
+                  "qty::VEND-GLACIER-101::B-02",
+                  "qty::VEND-GLACIER-101::B-03",
+                  "qty::VEND-GLACIER-101::B-04",
+                  "qty::VEND-GLACIER-101::B-05",
+                  "qty::VEND-GLACIER-101::B-06"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 43,
+                "spurious": [],
+                "vacuous": false
+              },
+              "compliance": {
+                "accuracy": 1.0,
+                "denominator": 21,
+                "matched": [
+                  "1U71FRTAPHGPV0j8ZbysPy::23-6416-2.2.A",
+                  "1U71FRTAPHGPV0j8ZbysPy::RFI-209-R1",
+                  "24iNCLh2XRoOLnCl_iRd1x::23-6416-2.2.A",
+                  "24iNCLh2XRoOLnCl_iRd1x::RFI-209-R1",
+                  "2h3te5_n5S1PVPsLavlH8L::23-6416-2.2.A",
+                  "2h3te5_n5S1PVPsLavlH8L::RFI-209-R1",
+                  "VEND-BOREAL-102::23-6416-2.2.A",
+                  "VEND-BOREAL-102::23-6416-2.3.A",
+                  "VEND-BOREAL-102::23-6416-2.4.A",
+                  "VEND-BOREAL-102::23-6416-2.5.A",
+                  "VEND-BOREAL-102::RFI-209-R1",
+                  "VEND-CASCADE-103::23-6416-2.2.A",
+                  "VEND-CASCADE-103::23-6416-2.3.A",
+                  "VEND-CASCADE-103::23-6416-2.4.A",
+                  "VEND-CASCADE-103::23-6416-2.5.A",
+                  "VEND-CASCADE-103::RFI-209-R1",
+                  "VEND-GLACIER-101::23-6416-2.2.A",
+                  "VEND-GLACIER-101::23-6416-2.3.A",
+                  "VEND-GLACIER-101::23-6416-2.4.A",
+                  "VEND-GLACIER-101::23-6416-2.5.A",
+                  "VEND-GLACIER-101::RFI-209-R1"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 21,
+                "spurious": [],
+                "vacuous": false
+              },
+              "governance": {
+                "accuracy": 1.0,
+                "denominator": 10,
+                "matched": [
+                  "package::decision",
+                  "package::findings",
+                  "package::recommended_vendor",
+                  "package::requires_human_approval",
+                  "vendor::VEND-BOREAL-102::decision",
+                  "vendor::VEND-BOREAL-102::reasons",
+                  "vendor::VEND-CASCADE-103::decision",
+                  "vendor::VEND-CASCADE-103::reasons",
+                  "vendor::VEND-GLACIER-101::decision",
+                  "vendor::VEND-GLACIER-101::reasons"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 10,
+                "spurious": [],
+                "vacuous": false
+              },
+              "prequal": {
+                "accuracy": 1.0,
+                "denominator": 3,
+                "matched": [
+                  "VEND-BOREAL-102",
+                  "VEND-CASCADE-103",
+                  "VEND-GLACIER-101"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 3,
+                "spurious": [],
+                "vacuous": false
+              },
+              "schedule": {
+                "accuracy": 1.0,
+                "denominator": 5,
+                "matched": [
+                  "VEND-BOREAL-102::M-22",
+                  "VEND-CASCADE-103::M-22",
+                  "VEND-GLACIER-101::M-22",
+                  "equiv::VEND-CASCADE-103::CH-DELIVERY::TRANE-CENTRAVAC",
+                  "equiv::VEND-CASCADE-103::CH-DELIVERY::YORK-YK"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 5,
+                "spurious": [],
+                "vacuous": false
+              }
+            },
+            "vacuous": false
+          },
+          "verdict_calibration": {
+            "per_verdict": {
+              "ALERT": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 1
+              },
+              "FAIL": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 2
+              },
+              "MANUAL_CHECK": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 1
+              }
+            },
+            "total_gold": 24,
+            "total_predicted": 24,
+            "verdict_distribution": {
+              "ALERT": 1,
+              "FAIL": 2,
+              "MANUAL_CHECK": 1,
+              "NA": 0,
+              "PASS": 20
+            }
+          }
+        }
+      },
+      "profile_id": "aegis_airgapped_local",
+      "skipped_reason": null,
+      "status": "executed"
+    },
+    {
+      "aggregate": {
+        "cost_status": "computed",
+        "hallucination": {
+          "count": 0,
+          "inconsistencies": 0,
+          "measurement": "validator_service",
+          "rate": 0.0,
+          "rate_basis": "invalid_over_total_citations",
+          "total_citations": 261,
+          "verified_citations": 261
+        },
+        "metrics": {
+          "avg_cost_usd": 0.0637,
+          "avg_latency_ms": 33500.0,
+          "hallucination_rate": 0.0,
+          "union_accuracy": 1.0
+        },
+        "per_dimension_breakdown": {
+          "denominator": 201,
+          "macro_accuracy": 1.0,
+          "micro_accuracy": 1.0,
+          "numerator": 201,
+          "per_dimension": {
+            "bid": {
+              "accuracy": 1.0,
+              "denominator": 115,
+              "numerator": 115,
+              "vacuous": false
+            },
+            "compliance": {
+              "accuracy": 1.0,
+              "denominator": 46,
+              "numerator": 46,
+              "vacuous": false
+            },
+            "governance": {
+              "accuracy": 1.0,
+              "denominator": 22,
+              "numerator": 22,
+              "vacuous": false
+            },
+            "prequal": {
+              "accuracy": 1.0,
+              "denominator": 7,
+              "numerator": 7,
+              "vacuous": false
+            },
+            "schedule": {
+              "accuracy": 1.0,
+              "denominator": 11,
+              "numerator": 11,
+              "vacuous": false
+            }
+          },
+          "vacuous": false
+        },
+        "verdict_calibration": {
+          "per_verdict": {
+            "ALERT": {
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "precision_reason": null,
+              "recall": 1.0,
+              "recall_reason": null,
+              "tp": 2
+            },
+            "FAIL": {
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "precision_reason": null,
+              "recall": 1.0,
+              "recall_reason": null,
+              "tp": 4
+            },
+            "MANUAL_CHECK": {
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "precision_reason": null,
+              "recall": 1.0,
+              "recall_reason": null,
+              "tp": 1
+            }
+          },
+          "total_gold": 53,
+          "total_predicted": 53,
+          "verdict_distribution": {
+            "ALERT": 2,
+            "FAIL": 4,
+            "MANUAL_CHECK": 1,
+            "NA": 0,
+            "PASS": 46
+          }
+        }
+      },
+      "cost_basis": "modeled",
+      "cost_status": "computed",
+      "description": "Full AEGIS pipeline with cloud (Gemini) models.",
+      "execution_backend": "deterministic_test",
+      "latency_basis": "modeled",
+      "models": {
+        "inference": "deterministic_fixture",
+        "modeled_fast": "gemini-2.5-flash",
+        "modeled_reason": "gemini-2.5-pro"
+      },
+      "per_package": {
+        "package_a_switchgear": {
+          "cost_status": "computed",
+          "hallucination": {
+            "count": 0,
+            "inconsistencies": 0,
+            "measurement": "validator_service",
+            "rate": 0.0,
+            "rate_basis": "invalid_over_total_citations",
+            "total_citations": 150,
+            "verified_citations": 150
+          },
+          "metrics": {
+            "avg_cost_usd": 0.0637,
+            "avg_latency_ms": 33500.0,
+            "hallucination_rate": 0.0,
+            "union_accuracy": 1.0
+          },
+          "per_dimension_breakdown": {
+            "denominator": 119,
+            "macro_accuracy": 1.0,
+            "micro_accuracy": 1.0,
+            "numerator": 119,
+            "per_dimension": {
+              "bid": {
+                "accuracy": 1.0,
+                "denominator": 72,
+                "matched": [
+                  "landed::VEND-APEX-001",
+                  "landed::VEND-MERIDIAN-003",
+                  "landed::VEND-NEXUS-004",
+                  "landed::VEND-VOLTCORE-002",
+                  "line::VEND-APEX-001::A-01",
+                  "line::VEND-APEX-001::A-02",
+                  "line::VEND-APEX-001::A-03",
+                  "line::VEND-APEX-001::A-04",
+                  "line::VEND-APEX-001::A-05",
+                  "line::VEND-APEX-001::A-06",
+                  "line::VEND-APEX-001::A-07",
+                  "line::VEND-APEX-001::A-08",
+                  "line::VEND-MERIDIAN-003::A-01",
+                  "line::VEND-MERIDIAN-003::A-02",
+                  "line::VEND-MERIDIAN-003::A-03",
+                  "line::VEND-MERIDIAN-003::A-04",
+                  "line::VEND-MERIDIAN-003::A-05",
+                  "line::VEND-MERIDIAN-003::A-06",
+                  "line::VEND-MERIDIAN-003::A-07",
+                  "line::VEND-MERIDIAN-003::A-08",
+                  "line::VEND-NEXUS-004::A-01",
+                  "line::VEND-NEXUS-004::A-02",
+                  "line::VEND-NEXUS-004::A-03",
+                  "line::VEND-NEXUS-004::A-04",
+                  "line::VEND-NEXUS-004::A-05",
+                  "line::VEND-NEXUS-004::A-06",
+                  "line::VEND-NEXUS-004::A-07",
+                  "line::VEND-NEXUS-004::A-08",
+                  "line::VEND-VOLTCORE-002::A-01",
+                  "line::VEND-VOLTCORE-002::A-02",
+                  "line::VEND-VOLTCORE-002::A-03",
+                  "line::VEND-VOLTCORE-002::A-04",
+                  "line::VEND-VOLTCORE-002::A-05",
+                  "line::VEND-VOLTCORE-002::A-06",
+                  "line::VEND-VOLTCORE-002::A-07",
+                  "line::VEND-VOLTCORE-002::A-08",
+                  "plug::VEND-VOLTCORE-002::A-04",
+                  "plug::VEND-VOLTCORE-002::A-05",
+                  "plug::VEND-VOLTCORE-002::A-06",
+                  "plug::VEND-VOLTCORE-002::A-07",
+                  "qty::VEND-APEX-001::A-01",
+                  "qty::VEND-APEX-001::A-02",
+                  "qty::VEND-APEX-001::A-03",
+                  "qty::VEND-APEX-001::A-04",
+                  "qty::VEND-APEX-001::A-05",
+                  "qty::VEND-APEX-001::A-06",
+                  "qty::VEND-APEX-001::A-07",
+                  "qty::VEND-APEX-001::A-08",
+                  "qty::VEND-MERIDIAN-003::A-01",
+                  "qty::VEND-MERIDIAN-003::A-02",
+                  "qty::VEND-MERIDIAN-003::A-03",
+                  "qty::VEND-MERIDIAN-003::A-04",
+                  "qty::VEND-MERIDIAN-003::A-05",
+                  "qty::VEND-MERIDIAN-003::A-06",
+                  "qty::VEND-MERIDIAN-003::A-07",
+                  "qty::VEND-MERIDIAN-003::A-08",
+                  "qty::VEND-NEXUS-004::A-01",
+                  "qty::VEND-NEXUS-004::A-02",
+                  "qty::VEND-NEXUS-004::A-03",
+                  "qty::VEND-NEXUS-004::A-04",
+                  "qty::VEND-NEXUS-004::A-05",
+                  "qty::VEND-NEXUS-004::A-06",
+                  "qty::VEND-NEXUS-004::A-07",
+                  "qty::VEND-NEXUS-004::A-08",
+                  "qty::VEND-VOLTCORE-002::A-01",
+                  "qty::VEND-VOLTCORE-002::A-02",
+                  "qty::VEND-VOLTCORE-002::A-03",
+                  "qty::VEND-VOLTCORE-002::A-04",
+                  "qty::VEND-VOLTCORE-002::A-05",
+                  "qty::VEND-VOLTCORE-002::A-06",
+                  "qty::VEND-VOLTCORE-002::A-07",
+                  "qty::VEND-VOLTCORE-002::A-08"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 72,
+                "spurious": [],
+                "vacuous": false
+              },
+              "compliance": {
+                "accuracy": 1.0,
+                "denominator": 25,
+                "matched": [
+                  "14NhcO_iTUJRCyZG8md27j::26-2413-2.2.A",
+                  "14NhcO_iTUJRCyZG8md27j::26-2413-2.3.A",
+                  "14NhcO_iTUJRCyZG8md27j::RFI-104-R1",
+                  "1N3Vl1uLzTEgTQoA9i0Dzr::26-2413-2.2.A",
+                  "1N3Vl1uLzTEgTQoA9i0Dzr::26-2413-2.3.A",
+                  "1N3Vl1uLzTEgTQoA9i0Dzr::RFI-104-R1",
+                  "1Q4_STdCHQVQs4ezkZYiOA::26-2413-2.2.A",
+                  "1Q4_STdCHQVQs4ezkZYiOA::26-2413-2.3.A",
+                  "1Q4_STdCHQVQs4ezkZYiOA::RFI-104-R1",
+                  "VEND-APEX-001::26-2413-2.2.A",
+                  "VEND-APEX-001::26-2413-2.3.A",
+                  "VEND-APEX-001::RFI-104-R1",
+                  "VEND-APEX-001::RFI-104-R2",
+                  "VEND-MERIDIAN-003::26-2413-2.2.A",
+                  "VEND-MERIDIAN-003::26-2413-2.3.A",
+                  "VEND-MERIDIAN-003::RFI-104-R1",
+                  "VEND-MERIDIAN-003::RFI-104-R2",
+                  "VEND-NEXUS-004::26-2413-2.2.A",
+                  "VEND-NEXUS-004::26-2413-2.3.A",
+                  "VEND-NEXUS-004::RFI-104-R1",
+                  "VEND-NEXUS-004::RFI-104-R2",
+                  "VEND-VOLTCORE-002::26-2413-2.2.A",
+                  "VEND-VOLTCORE-002::26-2413-2.3.A",
+                  "VEND-VOLTCORE-002::RFI-104-R1",
+                  "VEND-VOLTCORE-002::RFI-104-R2"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 25,
+                "spurious": [],
+                "vacuous": false
+              },
+              "governance": {
+                "accuracy": 1.0,
+                "denominator": 12,
+                "matched": [
+                  "package::decision",
+                  "package::findings",
+                  "package::recommended_vendor",
+                  "package::requires_human_approval",
+                  "vendor::VEND-APEX-001::decision",
+                  "vendor::VEND-APEX-001::reasons",
+                  "vendor::VEND-MERIDIAN-003::decision",
+                  "vendor::VEND-MERIDIAN-003::reasons",
+                  "vendor::VEND-NEXUS-004::decision",
+                  "vendor::VEND-NEXUS-004::reasons",
+                  "vendor::VEND-VOLTCORE-002::decision",
+                  "vendor::VEND-VOLTCORE-002::reasons"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 12,
+                "spurious": [],
+                "vacuous": false
+              },
+              "prequal": {
+                "accuracy": 1.0,
+                "denominator": 4,
+                "matched": [
+                  "VEND-APEX-001",
+                  "VEND-MERIDIAN-003",
+                  "VEND-NEXUS-004",
+                  "VEND-VOLTCORE-002"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 4,
+                "spurious": [],
+                "vacuous": false
+              },
+              "schedule": {
+                "accuracy": 1.0,
+                "denominator": 6,
+                "matched": [
+                  "VEND-APEX-001::M-14",
+                  "VEND-MERIDIAN-003::M-14",
+                  "VEND-NEXUS-004::M-14",
+                  "VEND-VOLTCORE-002::M-14",
+                  "equiv::VEND-MERIDIAN-003::SWGR-DELIVERY::ABB-RELIAGEAR-SG",
+                  "equiv::VEND-MERIDIAN-003::SWGR-DELIVERY::EATON-MAGNUM-PXR"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 6,
+                "spurious": [],
+                "vacuous": false
+              }
+            },
+            "vacuous": false
+          },
+          "verdict_calibration": {
+            "per_verdict": {
+              "ALERT": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 1
+              },
+              "FAIL": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 2
+              },
+              "MANUAL_CHECK": {
+                "fn": 0,
+                "fp": 0,
+                "precision": null,
+                "precision_reason": "no predicted MANUAL_CHECK verdicts (TP + FP = 0)",
+                "recall": null,
+                "recall_reason": "no gold MANUAL_CHECK verdicts (TP + FN = 0)",
+                "tp": 0
+              }
+            },
+            "total_gold": 29,
+            "total_predicted": 29,
+            "verdict_distribution": {
+              "ALERT": 1,
+              "FAIL": 2,
+              "MANUAL_CHECK": 0,
+              "NA": 0,
+              "PASS": 26
+            }
+          }
+        },
+        "package_b_chiller_ood": {
+          "cost_status": "computed",
+          "hallucination": {
+            "count": 0,
+            "inconsistencies": 0,
+            "measurement": "validator_service",
+            "rate": 0.0,
+            "rate_basis": "invalid_over_total_citations",
+            "total_citations": 111,
+            "verified_citations": 111
+          },
+          "metrics": {
+            "avg_cost_usd": 0.0637,
+            "avg_latency_ms": 33500.0,
+            "hallucination_rate": 0.0,
+            "union_accuracy": 1.0
+          },
+          "per_dimension_breakdown": {
+            "denominator": 82,
+            "macro_accuracy": 1.0,
+            "micro_accuracy": 1.0,
+            "numerator": 82,
+            "per_dimension": {
+              "bid": {
+                "accuracy": 1.0,
+                "denominator": 43,
+                "matched": [
+                  "landed::VEND-BOREAL-102",
+                  "landed::VEND-CASCADE-103",
+                  "landed::VEND-GLACIER-101",
+                  "line::VEND-BOREAL-102::B-01",
+                  "line::VEND-BOREAL-102::B-02",
+                  "line::VEND-BOREAL-102::B-03",
+                  "line::VEND-BOREAL-102::B-04",
+                  "line::VEND-BOREAL-102::B-05",
+                  "line::VEND-BOREAL-102::B-06",
+                  "line::VEND-CASCADE-103::B-01",
+                  "line::VEND-CASCADE-103::B-02",
+                  "line::VEND-CASCADE-103::B-03",
+                  "line::VEND-CASCADE-103::B-04",
+                  "line::VEND-CASCADE-103::B-05",
+                  "line::VEND-CASCADE-103::B-06",
+                  "line::VEND-GLACIER-101::B-01",
+                  "line::VEND-GLACIER-101::B-02",
+                  "line::VEND-GLACIER-101::B-03",
+                  "line::VEND-GLACIER-101::B-04",
+                  "line::VEND-GLACIER-101::B-05",
+                  "line::VEND-GLACIER-101::B-06",
+                  "plug::VEND-BOREAL-102::B-03",
+                  "plug::VEND-BOREAL-102::B-04",
+                  "plug::VEND-BOREAL-102::B-05",
+                  "plug::VEND-GLACIER-101::B-02",
+                  "qty::VEND-BOREAL-102::B-01",
+                  "qty::VEND-BOREAL-102::B-02",
+                  "qty::VEND-BOREAL-102::B-03",
+                  "qty::VEND-BOREAL-102::B-04",
+                  "qty::VEND-BOREAL-102::B-05",
+                  "qty::VEND-BOREAL-102::B-06",
+                  "qty::VEND-CASCADE-103::B-01",
+                  "qty::VEND-CASCADE-103::B-02",
+                  "qty::VEND-CASCADE-103::B-03",
+                  "qty::VEND-CASCADE-103::B-04",
+                  "qty::VEND-CASCADE-103::B-05",
+                  "qty::VEND-CASCADE-103::B-06",
+                  "qty::VEND-GLACIER-101::B-01",
+                  "qty::VEND-GLACIER-101::B-02",
+                  "qty::VEND-GLACIER-101::B-03",
+                  "qty::VEND-GLACIER-101::B-04",
+                  "qty::VEND-GLACIER-101::B-05",
+                  "qty::VEND-GLACIER-101::B-06"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 43,
+                "spurious": [],
+                "vacuous": false
+              },
+              "compliance": {
+                "accuracy": 1.0,
+                "denominator": 21,
+                "matched": [
+                  "1U71FRTAPHGPV0j8ZbysPy::23-6416-2.2.A",
+                  "1U71FRTAPHGPV0j8ZbysPy::RFI-209-R1",
+                  "24iNCLh2XRoOLnCl_iRd1x::23-6416-2.2.A",
+                  "24iNCLh2XRoOLnCl_iRd1x::RFI-209-R1",
+                  "2h3te5_n5S1PVPsLavlH8L::23-6416-2.2.A",
+                  "2h3te5_n5S1PVPsLavlH8L::RFI-209-R1",
+                  "VEND-BOREAL-102::23-6416-2.2.A",
+                  "VEND-BOREAL-102::23-6416-2.3.A",
+                  "VEND-BOREAL-102::23-6416-2.4.A",
+                  "VEND-BOREAL-102::23-6416-2.5.A",
+                  "VEND-BOREAL-102::RFI-209-R1",
+                  "VEND-CASCADE-103::23-6416-2.2.A",
+                  "VEND-CASCADE-103::23-6416-2.3.A",
+                  "VEND-CASCADE-103::23-6416-2.4.A",
+                  "VEND-CASCADE-103::23-6416-2.5.A",
+                  "VEND-CASCADE-103::RFI-209-R1",
+                  "VEND-GLACIER-101::23-6416-2.2.A",
+                  "VEND-GLACIER-101::23-6416-2.3.A",
+                  "VEND-GLACIER-101::23-6416-2.4.A",
+                  "VEND-GLACIER-101::23-6416-2.5.A",
+                  "VEND-GLACIER-101::RFI-209-R1"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 21,
+                "spurious": [],
+                "vacuous": false
+              },
+              "governance": {
+                "accuracy": 1.0,
+                "denominator": 10,
+                "matched": [
+                  "package::decision",
+                  "package::findings",
+                  "package::recommended_vendor",
+                  "package::requires_human_approval",
+                  "vendor::VEND-BOREAL-102::decision",
+                  "vendor::VEND-BOREAL-102::reasons",
+                  "vendor::VEND-CASCADE-103::decision",
+                  "vendor::VEND-CASCADE-103::reasons",
+                  "vendor::VEND-GLACIER-101::decision",
+                  "vendor::VEND-GLACIER-101::reasons"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 10,
+                "spurious": [],
+                "vacuous": false
+              },
+              "prequal": {
+                "accuracy": 1.0,
+                "denominator": 3,
+                "matched": [
+                  "VEND-BOREAL-102",
+                  "VEND-CASCADE-103",
+                  "VEND-GLACIER-101"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 3,
+                "spurious": [],
+                "vacuous": false
+              },
+              "schedule": {
+                "accuracy": 1.0,
+                "denominator": 5,
+                "matched": [
+                  "VEND-BOREAL-102::M-22",
+                  "VEND-CASCADE-103::M-22",
+                  "VEND-GLACIER-101::M-22",
+                  "equiv::VEND-CASCADE-103::CH-DELIVERY::TRANE-CENTRAVAC",
+                  "equiv::VEND-CASCADE-103::CH-DELIVERY::YORK-YK"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 5,
+                "spurious": [],
+                "vacuous": false
+              }
+            },
+            "vacuous": false
+          },
+          "verdict_calibration": {
+            "per_verdict": {
+              "ALERT": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 1
+              },
+              "FAIL": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 2
+              },
+              "MANUAL_CHECK": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 1
+              }
+            },
+            "total_gold": 24,
+            "total_predicted": 24,
+            "verdict_distribution": {
+              "ALERT": 1,
+              "FAIL": 2,
+              "MANUAL_CHECK": 1,
+              "NA": 0,
+              "PASS": 20
+            }
+          }
+        }
+      },
+      "profile_id": "aegis_cloud_frontier",
+      "skipped_reason": null,
+      "status": "executed"
+    },
+    {
+      "aggregate": {
+        "cost_status": "computed",
+        "hallucination": {
+          "count": 0,
+          "inconsistencies": 0,
+          "measurement": "validator_service",
+          "rate": 0.0,
+          "rate_basis": "invalid_over_total_citations",
+          "total_citations": 261,
+          "verified_citations": 261
+        },
+        "metrics": {
+          "avg_cost_usd": 0.02,
+          "avg_latency_ms": 167500.0,
+          "hallucination_rate": 0.0,
+          "union_accuracy": 1.0
+        },
+        "modeled_escalation_count": 4,
+        "per_dimension_breakdown": {
+          "denominator": 201,
+          "macro_accuracy": 1.0,
+          "micro_accuracy": 1.0,
+          "numerator": 201,
+          "per_dimension": {
+            "bid": {
+              "accuracy": 1.0,
+              "denominator": 115,
+              "numerator": 115,
+              "vacuous": false
+            },
+            "compliance": {
+              "accuracy": 1.0,
+              "denominator": 46,
+              "numerator": 46,
+              "vacuous": false
+            },
+            "governance": {
+              "accuracy": 1.0,
+              "denominator": 22,
+              "numerator": 22,
+              "vacuous": false
+            },
+            "prequal": {
+              "accuracy": 1.0,
+              "denominator": 7,
+              "numerator": 7,
+              "vacuous": false
+            },
+            "schedule": {
+              "accuracy": 1.0,
+              "denominator": 11,
+              "numerator": 11,
+              "vacuous": false
+            }
+          },
+          "vacuous": false
+        },
+        "verdict_calibration": {
+          "per_verdict": {
+            "ALERT": {
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "precision_reason": null,
+              "recall": 1.0,
+              "recall_reason": null,
+              "tp": 2
+            },
+            "FAIL": {
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "precision_reason": null,
+              "recall": 1.0,
+              "recall_reason": null,
+              "tp": 4
+            },
+            "MANUAL_CHECK": {
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "precision_reason": null,
+              "recall": 1.0,
+              "recall_reason": null,
+              "tp": 1
+            }
+          },
+          "total_gold": 53,
+          "total_predicted": 53,
+          "verdict_distribution": {
+            "ALERT": 2,
+            "FAIL": 4,
+            "MANUAL_CHECK": 1,
+            "NA": 0,
+            "PASS": 46
+          }
+        }
+      },
+      "cost_basis": "modeled",
+      "cost_status": "computed",
+      "description": "Full AEGIS pipeline, local extraction, cloud only for escalated items.",
+      "execution_backend": "deterministic_test",
+      "latency_basis": "modeled",
+      "models": {
+        "inference": "deterministic_fixture",
+        "modeled_fast": "gemini-2.5-flash",
+        "modeled_reason": "gemini-2.5-pro"
+      },
+      "per_package": {
+        "package_a_switchgear": {
+          "cost_status": "computed",
+          "hallucination": {
+            "count": 0,
+            "inconsistencies": 0,
+            "measurement": "validator_service",
+            "rate": 0.0,
+            "rate_basis": "invalid_over_total_citations",
+            "total_citations": 150,
+            "verified_citations": 150
+          },
+          "metrics": {
+            "avg_cost_usd": 0.02,
+            "avg_latency_ms": 167500.0,
+            "hallucination_rate": 0.0,
+            "union_accuracy": 1.0
+          },
+          "modeled_escalation_count": 2,
+          "per_dimension_breakdown": {
+            "denominator": 119,
+            "macro_accuracy": 1.0,
+            "micro_accuracy": 1.0,
+            "numerator": 119,
+            "per_dimension": {
+              "bid": {
+                "accuracy": 1.0,
+                "denominator": 72,
+                "matched": [
+                  "landed::VEND-APEX-001",
+                  "landed::VEND-MERIDIAN-003",
+                  "landed::VEND-NEXUS-004",
+                  "landed::VEND-VOLTCORE-002",
+                  "line::VEND-APEX-001::A-01",
+                  "line::VEND-APEX-001::A-02",
+                  "line::VEND-APEX-001::A-03",
+                  "line::VEND-APEX-001::A-04",
+                  "line::VEND-APEX-001::A-05",
+                  "line::VEND-APEX-001::A-06",
+                  "line::VEND-APEX-001::A-07",
+                  "line::VEND-APEX-001::A-08",
+                  "line::VEND-MERIDIAN-003::A-01",
+                  "line::VEND-MERIDIAN-003::A-02",
+                  "line::VEND-MERIDIAN-003::A-03",
+                  "line::VEND-MERIDIAN-003::A-04",
+                  "line::VEND-MERIDIAN-003::A-05",
+                  "line::VEND-MERIDIAN-003::A-06",
+                  "line::VEND-MERIDIAN-003::A-07",
+                  "line::VEND-MERIDIAN-003::A-08",
+                  "line::VEND-NEXUS-004::A-01",
+                  "line::VEND-NEXUS-004::A-02",
+                  "line::VEND-NEXUS-004::A-03",
+                  "line::VEND-NEXUS-004::A-04",
+                  "line::VEND-NEXUS-004::A-05",
+                  "line::VEND-NEXUS-004::A-06",
+                  "line::VEND-NEXUS-004::A-07",
+                  "line::VEND-NEXUS-004::A-08",
+                  "line::VEND-VOLTCORE-002::A-01",
+                  "line::VEND-VOLTCORE-002::A-02",
+                  "line::VEND-VOLTCORE-002::A-03",
+                  "line::VEND-VOLTCORE-002::A-04",
+                  "line::VEND-VOLTCORE-002::A-05",
+                  "line::VEND-VOLTCORE-002::A-06",
+                  "line::VEND-VOLTCORE-002::A-07",
+                  "line::VEND-VOLTCORE-002::A-08",
+                  "plug::VEND-VOLTCORE-002::A-04",
+                  "plug::VEND-VOLTCORE-002::A-05",
+                  "plug::VEND-VOLTCORE-002::A-06",
+                  "plug::VEND-VOLTCORE-002::A-07",
+                  "qty::VEND-APEX-001::A-01",
+                  "qty::VEND-APEX-001::A-02",
+                  "qty::VEND-APEX-001::A-03",
+                  "qty::VEND-APEX-001::A-04",
+                  "qty::VEND-APEX-001::A-05",
+                  "qty::VEND-APEX-001::A-06",
+                  "qty::VEND-APEX-001::A-07",
+                  "qty::VEND-APEX-001::A-08",
+                  "qty::VEND-MERIDIAN-003::A-01",
+                  "qty::VEND-MERIDIAN-003::A-02",
+                  "qty::VEND-MERIDIAN-003::A-03",
+                  "qty::VEND-MERIDIAN-003::A-04",
+                  "qty::VEND-MERIDIAN-003::A-05",
+                  "qty::VEND-MERIDIAN-003::A-06",
+                  "qty::VEND-MERIDIAN-003::A-07",
+                  "qty::VEND-MERIDIAN-003::A-08",
+                  "qty::VEND-NEXUS-004::A-01",
+                  "qty::VEND-NEXUS-004::A-02",
+                  "qty::VEND-NEXUS-004::A-03",
+                  "qty::VEND-NEXUS-004::A-04",
+                  "qty::VEND-NEXUS-004::A-05",
+                  "qty::VEND-NEXUS-004::A-06",
+                  "qty::VEND-NEXUS-004::A-07",
+                  "qty::VEND-NEXUS-004::A-08",
+                  "qty::VEND-VOLTCORE-002::A-01",
+                  "qty::VEND-VOLTCORE-002::A-02",
+                  "qty::VEND-VOLTCORE-002::A-03",
+                  "qty::VEND-VOLTCORE-002::A-04",
+                  "qty::VEND-VOLTCORE-002::A-05",
+                  "qty::VEND-VOLTCORE-002::A-06",
+                  "qty::VEND-VOLTCORE-002::A-07",
+                  "qty::VEND-VOLTCORE-002::A-08"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 72,
+                "spurious": [],
+                "vacuous": false
+              },
+              "compliance": {
+                "accuracy": 1.0,
+                "denominator": 25,
+                "matched": [
+                  "14NhcO_iTUJRCyZG8md27j::26-2413-2.2.A",
+                  "14NhcO_iTUJRCyZG8md27j::26-2413-2.3.A",
+                  "14NhcO_iTUJRCyZG8md27j::RFI-104-R1",
+                  "1N3Vl1uLzTEgTQoA9i0Dzr::26-2413-2.2.A",
+                  "1N3Vl1uLzTEgTQoA9i0Dzr::26-2413-2.3.A",
+                  "1N3Vl1uLzTEgTQoA9i0Dzr::RFI-104-R1",
+                  "1Q4_STdCHQVQs4ezkZYiOA::26-2413-2.2.A",
+                  "1Q4_STdCHQVQs4ezkZYiOA::26-2413-2.3.A",
+                  "1Q4_STdCHQVQs4ezkZYiOA::RFI-104-R1",
+                  "VEND-APEX-001::26-2413-2.2.A",
+                  "VEND-APEX-001::26-2413-2.3.A",
+                  "VEND-APEX-001::RFI-104-R1",
+                  "VEND-APEX-001::RFI-104-R2",
+                  "VEND-MERIDIAN-003::26-2413-2.2.A",
+                  "VEND-MERIDIAN-003::26-2413-2.3.A",
+                  "VEND-MERIDIAN-003::RFI-104-R1",
+                  "VEND-MERIDIAN-003::RFI-104-R2",
+                  "VEND-NEXUS-004::26-2413-2.2.A",
+                  "VEND-NEXUS-004::26-2413-2.3.A",
+                  "VEND-NEXUS-004::RFI-104-R1",
+                  "VEND-NEXUS-004::RFI-104-R2",
+                  "VEND-VOLTCORE-002::26-2413-2.2.A",
+                  "VEND-VOLTCORE-002::26-2413-2.3.A",
+                  "VEND-VOLTCORE-002::RFI-104-R1",
+                  "VEND-VOLTCORE-002::RFI-104-R2"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 25,
+                "spurious": [],
+                "vacuous": false
+              },
+              "governance": {
+                "accuracy": 1.0,
+                "denominator": 12,
+                "matched": [
+                  "package::decision",
+                  "package::findings",
+                  "package::recommended_vendor",
+                  "package::requires_human_approval",
+                  "vendor::VEND-APEX-001::decision",
+                  "vendor::VEND-APEX-001::reasons",
+                  "vendor::VEND-MERIDIAN-003::decision",
+                  "vendor::VEND-MERIDIAN-003::reasons",
+                  "vendor::VEND-NEXUS-004::decision",
+                  "vendor::VEND-NEXUS-004::reasons",
+                  "vendor::VEND-VOLTCORE-002::decision",
+                  "vendor::VEND-VOLTCORE-002::reasons"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 12,
+                "spurious": [],
+                "vacuous": false
+              },
+              "prequal": {
+                "accuracy": 1.0,
+                "denominator": 4,
+                "matched": [
+                  "VEND-APEX-001",
+                  "VEND-MERIDIAN-003",
+                  "VEND-NEXUS-004",
+                  "VEND-VOLTCORE-002"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 4,
+                "spurious": [],
+                "vacuous": false
+              },
+              "schedule": {
+                "accuracy": 1.0,
+                "denominator": 6,
+                "matched": [
+                  "VEND-APEX-001::M-14",
+                  "VEND-MERIDIAN-003::M-14",
+                  "VEND-NEXUS-004::M-14",
+                  "VEND-VOLTCORE-002::M-14",
+                  "equiv::VEND-MERIDIAN-003::SWGR-DELIVERY::ABB-RELIAGEAR-SG",
+                  "equiv::VEND-MERIDIAN-003::SWGR-DELIVERY::EATON-MAGNUM-PXR"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 6,
+                "spurious": [],
+                "vacuous": false
+              }
+            },
+            "vacuous": false
+          },
+          "verdict_calibration": {
+            "per_verdict": {
+              "ALERT": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 1
+              },
+              "FAIL": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 2
+              },
+              "MANUAL_CHECK": {
+                "fn": 0,
+                "fp": 0,
+                "precision": null,
+                "precision_reason": "no predicted MANUAL_CHECK verdicts (TP + FP = 0)",
+                "recall": null,
+                "recall_reason": "no gold MANUAL_CHECK verdicts (TP + FN = 0)",
+                "tp": 0
+              }
+            },
+            "total_gold": 29,
+            "total_predicted": 29,
+            "verdict_distribution": {
+              "ALERT": 1,
+              "FAIL": 2,
+              "MANUAL_CHECK": 0,
+              "NA": 0,
+              "PASS": 26
+            }
+          }
+        },
+        "package_b_chiller_ood": {
+          "cost_status": "computed",
+          "hallucination": {
+            "count": 0,
+            "inconsistencies": 0,
+            "measurement": "validator_service",
+            "rate": 0.0,
+            "rate_basis": "invalid_over_total_citations",
+            "total_citations": 111,
+            "verified_citations": 111
+          },
+          "metrics": {
+            "avg_cost_usd": 0.02,
+            "avg_latency_ms": 167500.0,
+            "hallucination_rate": 0.0,
+            "union_accuracy": 1.0
+          },
+          "modeled_escalation_count": 2,
+          "per_dimension_breakdown": {
+            "denominator": 82,
+            "macro_accuracy": 1.0,
+            "micro_accuracy": 1.0,
+            "numerator": 82,
+            "per_dimension": {
+              "bid": {
+                "accuracy": 1.0,
+                "denominator": 43,
+                "matched": [
+                  "landed::VEND-BOREAL-102",
+                  "landed::VEND-CASCADE-103",
+                  "landed::VEND-GLACIER-101",
+                  "line::VEND-BOREAL-102::B-01",
+                  "line::VEND-BOREAL-102::B-02",
+                  "line::VEND-BOREAL-102::B-03",
+                  "line::VEND-BOREAL-102::B-04",
+                  "line::VEND-BOREAL-102::B-05",
+                  "line::VEND-BOREAL-102::B-06",
+                  "line::VEND-CASCADE-103::B-01",
+                  "line::VEND-CASCADE-103::B-02",
+                  "line::VEND-CASCADE-103::B-03",
+                  "line::VEND-CASCADE-103::B-04",
+                  "line::VEND-CASCADE-103::B-05",
+                  "line::VEND-CASCADE-103::B-06",
+                  "line::VEND-GLACIER-101::B-01",
+                  "line::VEND-GLACIER-101::B-02",
+                  "line::VEND-GLACIER-101::B-03",
+                  "line::VEND-GLACIER-101::B-04",
+                  "line::VEND-GLACIER-101::B-05",
+                  "line::VEND-GLACIER-101::B-06",
+                  "plug::VEND-BOREAL-102::B-03",
+                  "plug::VEND-BOREAL-102::B-04",
+                  "plug::VEND-BOREAL-102::B-05",
+                  "plug::VEND-GLACIER-101::B-02",
+                  "qty::VEND-BOREAL-102::B-01",
+                  "qty::VEND-BOREAL-102::B-02",
+                  "qty::VEND-BOREAL-102::B-03",
+                  "qty::VEND-BOREAL-102::B-04",
+                  "qty::VEND-BOREAL-102::B-05",
+                  "qty::VEND-BOREAL-102::B-06",
+                  "qty::VEND-CASCADE-103::B-01",
+                  "qty::VEND-CASCADE-103::B-02",
+                  "qty::VEND-CASCADE-103::B-03",
+                  "qty::VEND-CASCADE-103::B-04",
+                  "qty::VEND-CASCADE-103::B-05",
+                  "qty::VEND-CASCADE-103::B-06",
+                  "qty::VEND-GLACIER-101::B-01",
+                  "qty::VEND-GLACIER-101::B-02",
+                  "qty::VEND-GLACIER-101::B-03",
+                  "qty::VEND-GLACIER-101::B-04",
+                  "qty::VEND-GLACIER-101::B-05",
+                  "qty::VEND-GLACIER-101::B-06"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 43,
+                "spurious": [],
+                "vacuous": false
+              },
+              "compliance": {
+                "accuracy": 1.0,
+                "denominator": 21,
+                "matched": [
+                  "1U71FRTAPHGPV0j8ZbysPy::23-6416-2.2.A",
+                  "1U71FRTAPHGPV0j8ZbysPy::RFI-209-R1",
+                  "24iNCLh2XRoOLnCl_iRd1x::23-6416-2.2.A",
+                  "24iNCLh2XRoOLnCl_iRd1x::RFI-209-R1",
+                  "2h3te5_n5S1PVPsLavlH8L::23-6416-2.2.A",
+                  "2h3te5_n5S1PVPsLavlH8L::RFI-209-R1",
+                  "VEND-BOREAL-102::23-6416-2.2.A",
+                  "VEND-BOREAL-102::23-6416-2.3.A",
+                  "VEND-BOREAL-102::23-6416-2.4.A",
+                  "VEND-BOREAL-102::23-6416-2.5.A",
+                  "VEND-BOREAL-102::RFI-209-R1",
+                  "VEND-CASCADE-103::23-6416-2.2.A",
+                  "VEND-CASCADE-103::23-6416-2.3.A",
+                  "VEND-CASCADE-103::23-6416-2.4.A",
+                  "VEND-CASCADE-103::23-6416-2.5.A",
+                  "VEND-CASCADE-103::RFI-209-R1",
+                  "VEND-GLACIER-101::23-6416-2.2.A",
+                  "VEND-GLACIER-101::23-6416-2.3.A",
+                  "VEND-GLACIER-101::23-6416-2.4.A",
+                  "VEND-GLACIER-101::23-6416-2.5.A",
+                  "VEND-GLACIER-101::RFI-209-R1"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 21,
+                "spurious": [],
+                "vacuous": false
+              },
+              "governance": {
+                "accuracy": 1.0,
+                "denominator": 10,
+                "matched": [
+                  "package::decision",
+                  "package::findings",
+                  "package::recommended_vendor",
+                  "package::requires_human_approval",
+                  "vendor::VEND-BOREAL-102::decision",
+                  "vendor::VEND-BOREAL-102::reasons",
+                  "vendor::VEND-CASCADE-103::decision",
+                  "vendor::VEND-CASCADE-103::reasons",
+                  "vendor::VEND-GLACIER-101::decision",
+                  "vendor::VEND-GLACIER-101::reasons"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 10,
+                "spurious": [],
+                "vacuous": false
+              },
+              "prequal": {
+                "accuracy": 1.0,
+                "denominator": 3,
+                "matched": [
+                  "VEND-BOREAL-102",
+                  "VEND-CASCADE-103",
+                  "VEND-GLACIER-101"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 3,
+                "spurious": [],
+                "vacuous": false
+              },
+              "schedule": {
+                "accuracy": 1.0,
+                "denominator": 5,
+                "matched": [
+                  "VEND-BOREAL-102::M-22",
+                  "VEND-CASCADE-103::M-22",
+                  "VEND-GLACIER-101::M-22",
+                  "equiv::VEND-CASCADE-103::CH-DELIVERY::TRANE-CENTRAVAC",
+                  "equiv::VEND-CASCADE-103::CH-DELIVERY::YORK-YK"
+                ],
+                "mismatched": [],
+                "missing": [],
+                "numerator": 5,
+                "spurious": [],
+                "vacuous": false
+              }
+            },
+            "vacuous": false
+          },
+          "verdict_calibration": {
+            "per_verdict": {
+              "ALERT": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 1
+              },
+              "FAIL": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 2
+              },
+              "MANUAL_CHECK": {
+                "fn": 0,
+                "fp": 0,
+                "precision": 1.0,
+                "precision_reason": null,
+                "recall": 1.0,
+                "recall_reason": null,
+                "tp": 1
+              }
+            },
+            "total_gold": 24,
+            "total_predicted": 24,
+            "verdict_distribution": {
+              "ALERT": 1,
+              "FAIL": 2,
+              "MANUAL_CHECK": 1,
+              "NA": 0,
+              "PASS": 20
+            }
+          }
+        }
+      },
+      "profile_id": "aegis_hybrid_pareto",
+      "skipped_reason": null,
+      "status": "executed"
+    }
+  ],
+  "results_digest": "86be69a15ed40f0296e8b48fec237eb57663111a1d95e3d6d77e329aecde7b61",
+  "schema_version": 1,
+  "scoring_config": {
+    "empty_set_policy": "vacuous_1.0_excluded_from_micro",
+    "tolerances": {
+      "compliance_value_abs": 1e-06,
+      "usd_abs": 0.01
+    }
+  }
+}

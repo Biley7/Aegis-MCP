@@ -913,12 +913,20 @@ async def run_procurement_pipeline(
     transport: Any = None,
     stage_observer: Callable[[StageName], None] | None = None,
     monotonic: Callable[[], float] | None = None,
+    stage_completed_observer: Callable[[StageExecutionStatus], None] | None = None,
 ) -> PipelineRun:
     """Run the six stages in :data:`STAGE_ORDER` for one package.
 
     ``now`` (UTC-aware) is the single clock handed to every agent and service; ``monotonic``
     (seconds, default ``time.perf_counter``) times the stages. ``stage_observer`` is called
     with each stage name immediately before that stage runs (not for a ``SKIPPED`` stage).
+    ``stage_completed_observer`` (optional, default ``None`` = no change in behavior) is
+    called with each :class:`StageExecutionStatus` right after it is recorded, once per
+    stage in :data:`STAGE_ORDER`: after a stage succeeds, after a recoverable failure, for a
+    ``SKIPPED`` stage, and for each later stage skipped when a non-recoverable stage fails
+    (the failed stage first, then the halted ones). It is not called when an
+    ``AirGapViolationError`` or ``PipelineInputError`` propagates. An exception raised by
+    the observer propagates like any other error from the orchestrator.
     ``backend`` overrides ``AEGIS_LLM_BACKEND`` and ``transport`` is forwarded to the
     specialists' adapter (tests). ``stages`` always holds six entries in
     :data:`STAGE_ORDER` with ``sequence_no`` 1..6 (Req 16.7).
@@ -978,11 +986,17 @@ async def run_procurement_pipeline(
     def offset_ms(t: float) -> float:
         return (t - pipeline_start) * 1000.0
 
+    def record(status: StageExecutionStatus) -> None:
+        """Append a stage status, then notify the completion observer (if any)."""
+        statuses.append(status)
+        if stage_completed_observer is not None:
+            stage_completed_observer(status)
+
     def skip_stage(stage: StageName, reason: str) -> None:
         """Record a specialist stage that cannot run because its curated input is missing."""
         sequence_no = next_sequence_no(stage)
         logger.warning("pipeline %s: stage %s skipped: %s", package_id, stage, reason)
-        statuses.append(
+        record(
             StageExecutionStatus(
                 stage=stage, sequence_no=sequence_no, status=StageStatus.SKIPPED, reason=reason
             )
@@ -1017,7 +1031,7 @@ async def run_procurement_pipeline(
             finished = tick()
             error = _safe_error(exc, settings)
             logger.error("pipeline %s: stage %s failed: %s", package_id, stage, error)
-            statuses.append(
+            record(
                 StageExecutionStatus(
                     stage=stage,
                     sequence_no=sequence_no,
@@ -1032,13 +1046,13 @@ async def run_procurement_pipeline(
                 stage_failures.append(f"{stage.value} EXECUTION_FAILED ({error})")
                 return None
             halted = f"pipeline halted: {stage.value} EXECUTION_FAILED"
-            statuses.extend(
-                StageExecutionStatus(
-                    stage=s, sequence_no=i, status=StageStatus.SKIPPED, reason=halted
-                )
-                for i, s in enumerate(STAGE_ORDER, start=1)
-                if i > sequence_no
-            )
+            for i, s in enumerate(STAGE_ORDER, start=1):
+                if i > sequence_no:
+                    record(
+                        StageExecutionStatus(
+                            stage=s, sequence_no=i, status=StageStatus.SKIPPED, reason=halted
+                        )
+                    )
             raise PipelineStageError(stage, tuple(statuses), outputs, error) from exc
         finished = tick()
         duration_ms = (finished - started) * 1000.0
@@ -1053,7 +1067,7 @@ async def run_procurement_pipeline(
                     latency_ms=duration_ms,
                 )
             )
-        statuses.append(
+        record(
             StageExecutionStatus(
                 stage=stage,
                 sequence_no=sequence_no,

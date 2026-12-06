@@ -27,6 +27,7 @@ dependencies = [
 
 [project.scripts]
 aegis-mcp = "aegis_procure.server:main"
+aegis-api = "aegis_procure.api:main"
 
 [dependency-groups]
 dev = [
@@ -40,7 +41,7 @@ packages = ["src/aegis_procure"]
 [tool.ruff]
 line-length = 100
 target-version = "py311"
-src = ["src", "tests"]
+src = ["src", "tests", "benchmarks"]
 # Spec documents under .kiro/ are not code; ruff 0.17 formats Python fences in Markdown.
 extend-exclude = [".kiro"]
 
@@ -54,4 +55,4 @@ indent-style = "space"
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 asyncio_mode = "auto"
-pythonpath = ["src"]
+pythonpath = ["src", "."]

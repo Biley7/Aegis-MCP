@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "notice": "MODELED ASSUMPTIONS; not billing data; not real-world measurements",
+  "basis": "Illustrative round numbers chosen by the benchmark authors to make cost and latency comparable in deterministic_test mode. They are not vendor price quotes, invoices or timings measured on any machine.",
+  "as_of": "2026-01-01 (assumption date, not a price-list date)",
+  "prices_per_1m_tokens_usd": {
+    "cloud_fast": {
+      "input": 0.5,
+      "output": 2.0,
+      "basis": "Illustrative round number for a fast cloud tier; not a published price.",
+      "as_of": "2026-01-01 (assumption date)"
+    },
+    "cloud_reason": {
+      "input": 2.0,
+      "output": 10.0,
+      "basis": "Illustrative round number for a deep-reasoning cloud tier; not a published price.",
+      "as_of": "2026-01-01 (assumption date)"
+    }
+  },
+  "profiles": {
+    "naive_single_prompt": {
+      "cost_model": "zero_local",
+      "basis": "Deterministic baseline reads text only and calls no model; modeled cost is 0.0.",
+      "as_of": "2026-01-01 (assumption date)",
+      "specialist_calls": {},
+      "latency_ms_per_stage": {
+        "baseline": 800
+      }
+    },
+    "aegis_airgapped_local": {
+      "cost_model": "zero_local",
+      "basis": "Local inference on owned hardware; no per-token charge is modeled.",
+      "as_of": "2026-01-01 (assumption date)",
+      "specialist_calls": {
+        "compliance": {"calls": 3, "input_tokens": 3000, "output_tokens": 600},
+        "bid_leveling": {"calls": 4, "input_tokens": 2500, "output_tokens": 500},
+        "schedule_risk": {"calls": 2, "input_tokens": 2000, "output_tokens": 400},
+        "prequalification": {"calls": 2, "input_tokens": 1500, "output_tokens": 300}
+      },
+      "latency_ms_per_stage": {
+        "compliance": 45000,
+        "bid_leveling": 60000,
+        "schedule_risk": 30000,
+        "prequalification": 20000,
+        "validator": 2000,
+        "hcail_gate": 500
+      }
+    },
+    "aegis_cloud_frontier": {
+      "cost_model": "cloud_priced",
+      "basis": "Every specialist call is modeled as a cloud call at the illustrative tier price; no real API charge is implied.",
+      "as_of": "2026-01-01 (assumption date)",
+      "specialist_calls": {
+        "compliance": {"tier": "cloud_reason", "calls": 3, "input_tokens": 3000, "output_tokens": 600},
+        "bid_leveling": {"tier": "cloud_fast", "calls": 4, "input_tokens": 2500, "output_tokens": 500},
+        "schedule_risk": {"tier": "cloud_reason", "calls": 2, "input_tokens": 2000, "output_tokens": 400},
+        "prequalification": {"tier": "cloud_fast", "calls": 2, "input_tokens": 1500, "output_tokens": 300}
+      },
+      "latency_ms_per_stage": {
+        "compliance": 9000,
+        "bid_leveling": 12000,
+        "schedule_risk": 6000,
+        "prequalification": 4000,
+        "validator": 2000,
+        "hcail_gate": 500
+      }
+    },
+    "aegis_hybrid_pareto": {
+      "cost_model": "hybrid_escalation",
+      "basis": "Specialist calls run locally at zero modeled cost. Each escalated item (ALERT or MANUAL_CHECK verdict, unresolved bid line) adds one modeled cloud call.",
+      "as_of": "2026-01-01 (assumption date)",
+      "specialist_calls": {
+        "compliance": {"calls": 3, "input_tokens": 3000, "output_tokens": 600},
+        "bid_leveling": {"calls": 4, "input_tokens": 2500, "output_tokens": 500},
+        "schedule_risk": {"calls": 2, "input_tokens": 2000, "output_tokens": 400},
+        "prequalification": {"calls": 2, "input_tokens": 1500, "output_tokens": 300}
+      },
+      "escalation": {
+        "tier": "cloud_reason",
+        "input_tokens_per_item": 2500,
+        "output_tokens_per_item": 500,
+        "latency_ms_per_item": 5000
+      },
+      "latency_ms_per_stage": {
+        "compliance": 45000,
+        "bid_leveling": 60000,
+        "schedule_risk": 30000,
+        "prequalification": 20000,
+        "validator": 2000,
+        "hcail_gate": 500
+      }
+    }
+  }
+}

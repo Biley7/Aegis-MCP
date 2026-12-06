@@ -123,6 +123,9 @@ class AuditEntryKind(StrEnum):
     HUMAN_APPROVAL = "HUMAN_APPROVAL"
     HUMAN_REJECTION = "HUMAN_REJECTION"
     FINAL_AUTHORIZATION = "FINAL_AUTHORIZATION"
+    #: Human request for clarification on a gate decision. Not a review: it neither approves
+    #: nor rejects, so it does not count in ``_reviews`` and a later approval stays possible.
+    HUMAN_CLARIFICATION_REQUEST = "HUMAN_CLARIFICATION_REQUEST"
 
 
 _MACHINE_KINDS: Final = frozenset({AuditEntryKind.GATE_DECISION})
@@ -427,6 +430,22 @@ class HcailAuditTrail:
         self._entries: list[ChainedAuditEntry] = []
         if path is not None and path.exists():
             self._load(path)
+
+    @classmethod
+    def from_entries(cls, entries: Iterable[ChainedAuditEntry]) -> HcailAuditTrail:
+        """Rebuild an in-memory trail (no file) from sealed entries.
+
+        Raises :class:`AuditTrailIntegrityError` if an item is not a ``ChainedAuditEntry`` or
+        the hash chain does not verify.
+        """
+        items = tuple(entries)
+        if not all(isinstance(e, ChainedAuditEntry) for e in items):
+            raise AuditTrailIntegrityError("from_entries() takes ChainedAuditEntry objects")
+        trail = cls()
+        trail._entries = list(items)
+        if not trail.verify_chain():
+            raise AuditTrailIntegrityError("audit trail hash chain is broken")
+        return trail
 
     def _load(self, path: Path) -> None:
         with path.open("r", encoding="utf-8") as fh:
@@ -987,7 +1006,12 @@ def _gate_entry(trail: HcailAuditTrail, outcome: GateOutcome) -> ChainedAuditEnt
 
 
 def _reviews(trail: HcailAuditTrail, gate_entry_id: str) -> list[ChainedAuditEntry]:
-    return [e for e in trail.entries() if e.subject_entry_id == gate_entry_id]
+    return [
+        e
+        for e in trail.entries()
+        if e.subject_entry_id == gate_entry_id
+        and e.kind is not AuditEntryKind.HUMAN_CLARIFICATION_REQUEST
+    ]
 
 
 def record_human_approval(

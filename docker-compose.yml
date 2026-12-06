@@ -1,0 +1,113 @@
+# AEGIS-PROCURE compose definitions. No profile starts by default; choose one:
+#   docker compose --profile airgapped run --rm aegis-airgapped [args]
+#   docker compose --profile cloud up
+#
+# Image construction (`docker compose build`) needs network access or pre-loaded
+# images and a uv cache (see Dockerfile). RUNNING a container does not.
+#
+# No secret is stored in this file. Never create or commit a `.env` containing
+# keys into the image; compose may read a local `.env` for ${...} substitution
+# only, and `.dockerignore` keeps it out of the build context.
+
+name: aegis-procure
+
+services:
+  # ---------------------------------------------------------------------------
+  # Air-gapped profile. Strict in-process guard + Docker-level isolation.
+  #
+  # LIMITATIONS (by design, not bugs):
+  #  * Port publishing: publishing a port needs the server to listen on a
+  #    non-loopback address inside the container (0.0.0.0). Strict air-gap mode
+  #    refuses that, so this service binds 127.0.0.1 and publishes NO port. The
+  #    API is reachable only from inside the container. Use it for run/exec
+  #    workflows, for example:
+  #      docker compose --profile airgapped run --rm aegis-airgapped --help
+  #      docker compose --profile airgapped up -d aegis-airgapped
+  #      docker compose --profile airgapped exec aegis-airgapped \
+  #        python -c "import httpx; print(httpx.get('http://127.0.0.1:8000/health').text)"
+  #  * Ollama: inside a container, 127.0.0.1 is the container itself, not the
+  #    host, and the internal network has no route to the host. A host Ollama
+  #    is therefore NOT reachable, and AEGIS_LLM_BACKEND=live will not find it.
+  #    For live local-model serving, run natively with ./run_airgapped.sh.
+  #    The default backend here is the deterministic_test backend.
+  # ---------------------------------------------------------------------------
+  aegis-airgapped:
+    profiles: ["airgapped"]
+    build: .
+    image: aegis-procure:local
+    command: ["--host", "127.0.0.1", "--port", "8000"]
+    environment:
+      AEGIS_MODE: airgapped
+      AEGIS_AIRGAP_STRICT: "1"
+      AEGIS_LLM_BACKEND: ${AEGIS_LLM_BACKEND:-deterministic_test}
+      AEGIS_RUN_STORE_PATH: /app/data/aegis_runs.sqlite
+      HF_HUB_OFFLINE: "1"
+      # Deliberately no GEMINI_API_KEY and no other credential.
+    networks:
+      - airgapped_internal
+    # No `ports:` on purpose (see limitations above).
+    volumes:
+      - aegis_data:/app/data
+      - aegis_benchmarks:/app/benchmarks
+    # Optional hardening: uncomment for a read-only root filesystem. The named
+    # volumes stay writable; /tmp needs a tmpfs.
+    # read_only: true
+    # tmpfs:
+    #   - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+    # -------------------------------------------------------------------------
+    # OPTIONAL, NON-DEFAULT, LINUX-ONLY operator choice: host networking.
+    # Lets the container reach a host Ollama on 127.0.0.1:11434 and expose the
+    # API on the host loopback. TRADE-OFF: the container shares the host network
+    # namespace, so Docker-level network isolation (the internal network) is
+    # GIVEN UP. Only the in-process strict air-gap guard (loopback-only egress)
+    # remains. Prefer ./run_airgapped.sh unless you accept this. To use it,
+    # remove the `networks:` entry above and uncomment:
+    #
+    # network_mode: host
+    # -------------------------------------------------------------------------
+
+  # ---------------------------------------------------------------------------
+  # Cloud profile. Strict mode OFF; the Gemini key comes only from the caller's
+  # environment (no default value, nothing stored in this repository):
+  #   GEMINI_API_KEY=... docker compose --profile cloud up
+  # The container binds 0.0.0.0 so Docker can forward traffic, and the port is
+  # published to the host loopback only. There is no API authentication, so do
+  # not publish it on other interfaces.
+  # ---------------------------------------------------------------------------
+  aegis-cloud:
+    profiles: ["cloud"]
+    build: .
+    image: aegis-procure:local
+    command: ["--host", "0.0.0.0", "--port", "8000", "--allow-remote"]
+    environment:
+      AEGIS_MODE: cloud
+      AEGIS_AIRGAP_STRICT: "0"
+      AEGIS_RUN_STORE_PATH: /app/data/aegis_runs.sqlite
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
+    networks:
+      - cloud_bridge
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - aegis_data:/app/data
+      - aegis_benchmarks:/app/benchmarks
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+networks:
+  airgapped_internal:
+    driver: bridge
+    internal: true
+  cloud_bridge:
+    driver: bridge
+
+volumes:
+  aegis_data:
+  aegis_benchmarks:

@@ -28,3 +28,6 @@ ui/dist/
 *.swp
 .docling_cache/
 .idea/
+
+# Run store (Spec 3)
+data/aegis_runs.sqlite*
