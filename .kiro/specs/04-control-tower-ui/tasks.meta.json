@@ -1,0 +1,621 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Record `git status --short` and `git log -1`, confirm `ui/` state, and snapshot the frozen-path diff baseline": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194120
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560208274
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560372420
+      }
+    ],
+    "1.2 Re-inspect steering, the three prior implementation summaries, `contracts.py`, `api.py`, `run_store.py`, `pipeline.py`, `hcail_gate.py`, and `benchmarks/` and compare with the design's audit table": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194161
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560208325
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560372538
+      }
+    ],
+    "2.1 Create `package.json`, `vite.config.ts` (proxy `/api` to `http://127.0.0.1:8000`, no proxy timeouts), strict `tsconfig`, Tailwind and PostCSS config, `index.html`, `main.tsx`; reuse any existing `ui/` config": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194193
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560378776
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560466539
+      }
+    ],
+    "2.2 Implement `index.css` with light and dark CSS-variable tokens, `.num` and `.mono` utilities, the theme toggle with `localStorage`, and the shared primitives (`VerdictBadge`, `Panel`, `Banner`, `Mono`, `EmptyState`, `Drawer`, `Button`, error boundary)": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194224
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560472004
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560612423
+      }
+    ],
+    "2.3 Implement `Brand.tsx` (28 × 28 chamfered shield, isometric A, `#F59E0B` keystone, `AEGIS-PROCURE` wordmark, `MCP` badge)": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194261
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560473054
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560613288
+      }
+    ],
+    "3.1 Write `types/contracts.ts` mirroring `contracts.py`, the API models, SSE events, benchmark structures, and audit records with exact names and nullability": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194292
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560473683
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560613833
+      }
+    ],
+    "3.2 Write `lib/api.ts` with the eleven typed functions, `ApiError` (status, code, message, request id), `HTTP_<status>` fallback, and status 0 for network failure; it must not import fixtures": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194332
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560619952
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560735711
+      }
+    ],
+    "3.3 Write `scripts/smoke-api.mjs` (Node `fetch`, no framework) that calls each read endpoint and checks the response keys the types rely on": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194405
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560746966
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560906666
+      }
+    ],
+    "4.1 Write `lib/sse.ts` (fetch stream, frame splitter, `id`/`event`/`data` parser, malformed-frame counter, abort support)": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194430
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560620731
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560736346
+      }
+    ],
+    "4.2 Write `hooks/usePipelineRun.ts`: stage reducer with dedupe, `pipeline_completed` then `GET /api/runs/{id}`, `pipeline_error`, premature-close recovery by `run_id`, 60 s waiting notice and Cancel, single-flight guard, no automatic retry, and a user-initiated non-stream fallback that checks for an existing run first": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194450
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560747124
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560907900
+      }
+    ],
+    "5.1 Write `state/store.tsx` (reducer, selectors) and `hooks/useConnection.ts` (health probe, passive 15 s poll while live, manual Reconnect, discard of the other mode's data)": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194468
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560747300
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560908564
+      }
+    ],
+    "5.2 Write `lib/mockFallback.ts` (illustrative fixtures typed by the contracts, non-real vendor ids) and `lib/dataSource.ts` as its only importer; add the offline banner and disable consequential actions in preview": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194486
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560914371
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561017781
+      }
+    ],
+    "5.3 Write `TopBar.tsx` and `TelemetryStrip.tsx` (package, mode, backend selectors with live confirmation, air-gap lock, Run Audit, history selector, provenance button, theme toggle, telemetry fields with \"not reported\" fallback), plus `App.tsx` layout, loading/empty/error states, and the 503 and `CLOUD_NOT_CONFIGURED` cards": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194508
+      },
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561018789
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561249507
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561418006
+      }
+    ],
+    "6.1 Write `PipelineStepper.tsx` (six fixed stages, status, `elapsed_ms`, verdict counts, click navigation; loaded runs use `summary.stages`)": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194534
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561431458
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561565579
+      }
+    ],
+    "6.2 Write `ExecutiveSummary.tsx` (four cards, `ESCALATED — NO AWARD`, governance notice, \"Not reported by backend\" confidence slot, no arithmetic)": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194562
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561431506
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561567024
+      }
+    ],
+    "7.1 Write `BimComplianceView.tsx` (vendor-by-clause matrix grouped on the last `::`, verdict badges, verbatim rationale, Rev A/B `ifc_bim` citations by GUID, unsupported-diff notice, labeled precedence rule)": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194592
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561431571
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561567555
+      }
+    ],
+    "7.2 Write `CitationPopover.tsx` showing only populated citation fields": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194619
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561742144
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561837783
+      }
+    ],
+    "8.1 Write `BidLevelingMatrix.tsx` (price-status chips, plug rows with CWICR ids, four backend totals, separated quote and adjustment regions)": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194644
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561432291
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561568368
+      }
+    ],
+    "8.2 Add the CNP drawer (messages by `round_no`, `message_type`, `termination_reason`, empty state)": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194668
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561742365
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561837883
+      }
+    ],
+    "9.1 Write `ScheduleRiskPanel.tsx` with the Recharts P50/P80/P95 chart, critical-path markers, LD exposure and risk drivers": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194688
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561433074
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561569253
+      }
+    ],
+    "9.2 Add OEM equivalent cards (SKU, description, confidence, documentation URL, verbatim evidence quote, `MANUAL_CHECK` badge)": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194709
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561743426
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561838457
+      }
+    ],
+    "10.1 Write `HcailGatePanel.tsx`: prequalification scorecards, machine recommendation and escalation triggers, review form with validation, and refetch after every action": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194730
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561599748
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561734040
+      }
+    ],
+    "10.2 Add the gated Final Authorization step with the exact eligibility rule and no authorization for rejected or clarification-pending runs": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194752
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561744287
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561839507
+      }
+    ],
+    "10.3 Write `AuditTimeline.tsx` with truncated hashes, the backend-driven chain status, and the unhashed-authorizer-notes label": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194775
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561745012
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561840212
+      }
+    ],
+    "11.1 Write `ParetoBenchmarkView.tsx` (grouped bars, cost-versus-accuracy scatter with optimal markers, table, disclosure banner, modeled and not-measured labels, skipped and unavailable states, benchmark notice)": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194800
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561599796
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561732258
+      }
+    ],
+    "11.2 Write `ProvenanceDrawer.tsx` with four evidence groups, artifact list, CWICR and synthetic disclosures, OEM unverified counts, and error state": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194824
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561600077
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561733409
+      }
+    ],
+    "12.1 Run `npm install`, `npx tsc --noEmit`, `npm run build`, and fix all errors": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194850
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561848512
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796562165549
+      }
+    ],
+    "12.2 Run `uv run pytest tests/ -q` and record the real counts": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194876
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561848561
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796562165867
+      }
+    ],
+    "12.3 Start the API on port 8142 with a temporary run store (`AEGIS_RUN_STORE_PATH` under `/tmp`), deterministic backend, strict air-gap; run `scripts/smoke-api.mjs` covering Package A and B SSE runs, run retrieval and history, audit trail, review then authorize, 409 and 404 shapes, and an OPTIONS preflight; check the `/api` proxy through the Vite dev server; run `AEGIS_PREFLIGHT_ONLY=1 ./run_airgapped.sh`; stop all test servers and confirm none remain": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194917
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796562172702
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796562396914
+      }
+    ],
+    "12.4 Read `benchmarks/results.json` and the test output, then write the root `README.md` with only measured figures, the Mermaid architecture, quickstart, provenance and limitation disclosures": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194938
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796562397724
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796562532313
+      }
+    ],
+    "12.5 Run `git diff --stat -- src/ tests/ data/ benchmarks/ scripts/ pyproject.toml uv.lock` and `git status --short`; revert only changes this spec introduced; write `IMPLEMENTATION_SUMMARY.md` with the 13 required sections and mark the spec complete only if every gate passed": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560194958
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796562532566
+      },
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796562660682
+      }
+    ],
+    "1. Re-run the readiness audit and record the baseline": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560372600
+      }
+    ],
+    "2. Scaffold `ui/` with tooling, theme tokens, and branding": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560613333
+      }
+    ],
+    "3. Typed contracts and API client": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560906703
+      }
+    ],
+    "4. SSE client and pipeline run controller": [
+      {
+        "executionId": "db054ca6-c9d9-4dec-be42-2b1d0dd26389",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796560907936
+      }
+    ],
+    "5. App state, connection and preview mode, shell views": [
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561418054
+      }
+    ],
+    "6. Pipeline stepper and executive summary": [
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561567113
+      }
+    ],
+    "11. Benchmark view and provenance drawer": [
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561733451
+      }
+    ],
+    "7. BIM and clause compliance view": [
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561837828
+      }
+    ],
+    "8. Bid leveling and CNP drawer": [
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561837929
+      }
+    ],
+    "9. Schedule risk and OEM equivalents": [
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561838499
+      }
+    ],
+    "10. H-CAIL console and audit timeline": [
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796561840262
+      }
+    ],
+    "12. README, verification gate, and implementation summary": [
+      {
+        "executionId": "90737483-63c4-44e3-8e85-5bec043bf343",
+        "chatSessionId": "sess_7a0b107b-331a-4ece-be51-027202b07a42",
+        "timestamp": 1796562660757
+      }
+    ]
+  }
+}

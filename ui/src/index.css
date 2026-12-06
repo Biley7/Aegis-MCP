@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --canvas: #f6f6f3;
+  --panel: #ffffff;
+  --border: #e2e2df;
+  --ink: #0f172a;
+  --secondary: #475569;
+  --muted: #64748b;
+  --accent: #1d4ed8;
+
+  /* Verdict tokens: semantic only, never decorative. */
+  --verdict-pass: #059669;
+  --verdict-fail: #dc2626;
+  --verdict-alert: #d97706;
+  --verdict-manual-check: #d97706;
+  --verdict-na: #64748b;
+
+  --shadow-panel: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-drawer: 0 8px 24px rgba(15, 23, 42, 0.14);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --canvas: #090b10;
+  --panel: #131a29; /* card */
+  --border: #27272a;
+  --ink: #f8fafc;
+  --secondary: #cbd5e1;
+  --muted: #94a3b8;
+  --accent: #60a5fa;
+
+  /* Same hues, lightened for contrast on dark surfaces. */
+  --verdict-pass: #34d399;
+  --verdict-fail: #f87171;
+  --verdict-alert: #fbbf24;
+  --verdict-manual-check: #fbbf24;
+  --verdict-na: #94a3b8;
+
+  --shadow-panel: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-drawer: 0 8px 24px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.mono {
+  font-family: ui-monospace, "JetBrains Mono", SFMono-Regular, Menlo, Consolas, monospace;
+}
