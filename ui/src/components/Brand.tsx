@@ -16,39 +16,24 @@ export default function Brand({ className }: BrandProps) {
       }}
     >
       <svg
-        width={28}
-        height={28}
-        viewBox="0 0 28 28"
+        width={32}
+        height={32}
+        viewBox="0 0 32 32"
         fill="none"
         aria-hidden="true"
         focusable="false"
         style={{ display: "block", flex: "none" }}
       >
-        {/* Chamfered shield */}
-        <path
-          d="M8 2 H20 L26 8 V16 L14 26 L2 16 V8 Z"
-          stroke="currentColor"
-          strokeWidth={1.5}
-          strokeLinejoin="miter"
-          fill="none"
-        />
-        {/* Isometric structural A: 30-degree legs, crossbar */}
-        <path
-          d="M8 19 L14 6.5 L20 19"
-          stroke="var(--accent, #1D4ED8)"
-          strokeWidth={1.75}
-          strokeLinejoin="miter"
-          strokeLinecap="butt"
-          fill="none"
-        />
-        <path
-          d="M10.2 15 H17.8"
-          stroke="var(--accent, #1D4ED8)"
-          strokeWidth={1.75}
-          strokeLinecap="butt"
-        />
+        {/* Chamfered shield brackets (Deep Charcoal) */}
+        <path d="M2.1 7 L15 0.4 V4.5 L6.7 8.8 V14.8 L2.1 20.3 Z" fill="var(--ink, #0F172A)" />
+        <path d="M29.9 7 L17 0.4 V4.5 L25.3 8.8 V14.8 L29.9 20.3 Z" fill="var(--ink, #0F172A)" />
+        {/* Isometric structural A (Blueprint Cobalt) */}
+        <path d="M16 5.7 L29.5 22 L25.9 24.4 L16 11.3 L6.1 24.4 L2.5 22 Z" fill="#1D4ED8" />
+        {/* Base plates (Deep Charcoal) */}
+        <path d="M10.6 19.9 L15.2 23.3 V30 L7.4 25.2 Z" fill="var(--ink, #0F172A)" />
+        <path d="M21.4 19.9 L16.8 23.3 V30 L24.6 25.2 Z" fill="var(--ink, #0F172A)" />
         {/* Signal Amber keystone */}
-        <path d="M14 9.5 L16.25 12.5 L14 15.5 L11.75 12.5 Z" fill="#F59E0B" />
+        <path d="M16 14.75 L19.6 18.3 L16 21.8 L12.4 18.3 Z" fill="#F59E0B" />
       </svg>
       <span
         style={{

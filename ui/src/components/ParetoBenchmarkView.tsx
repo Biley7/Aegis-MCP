@@ -36,6 +36,13 @@ const CLOUD_IDS = new Set(["aegis_cloud_frontier", "aegis_hybrid_pareto"]);
 /** Series identity colors. Chosen to be distinct from the five verdict colors. */
 const SERIES_COLORS = ["#2563EB", "#7C3AED", "#0891B2", "#BE185D", "#65A30D", "#475569"];
 
+const PROFILE_COLORS: Record<string, string> = {
+  naive_single_prompt: "#64748B",
+  aegis_airgapped_local: "#059669",
+  aegis_cloud_frontier: "#1D4ED8",
+  aegis_hybrid_pareto: "#D97706",
+};
+
 const tickStyle = { fill: "var(--muted)", fontSize: 11, fontVariantNumeric: "tabular-nums" as const };
 
 const fmtFixed = (n: number, d: number) =>
@@ -120,6 +127,8 @@ function Loaded({ b, preview }: { b: BenchmarksAvailable; preview: boolean }) {
   const executed = b.profiles.filter(isExecuted);
   const skipped = b.profiles.filter((p) => !isExecuted(p));
   const colorOf = (id: string) => {
+    const known = PROFILE_COLORS[id];
+    if (known) return known;
     const i = b.profiles.findIndex((p) => p.profile_id === id);
     return SERIES_COLORS[(i < 0 ? 0 : i) % SERIES_COLORS.length] ?? "#475569";
   };
@@ -237,7 +246,7 @@ function Loaded({ b, preview }: { b: BenchmarksAvailable; preview: boolean }) {
             ) : (
               <div style={{ width: "100%", height: 280 }} aria-label="Scatter of cost against union accuracy">
                 <ResponsiveContainer width="100%" height="100%">
-                  <ScatterChart margin={{ top: 8, right: 16, bottom: 20, left: 0 }}>
+                  <ScatterChart margin={{ top: 8, right: 16, bottom: 28, left: 0 }}>
                     <CartesianGrid stroke="var(--border)" strokeDasharray="3 3" />
                     <XAxis
                       type="number"
@@ -245,7 +254,7 @@ function Loaded({ b, preview }: { b: BenchmarksAvailable; preview: boolean }) {
                       name="Cost"
                       tick={tickStyle}
                       stroke="var(--border)"
-                      label={{ value: costAxis, position: "insideBottom", offset: -10, fill: "var(--muted)", fontSize: 11 }}
+                      label={{ value: costAxis, position: "insideBottom", offset: -16, fill: "var(--muted)", fontSize: 11 }}
                     />
                     <YAxis
                       type="number"
@@ -263,7 +272,7 @@ function Loaded({ b, preview }: { b: BenchmarksAvailable; preview: boolean }) {
                       }}
                     />
                     <Tooltip content={<PointTooltip />} cursor={{ strokeDasharray: "3 3" }} />
-                    <Legend wrapperStyle={{ fontSize: 11, color: "var(--secondary)" }} />
+                    <Legend verticalAlign="top" height={24} wrapperStyle={{ fontSize: 11, color: "var(--secondary)" }} />
                     <Scatter name="Pareto-optimal (diamond)" data={optimalPts} shape="diamond" fill="var(--ink)" />
                     <Scatter name="Not optimal (circle)" data={otherPts} shape="circle" fill="var(--muted)" />
                   </ScatterChart>
@@ -334,7 +343,7 @@ function Loaded({ b, preview }: { b: BenchmarksAvailable; preview: boolean }) {
                     </td>
                     <td className="py-2 pr-3 text-right">{fmtAcc(s.metrics.union_accuracy)}</td>
                     <td className="py-2 pr-3 text-right">{fmtUsd(s.metrics.avg_cost_usd)}</td>
-                    <td className="py-2 pr-3 text-right">{fmtMs(s.metrics.avg_latency_ms)}</td>
+                    <td className="whitespace-nowrap py-2 pr-3 text-right">{fmtMs(s.metrics.avg_latency_ms)}</td>
                     <td className="py-2 pr-3 text-right">
                       {notMeasured ? (
                         <span className="text-muted" title={s.hallucination.rate_basis}>

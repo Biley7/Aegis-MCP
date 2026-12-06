@@ -90,7 +90,7 @@ export default function TopBar({ running, onRunAudit, onLoadRun, onPackageChange
 
         <Field label="Package">
           <select
-            className={`${SELECT_CLASS} max-w-[22rem]`}
+            className={`${SELECT_CLASS} min-w-[300px] max-w-[24rem]`}
             value={selection.packageId}
             disabled={running || state.packages.length === 0}
             onChange={(e) => onPackageChange(e.target.value)}
@@ -139,7 +139,7 @@ export default function TopBar({ running, onRunAudit, onLoadRun, onPackageChange
         </Field>
 
         <div
-          className="flex items-center gap-1.5 self-center text-sm text-secondary"
+          className="flex h-[34px] items-center gap-1.5 self-end text-sm text-secondary"
           title={`${lockText}${runText ? `; ${runText}` : ""}`}
           data-testid="airgap-indicator"
         >

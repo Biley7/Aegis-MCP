@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "aegis-procure": {
+      "command": "uv",
+      "args": ["run", "aegis-mcp"],
+      "env": {
+        "AEGIS_MODE": "airgapped",
+        "AEGIS_AIRGAP_STRICT": "1",
+        "AEGIS_LLM_BACKEND": "deterministic_test"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
