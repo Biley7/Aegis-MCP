@@ -1,0 +1,340 @@
+{
+  "disclosure": "SYNTHETIC TEST FIXTURE DATA. Vendor identities, licenses, EMR, OSHA, bonding and schedule records are fabricated for testing and do not represent real businesses or filings.",
+  "doc_id": "vendor_prequal_registry",
+  "field_semantics": "A null evidence value (license.license_valid, emr, osha_evidence_present, bonding_limit_usd, historical_schedule_variance_days) means the evidence is missing or unresolved; it must be passed to score_vendor as None, never defaulted to a value. When conflicting_evidence is true, conflict_detail lists every disagreeing source entry and the conflict must be surfaced, not resolved. source_refs[field] gives the doc_id/section/quote for a ProvenanceCitation with source_type 'prequal_registry'. license.license_valid is a recorded fixture value, not computed from valid_through against the current date. bonding_limit_usd maps to VendorEvidenceInput.bonding_capacity_usd; bid_value_usd comes from the package's bid leveling, not from this registry.",
+  "schema_version": 1,
+  "vendors": [
+    {
+      "bonding_limit_usd": 5000000.0,
+      "conflict_detail": null,
+      "conflicting_evidence": false,
+      "emr": 0.87,
+      "evidence_status": "COMPLETE",
+      "historical_schedule_variance_days": 0.0,
+      "license": {
+        "jurisdiction": "Synthetic Jurisdiction",
+        "license_valid": true,
+        "number": "SYN-LIC-APEX-0001",
+        "valid_through": "2028-06-30"
+      },
+      "osha_evidence_present": true,
+      "package_id": "package_a_switchgear",
+      "source_refs": {
+        "bonding_limit_usd": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Single-project bonding limit $5,000,000.",
+          "section": "VEND-APEX-001/bonding_limit_usd"
+        },
+        "emr": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Experience Modification Rate 0.87 (current policy year).",
+          "section": "VEND-APEX-001/emr"
+        },
+        "historical_schedule_variance_days": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Average schedule variance 0 days on comparable projects.",
+          "section": "VEND-APEX-001/historical_schedule_variance_days"
+        },
+        "license_valid": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Contractor license SYN-LIC-APEX-0001 active through 2028-06-30.",
+          "section": "VEND-APEX-001/license_valid"
+        },
+        "osha_evidence_present": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "OSHA 300A summary logs for the last three years on file.",
+          "section": "VEND-APEX-001/osha_evidence_present"
+        }
+      },
+      "vendor_id": "VEND-APEX-001",
+      "vendor_name": "Apex Power Systems (synthetic)"
+    },
+    {
+      "bonding_limit_usd": 7000000.0,
+      "conflict_detail": null,
+      "conflicting_evidence": false,
+      "emr": 1.12,
+      "evidence_status": "COMPLETE",
+      "historical_schedule_variance_days": 0.0,
+      "license": {
+        "jurisdiction": "Synthetic Jurisdiction",
+        "license_valid": true,
+        "number": "SYN-LIC-BOREAL-0102",
+        "valid_through": "2027-11-30"
+      },
+      "osha_evidence_present": true,
+      "package_id": "package_b_chiller_ood",
+      "source_refs": {
+        "bonding_limit_usd": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Single-project bonding limit $7,000,000.",
+          "section": "VEND-BOREAL-102/bonding_limit_usd"
+        },
+        "emr": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Experience Modification Rate 1.12 (current policy year).",
+          "section": "VEND-BOREAL-102/emr"
+        },
+        "historical_schedule_variance_days": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Average schedule variance 0 days on comparable projects.",
+          "section": "VEND-BOREAL-102/historical_schedule_variance_days"
+        },
+        "license_valid": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Contractor license SYN-LIC-BOREAL-0102 active through 2027-11-30.",
+          "section": "VEND-BOREAL-102/license_valid"
+        },
+        "osha_evidence_present": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "OSHA 300A summary logs for the last three years on file.",
+          "section": "VEND-BOREAL-102/osha_evidence_present"
+        }
+      },
+      "vendor_id": "VEND-BOREAL-102",
+      "vendor_name": "Boreal Mechanical Contractors (synthetic)"
+    },
+    {
+      "bonding_limit_usd": 6000000.0,
+      "conflict_detail": null,
+      "conflicting_evidence": false,
+      "emr": 0.95,
+      "evidence_status": "COMPLETE",
+      "historical_schedule_variance_days": 4.0,
+      "license": {
+        "jurisdiction": "Synthetic Jurisdiction",
+        "license_valid": false,
+        "number": "SYN-LIC-CASCADE-0103",
+        "valid_through": "2025-06-30"
+      },
+      "osha_evidence_present": true,
+      "package_id": "package_b_chiller_ood",
+      "source_refs": {
+        "bonding_limit_usd": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Single-project bonding limit $6,000,000.",
+          "section": "VEND-CASCADE-103/bonding_limit_usd"
+        },
+        "emr": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Experience Modification Rate 0.95 (current policy year).",
+          "section": "VEND-CASCADE-103/emr"
+        },
+        "historical_schedule_variance_days": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Average schedule variance 4 days late on comparable projects.",
+          "section": "VEND-CASCADE-103/historical_schedule_variance_days"
+        },
+        "license_valid": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Contractor license SYN-LIC-CASCADE-0103 EXPIRED 2025-06-30; no renewal on file.",
+          "section": "VEND-CASCADE-103/license_valid"
+        },
+        "osha_evidence_present": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "OSHA 300A summary logs for the last three years on file.",
+          "section": "VEND-CASCADE-103/osha_evidence_present"
+        }
+      },
+      "vendor_id": "VEND-CASCADE-103",
+      "vendor_name": "Cascade Chiller Works (synthetic)"
+    },
+    {
+      "bonding_limit_usd": 8000000.0,
+      "conflict_detail": null,
+      "conflicting_evidence": false,
+      "emr": 0.82,
+      "evidence_status": "COMPLETE",
+      "historical_schedule_variance_days": 0.0,
+      "license": {
+        "jurisdiction": "Synthetic Jurisdiction",
+        "license_valid": true,
+        "number": "SYN-LIC-GLACIER-0101",
+        "valid_through": "2028-09-30"
+      },
+      "osha_evidence_present": true,
+      "package_id": "package_b_chiller_ood",
+      "source_refs": {
+        "bonding_limit_usd": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Single-project bonding limit $8,000,000.",
+          "section": "VEND-GLACIER-101/bonding_limit_usd"
+        },
+        "emr": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Experience Modification Rate 0.82 (current policy year).",
+          "section": "VEND-GLACIER-101/emr"
+        },
+        "historical_schedule_variance_days": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Average schedule variance 0 days on comparable projects.",
+          "section": "VEND-GLACIER-101/historical_schedule_variance_days"
+        },
+        "license_valid": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Contractor license SYN-LIC-GLACIER-0101 active through 2028-09-30.",
+          "section": "VEND-GLACIER-101/license_valid"
+        },
+        "osha_evidence_present": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "OSHA 300A summary logs for the last three years on file.",
+          "section": "VEND-GLACIER-101/osha_evidence_present"
+        }
+      },
+      "vendor_id": "VEND-GLACIER-101",
+      "vendor_name": "Glacier Thermal Systems (synthetic)"
+    },
+    {
+      "bonding_limit_usd": 4500000.0,
+      "conflict_detail": null,
+      "conflicting_evidence": false,
+      "emr": 0.91,
+      "evidence_status": "COMPLETE",
+      "historical_schedule_variance_days": 21.0,
+      "license": {
+        "jurisdiction": "Synthetic Jurisdiction",
+        "license_valid": true,
+        "number": "SYN-LIC-MERIDIAN-0003",
+        "valid_through": "2028-03-31"
+      },
+      "osha_evidence_present": true,
+      "package_id": "package_a_switchgear",
+      "source_refs": {
+        "bonding_limit_usd": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Single-project bonding limit $4,500,000.",
+          "section": "VEND-MERIDIAN-003/bonding_limit_usd"
+        },
+        "emr": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Experience Modification Rate 0.91 (current policy year).",
+          "section": "VEND-MERIDIAN-003/emr"
+        },
+        "historical_schedule_variance_days": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Average schedule variance 21 days late on comparable projects.",
+          "section": "VEND-MERIDIAN-003/historical_schedule_variance_days"
+        },
+        "license_valid": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Contractor license SYN-LIC-MERIDIAN-0003 active through 2028-03-31.",
+          "section": "VEND-MERIDIAN-003/license_valid"
+        },
+        "osha_evidence_present": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "OSHA 300A summary logs for the last three years on file.",
+          "section": "VEND-MERIDIAN-003/osha_evidence_present"
+        }
+      },
+      "vendor_id": "VEND-MERIDIAN-003",
+      "vendor_name": "Meridian Electrical (synthetic)"
+    },
+    {
+      "bonding_limit_usd": 3500000.0,
+      "conflict_detail": [
+        {
+          "doc_id": "vendor_prequal_registry",
+          "field": "osha_evidence_present",
+          "quote": "Vendor safety program attestation: OSHA 300A summary logs for the last three years provided with the prequalification submittal.",
+          "reported_value": true,
+          "section": "VEND-NEXUS-004/osha_evidence_present/safety_program_attestation",
+          "source": "vendor_safety_program_attestation"
+        },
+        {
+          "doc_id": "vendor_prequal_registry",
+          "field": "osha_evidence_present",
+          "quote": "Registry audit note: OSHA 300A logs not on file; one open safety citation awaiting closure documentation.",
+          "reported_value": false,
+          "section": "VEND-NEXUS-004/osha_evidence_present/registry_audit_note",
+          "source": "registry_audit_note"
+        }
+      ],
+      "conflicting_evidence": true,
+      "emr": 0.98,
+      "evidence_status": "CONFLICTING",
+      "historical_schedule_variance_days": 7.0,
+      "license": {
+        "jurisdiction": "Synthetic Jurisdiction",
+        "license_valid": true,
+        "number": "SYN-LIC-NEXUS-0004",
+        "valid_through": "2027-09-30"
+      },
+      "osha_evidence_present": null,
+      "package_id": "package_a_switchgear",
+      "source_refs": {
+        "bonding_limit_usd": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Single-project bonding limit $3,500,000.",
+          "section": "VEND-NEXUS-004/bonding_limit_usd"
+        },
+        "emr": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Experience Modification Rate 0.98 (current policy year).",
+          "section": "VEND-NEXUS-004/emr"
+        },
+        "historical_schedule_variance_days": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Average schedule variance 7 days late on comparable projects.",
+          "section": "VEND-NEXUS-004/historical_schedule_variance_days"
+        },
+        "license_valid": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Contractor license SYN-LIC-NEXUS-0004 active through 2027-09-30.",
+          "section": "VEND-NEXUS-004/license_valid"
+        },
+        "osha_evidence_present": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "CONFLICTING: vendor attestation and registry audit note disagree on OSHA 300A logs; unresolved, see conflict_detail.",
+          "section": "VEND-NEXUS-004/osha_evidence_present"
+        }
+      },
+      "vendor_id": "VEND-NEXUS-004",
+      "vendor_name": "Nexus Switchgear (synthetic)"
+    },
+    {
+      "bonding_limit_usd": 4000000.0,
+      "conflict_detail": null,
+      "conflicting_evidence": false,
+      "emr": 0.94,
+      "evidence_status": "COMPLETE",
+      "historical_schedule_variance_days": 0.0,
+      "license": {
+        "jurisdiction": "Synthetic Jurisdiction",
+        "license_valid": true,
+        "number": "SYN-LIC-VOLTCORE-0002",
+        "valid_through": "2027-12-31"
+      },
+      "osha_evidence_present": true,
+      "package_id": "package_a_switchgear",
+      "source_refs": {
+        "bonding_limit_usd": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Single-project bonding limit $4,000,000.",
+          "section": "VEND-VOLTCORE-002/bonding_limit_usd"
+        },
+        "emr": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Experience Modification Rate 0.94 (current policy year).",
+          "section": "VEND-VOLTCORE-002/emr"
+        },
+        "historical_schedule_variance_days": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Average schedule variance 0 days on comparable projects.",
+          "section": "VEND-VOLTCORE-002/historical_schedule_variance_days"
+        },
+        "license_valid": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "Contractor license SYN-LIC-VOLTCORE-0002 active through 2027-12-31.",
+          "section": "VEND-VOLTCORE-002/license_valid"
+        },
+        "osha_evidence_present": {
+          "doc_id": "vendor_prequal_registry",
+          "quote": "OSHA 300A summary logs for the last three years on file.",
+          "section": "VEND-VOLTCORE-002/osha_evidence_present"
+        }
+      },
+      "vendor_id": "VEND-VOLTCORE-002",
+      "vendor_name": "VoltCore Industrial (synthetic)"
+    }
+  ]
+}

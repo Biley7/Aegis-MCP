@@ -1,0 +1,1241 @@
+{
+  "bid_lines": [
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-005",
+      "expected_price_status": "PRICED",
+      "line_id": "A-01",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-APEX-001"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "A-02",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-APEX-001"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "A-03",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-APEX-001"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-003",
+      "expected_price_status": "PRICED",
+      "line_id": "A-04",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-APEX-001"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-001",
+      "expected_price_status": "PRICED",
+      "line_id": "A-05",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-APEX-001"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-002",
+      "expected_price_status": "PRICED",
+      "line_id": "A-06",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-APEX-001"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-004",
+      "expected_price_status": "PRICED",
+      "line_id": "A-07",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-APEX-001"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "A-08",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-APEX-001"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-005",
+      "expected_price_status": "PRICED",
+      "line_id": "A-01",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-MERIDIAN-003"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "A-02",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-MERIDIAN-003"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "A-03",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-MERIDIAN-003"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-003",
+      "expected_price_status": "PRICED",
+      "line_id": "A-04",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-MERIDIAN-003"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-001",
+      "expected_price_status": "PRICED",
+      "line_id": "A-05",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-MERIDIAN-003"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-002",
+      "expected_price_status": "PRICED",
+      "line_id": "A-06",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-MERIDIAN-003"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-004",
+      "expected_price_status": "PRICED",
+      "line_id": "A-07",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-MERIDIAN-003"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "A-08",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-MERIDIAN-003"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-005",
+      "expected_price_status": "PRICED",
+      "line_id": "A-01",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-NEXUS-004"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "AMBIGUOUS_TBD",
+      "line_id": "A-02",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-NEXUS-004"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "A-03",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-NEXUS-004"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-003",
+      "expected_price_status": "PRICED",
+      "line_id": "A-04",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-NEXUS-004"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-001",
+      "expected_price_status": "PRICED",
+      "line_id": "A-05",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-NEXUS-004"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-002",
+      "expected_price_status": "PRICED",
+      "line_id": "A-06",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-NEXUS-004"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-004",
+      "expected_price_status": "PRICED",
+      "line_id": "A-07",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-NEXUS-004"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "A-08",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-NEXUS-004"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-005",
+      "expected_price_status": "PRICED",
+      "line_id": "A-01",
+      "quoted_quantity": 2.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-VOLTCORE-002"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "A-02",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-VOLTCORE-002"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "INCLUDED_ZERO",
+      "line_id": "A-03",
+      "quoted_quantity": 2.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-VOLTCORE-002"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-003",
+      "expected_price_status": "BLANK_MISSING",
+      "line_id": "A-04",
+      "quoted_quantity": 2.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-VOLTCORE-002"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-001",
+      "expected_price_status": "FOOTNOTE_EXCLUDED",
+      "line_id": "A-05",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-VOLTCORE-002"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-002",
+      "expected_price_status": "FOOTNOTE_EXCLUDED",
+      "line_id": "A-06",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-VOLTCORE-002"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV26-004",
+      "expected_price_status": "FOOTNOTE_EXCLUDED",
+      "line_id": "A-07",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-VOLTCORE-002"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "A-08",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-VOLTCORE-002"
+    }
+  ],
+  "bim_diffs": [
+    {
+      "change_types": [
+        "PROPERTY_MODIFIED"
+      ],
+      "element_name": "SWGR-MSB-1",
+      "ifc_guid": "14NhcO_iTUJRCyZG8md27j",
+      "property_changes": {
+        "Pset_AegisElectricalRatings.sccr": [
+          65.0,
+          100.0
+        ]
+      }
+    },
+    {
+      "change_types": [
+        "PROPERTY_MODIFIED"
+      ],
+      "element_name": "SWGR-MSB-2",
+      "ifc_guid": "1N3Vl1uLzTEgTQoA9i0Dzr",
+      "property_changes": {
+        "Pset_AegisElectricalRatings.sccr": [
+          65.0,
+          100.0
+        ]
+      }
+    },
+    {
+      "change_types": [
+        "ADDED"
+      ],
+      "element_name": "SWGR-MSB-3",
+      "ifc_guid": "1Q4_STdCHQVQs4ezkZYiOA",
+      "property_changes": {}
+    }
+  ],
+  "cnp_clarifications": [
+    {
+      "expected_termination_reason_deterministic_test": "ROUND_LIMIT_REACHED",
+      "expected_verdict": "MANUAL_CHECK",
+      "line_id": "A-02",
+      "max_rounds": 2,
+      "message_sequence": [
+        "cfp",
+        "propose",
+        "refine"
+      ],
+      "price_status": "AMBIGUOUS_TBD",
+      "vendor_id": "VEND-NEXUS-004"
+    }
+  ],
+  "compliance": [
+    {
+      "citation_doc_ids": [
+        "Spec_Div26_262413",
+        "hyperion_revB"
+      ],
+      "claimed_unit": "V",
+      "claimed_value": 480.0,
+      "clause_id": "26-2413-2.2.A",
+      "expected_verdict": "PASS",
+      "operator": "==",
+      "original_claim": {
+        "unit": "V",
+        "value": 480.0
+      },
+      "parameter": "system_voltage",
+      "required_unit": "V",
+      "required_value": 480.0,
+      "requirement_id": "14NhcO_iTUJRCyZG8md27j::26-2413-2.2.A",
+      "subject_id": "14NhcO_iTUJRCyZG8md27j",
+      "subject_type": "ifc_element",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Spec_Div26_262413",
+        "hyperion_revB"
+      ],
+      "claimed_unit": null,
+      "claimed_value": "Copper",
+      "clause_id": "26-2413-2.3.A",
+      "expected_verdict": "PASS",
+      "operator": "enum_in",
+      "original_claim": {
+        "unit": null,
+        "value": "Copper"
+      },
+      "parameter": "busbar_material",
+      "required_unit": null,
+      "required_value": [
+        "Copper"
+      ],
+      "requirement_id": "14NhcO_iTUJRCyZG8md27j::26-2413-2.3.A",
+      "subject_id": "14NhcO_iTUJRCyZG8md27j",
+      "subject_type": "ifc_element",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "RFI_104_Addendum",
+        "hyperion_revB"
+      ],
+      "claimed_unit": "kA",
+      "claimed_value": 100.0,
+      "clause_id": "RFI-104-R1",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "kA",
+        "value": 100.0
+      },
+      "parameter": "sccr",
+      "required_unit": "kA",
+      "required_value": 100.0,
+      "requirement_id": "14NhcO_iTUJRCyZG8md27j::RFI-104-R1",
+      "subject_id": "14NhcO_iTUJRCyZG8md27j",
+      "subject_type": "ifc_element",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Spec_Div26_262413",
+        "hyperion_revB"
+      ],
+      "claimed_unit": "V",
+      "claimed_value": 480.0,
+      "clause_id": "26-2413-2.2.A",
+      "expected_verdict": "PASS",
+      "operator": "==",
+      "original_claim": {
+        "unit": "V",
+        "value": 480.0
+      },
+      "parameter": "system_voltage",
+      "required_unit": "V",
+      "required_value": 480.0,
+      "requirement_id": "1N3Vl1uLzTEgTQoA9i0Dzr::26-2413-2.2.A",
+      "subject_id": "1N3Vl1uLzTEgTQoA9i0Dzr",
+      "subject_type": "ifc_element",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Spec_Div26_262413",
+        "hyperion_revB"
+      ],
+      "claimed_unit": null,
+      "claimed_value": "Copper",
+      "clause_id": "26-2413-2.3.A",
+      "expected_verdict": "PASS",
+      "operator": "enum_in",
+      "original_claim": {
+        "unit": null,
+        "value": "Copper"
+      },
+      "parameter": "busbar_material",
+      "required_unit": null,
+      "required_value": [
+        "Copper"
+      ],
+      "requirement_id": "1N3Vl1uLzTEgTQoA9i0Dzr::26-2413-2.3.A",
+      "subject_id": "1N3Vl1uLzTEgTQoA9i0Dzr",
+      "subject_type": "ifc_element",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "RFI_104_Addendum",
+        "hyperion_revB"
+      ],
+      "claimed_unit": "kA",
+      "claimed_value": 100.0,
+      "clause_id": "RFI-104-R1",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "kA",
+        "value": 100.0
+      },
+      "parameter": "sccr",
+      "required_unit": "kA",
+      "required_value": 100.0,
+      "requirement_id": "1N3Vl1uLzTEgTQoA9i0Dzr::RFI-104-R1",
+      "subject_id": "1N3Vl1uLzTEgTQoA9i0Dzr",
+      "subject_type": "ifc_element",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Spec_Div26_262413",
+        "hyperion_revB"
+      ],
+      "claimed_unit": "V",
+      "claimed_value": 480.0,
+      "clause_id": "26-2413-2.2.A",
+      "expected_verdict": "PASS",
+      "operator": "==",
+      "original_claim": {
+        "unit": "V",
+        "value": 480.0
+      },
+      "parameter": "system_voltage",
+      "required_unit": "V",
+      "required_value": 480.0,
+      "requirement_id": "1Q4_STdCHQVQs4ezkZYiOA::26-2413-2.2.A",
+      "subject_id": "1Q4_STdCHQVQs4ezkZYiOA",
+      "subject_type": "ifc_element",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Spec_Div26_262413",
+        "hyperion_revB"
+      ],
+      "claimed_unit": null,
+      "claimed_value": "Copper",
+      "clause_id": "26-2413-2.3.A",
+      "expected_verdict": "PASS",
+      "operator": "enum_in",
+      "original_claim": {
+        "unit": null,
+        "value": "Copper"
+      },
+      "parameter": "busbar_material",
+      "required_unit": null,
+      "required_value": [
+        "Copper"
+      ],
+      "requirement_id": "1Q4_STdCHQVQs4ezkZYiOA::26-2413-2.3.A",
+      "subject_id": "1Q4_STdCHQVQs4ezkZYiOA",
+      "subject_type": "ifc_element",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "RFI_104_Addendum",
+        "hyperion_revB"
+      ],
+      "claimed_unit": "kA",
+      "claimed_value": 100.0,
+      "clause_id": "RFI-104-R1",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "kA",
+        "value": 100.0
+      },
+      "parameter": "sccr",
+      "required_unit": "kA",
+      "required_value": 100.0,
+      "requirement_id": "1Q4_STdCHQVQs4ezkZYiOA::RFI-104-R1",
+      "subject_id": "1Q4_STdCHQVQs4ezkZYiOA",
+      "subject_type": "ifc_element",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Apex_Power_Systems",
+        "Spec_Div26_262413"
+      ],
+      "claimed_unit": "V",
+      "claimed_value": 480.0,
+      "clause_id": "26-2413-2.2.A",
+      "expected_verdict": "PASS",
+      "operator": "==",
+      "original_claim": {
+        "unit": "V",
+        "value": 480.0
+      },
+      "parameter": "system_voltage",
+      "required_unit": "V",
+      "required_value": 480.0,
+      "requirement_id": "VEND-APEX-001::26-2413-2.2.A",
+      "subject_id": "VEND-APEX-001",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Apex_Power_Systems",
+        "Spec_Div26_262413"
+      ],
+      "claimed_unit": null,
+      "claimed_value": "Copper",
+      "clause_id": "26-2413-2.3.A",
+      "expected_verdict": "PASS",
+      "operator": "enum_in",
+      "original_claim": {
+        "unit": null,
+        "value": "Copper"
+      },
+      "parameter": "busbar_material",
+      "required_unit": null,
+      "required_value": [
+        "Copper"
+      ],
+      "requirement_id": "VEND-APEX-001::26-2413-2.3.A",
+      "subject_id": "VEND-APEX-001",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Apex_Power_Systems",
+        "RFI_104_Addendum"
+      ],
+      "claimed_unit": "kA",
+      "claimed_value": 100.0,
+      "clause_id": "RFI-104-R1",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "kA",
+        "value": 100.0
+      },
+      "parameter": "sccr",
+      "required_unit": "kA",
+      "required_value": 100.0,
+      "requirement_id": "VEND-APEX-001::RFI-104-R1",
+      "subject_id": "VEND-APEX-001",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Apex_Power_Systems",
+        "RFI_104_Addendum"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "RFI-104-R2",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "dual_feed_ats",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-APEX-001::RFI-104-R2",
+      "subject_id": "VEND-APEX-001",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Meridian_Electrical",
+        "Spec_Div26_262413"
+      ],
+      "claimed_unit": "V",
+      "claimed_value": 480.0,
+      "clause_id": "26-2413-2.2.A",
+      "expected_verdict": "PASS",
+      "operator": "==",
+      "original_claim": {
+        "unit": "V",
+        "value": 480.0
+      },
+      "parameter": "system_voltage",
+      "required_unit": "V",
+      "required_value": 480.0,
+      "requirement_id": "VEND-MERIDIAN-003::26-2413-2.2.A",
+      "subject_id": "VEND-MERIDIAN-003",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Meridian_Electrical",
+        "Spec_Div26_262413"
+      ],
+      "claimed_unit": null,
+      "claimed_value": "Copper",
+      "clause_id": "26-2413-2.3.A",
+      "expected_verdict": "PASS",
+      "operator": "enum_in",
+      "original_claim": {
+        "unit": null,
+        "value": "Copper"
+      },
+      "parameter": "busbar_material",
+      "required_unit": null,
+      "required_value": [
+        "Copper"
+      ],
+      "requirement_id": "VEND-MERIDIAN-003::26-2413-2.3.A",
+      "subject_id": "VEND-MERIDIAN-003",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Meridian_Electrical",
+        "RFI_104_Addendum"
+      ],
+      "claimed_unit": "kA",
+      "claimed_value": 100.0,
+      "clause_id": "RFI-104-R1",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "kA",
+        "value": 100.0
+      },
+      "parameter": "sccr",
+      "required_unit": "kA",
+      "required_value": 100.0,
+      "requirement_id": "VEND-MERIDIAN-003::RFI-104-R1",
+      "subject_id": "VEND-MERIDIAN-003",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Meridian_Electrical",
+        "RFI_104_Addendum"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "RFI-104-R2",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "dual_feed_ats",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-MERIDIAN-003::RFI-104-R2",
+      "subject_id": "VEND-MERIDIAN-003",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Nexus_Switchgear",
+        "Spec_Div26_262413"
+      ],
+      "claimed_unit": "V",
+      "claimed_value": 480.0,
+      "clause_id": "26-2413-2.2.A",
+      "expected_verdict": "PASS",
+      "operator": "==",
+      "original_claim": {
+        "unit": "V",
+        "value": 480.0
+      },
+      "parameter": "system_voltage",
+      "required_unit": "V",
+      "required_value": 480.0,
+      "requirement_id": "VEND-NEXUS-004::26-2413-2.2.A",
+      "subject_id": "VEND-NEXUS-004",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Nexus_Switchgear",
+        "Spec_Div26_262413"
+      ],
+      "claimed_unit": null,
+      "claimed_value": "Copper",
+      "clause_id": "26-2413-2.3.A",
+      "expected_verdict": "PASS",
+      "operator": "enum_in",
+      "original_claim": {
+        "unit": null,
+        "value": "Copper"
+      },
+      "parameter": "busbar_material",
+      "required_unit": null,
+      "required_value": [
+        "Copper"
+      ],
+      "requirement_id": "VEND-NEXUS-004::26-2413-2.3.A",
+      "subject_id": "VEND-NEXUS-004",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Nexus_Switchgear",
+        "RFI_104_Addendum"
+      ],
+      "claimed_unit": "kA",
+      "claimed_value": 100.0,
+      "clause_id": "RFI-104-R1",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "kA",
+        "value": 100.0
+      },
+      "parameter": "sccr",
+      "required_unit": "kA",
+      "required_value": 100.0,
+      "requirement_id": "VEND-NEXUS-004::RFI-104-R1",
+      "subject_id": "VEND-NEXUS-004",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Nexus_Switchgear",
+        "RFI_104_Addendum"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "RFI-104-R2",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "dual_feed_ats",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-NEXUS-004::RFI-104-R2",
+      "subject_id": "VEND-NEXUS-004",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Spec_Div26_262413",
+        "VoltCore_Industrial"
+      ],
+      "claimed_unit": "V",
+      "claimed_value": 480.0,
+      "clause_id": "26-2413-2.2.A",
+      "expected_verdict": "PASS",
+      "operator": "==",
+      "original_claim": {
+        "unit": "V",
+        "value": 480.0
+      },
+      "parameter": "system_voltage",
+      "required_unit": "V",
+      "required_value": 480.0,
+      "requirement_id": "VEND-VOLTCORE-002::26-2413-2.2.A",
+      "subject_id": "VEND-VOLTCORE-002",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Spec_Div26_262413",
+        "VoltCore_Industrial"
+      ],
+      "claimed_unit": null,
+      "claimed_value": "Aluminum",
+      "clause_id": "26-2413-2.3.A",
+      "expected_verdict": "FAIL",
+      "operator": "enum_in",
+      "original_claim": {
+        "unit": null,
+        "value": "Aluminum"
+      },
+      "parameter": "busbar_material",
+      "required_unit": null,
+      "required_value": [
+        "Copper"
+      ],
+      "requirement_id": "VEND-VOLTCORE-002::26-2413-2.3.A",
+      "subject_id": "VEND-VOLTCORE-002",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "RFI_104_Addendum",
+        "VoltCore_Industrial"
+      ],
+      "claimed_unit": "kA",
+      "claimed_value": 65.0,
+      "clause_id": "RFI-104-R1",
+      "expected_verdict": "FAIL",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "kA",
+        "value": 65.0
+      },
+      "parameter": "sccr",
+      "required_unit": "kA",
+      "required_value": 100.0,
+      "requirement_id": "VEND-VOLTCORE-002::RFI-104-R1",
+      "subject_id": "VEND-VOLTCORE-002",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "RFI_104_Addendum",
+        "VoltCore_Industrial"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "RFI-104-R2",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "dual_feed_ats",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-VOLTCORE-002::RFI-104-R2",
+      "subject_id": "VEND-VOLTCORE-002",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    }
+  ],
+  "cwicr_adjustments": [
+    {
+      "cwicr_id": "AEGIS-CWICR-DIV26-003",
+      "cwicr_unit": "section",
+      "cwicr_unit_cost_usd": 3200.0,
+      "line_id": "A-04",
+      "plug_amount_usd": 9600.0,
+      "plug_quantity": 3.0,
+      "reason": "BLANK_MISSING",
+      "vendor_id": "VEND-VOLTCORE-002"
+    },
+    {
+      "cwicr_id": "AEGIS-CWICR-DIV26-001",
+      "cwicr_unit": "LS",
+      "cwicr_unit_cost_usd": 18500.0,
+      "line_id": "A-05",
+      "plug_amount_usd": 18500.0,
+      "plug_quantity": 1.0,
+      "reason": "FOOTNOTE_EXCLUDED",
+      "vendor_id": "VEND-VOLTCORE-002"
+    },
+    {
+      "cwicr_id": "AEGIS-CWICR-DIV26-002",
+      "cwicr_unit": "LS",
+      "cwicr_unit_cost_usd": 24000.0,
+      "line_id": "A-06",
+      "plug_amount_usd": 24000.0,
+      "plug_quantity": 1.0,
+      "reason": "FOOTNOTE_EXCLUDED",
+      "vendor_id": "VEND-VOLTCORE-002"
+    },
+    {
+      "cwicr_id": "AEGIS-CWICR-DIV26-004",
+      "cwicr_unit": "LS",
+      "cwicr_unit_cost_usd": 15000.0,
+      "line_id": "A-07",
+      "plug_amount_usd": 15000.0,
+      "plug_quantity": 1.0,
+      "reason": "FOOTNOTE_EXCLUDED",
+      "vendor_id": "VEND-VOLTCORE-002"
+    }
+  ],
+  "equivalents": [
+    {
+      "candidate_oem_sku": "ABB-RELIAGEAR-SG",
+      "citation_doc_id": "oem_equivalents",
+      "description_prefix": "MANUAL_CHECK:",
+      "equipment_category": "lv_switchgear",
+      "evaluated_criteria": [
+        {
+          "attribute": "max_voltage_vac",
+          "governing_clause_id": "26-2413-2.2.A",
+          "outcome": "PASS",
+          "requirement_parameter": "system_voltage_v"
+        },
+        {
+          "attribute": "max_short_circuit_rating_ka",
+          "governing_clause_id": "RFI-104-R1",
+          "outcome": "UNVERIFIED",
+          "requirement_parameter": "sccr_ka"
+        },
+        {
+          "attribute": "bus_conductor_material",
+          "governing_clause_id": "26-2413-2.3.A",
+          "outcome": "UNVERIFIED",
+          "requirement_parameter": "busbar_material"
+        }
+      ],
+      "expected_match_type": "MANUAL_CHECK",
+      "match_confidence": 0.0,
+      "original_requirement_id": "VEND-MERIDIAN-003::SWGR-DELIVERY",
+      "vendor_id": "VEND-MERIDIAN-003"
+    },
+    {
+      "candidate_oem_sku": "EATON-MAGNUM-PXR",
+      "citation_doc_id": "oem_equivalents",
+      "description_prefix": null,
+      "equipment_category": "lv_switchgear",
+      "evaluated_criteria": [
+        {
+          "attribute": "max_voltage_vac",
+          "governing_clause_id": "26-2413-2.2.A",
+          "outcome": "PASS",
+          "requirement_parameter": "system_voltage_v"
+        },
+        {
+          "attribute": "max_short_circuit_rating_ka",
+          "governing_clause_id": "RFI-104-R1",
+          "outcome": "PASS",
+          "requirement_parameter": "sccr_ka"
+        },
+        {
+          "attribute": "bus_conductor_material",
+          "governing_clause_id": "26-2413-2.3.A",
+          "outcome": "PASS",
+          "requirement_parameter": "busbar_material"
+        }
+      ],
+      "expected_match_type": "ACCEPTABLE_EQUIVALENT",
+      "match_confidence": 0.8,
+      "original_requirement_id": "VEND-MERIDIAN-003::SWGR-DELIVERY",
+      "vendor_id": "VEND-MERIDIAN-003"
+    }
+  ],
+  "generation_method": "scenario_definition",
+  "hcail": {
+    "escalating_bim_findings": [],
+    "expected_validation_is_valid": true,
+    "package_decision": "RECOMMEND_AWARD",
+    "per_vendor": {
+      "VEND-APEX-001": "RECOMMEND_AWARD",
+      "VEND-MERIDIAN-003": "HOLD_FOR_CLARIFICATION",
+      "VEND-NEXUS-004": "ESCALATE_MANUAL_CHECK",
+      "VEND-VOLTCORE-002": "HOLD_FOR_CLARIFICATION"
+    },
+    "per_vendor_reasons": {
+      "VEND-APEX-001": [],
+      "VEND-MERIDIAN-003": [
+        "LD_EXPOSURE"
+      ],
+      "VEND-NEXUS-004": [
+        "PREQUAL_ALERT",
+        "UNRESOLVED_BID_LINE:A-02"
+      ],
+      "VEND-VOLTCORE-002": [
+        "COMPLIANCE_FAIL:26-2413-2.3.A",
+        "COMPLIANCE_FAIL:RFI-104-R1"
+      ]
+    },
+    "recommendation_is_not_award": true,
+    "recommended_vendor_id": "VEND-APEX-001",
+    "requires_human_approval": true
+  },
+  "key_conventions": {
+    "bid_lines": "(vendor_id, line_id); line_id = Bid Form Item Code",
+    "bim_diffs": "ifc_guid",
+    "citation_doc_id": "file stem of the cited artifact (spec / RFI / quote PDF, IFC file e.g. hyperion_revB, cwicr_rates, oem_equivalents, vendor_prequal_registry)",
+    "cnp_clarifications": "(vendor_id, line_id)",
+    "compliance": "requirement_id = '{subject_id}::{clause_id}'; subject_id = vendor_id (declaration check) or ifc_guid (BIM element of the latest revision); clause_id = governing clause",
+    "cwicr_adjustments": "(vendor_id, line_id) -> cwicr_id",
+    "equivalents": "original_requirement_id = '{vendor_id}::{vendor_lead_time_node_id}', candidate_oem_sku = OEM catalog family key",
+    "landed_cost": "vendor_id",
+    "prequal": "vendor_id",
+    "quantity_reconciliation": "(vendor_id, line_id)",
+    "schedule": "forecast_node_id = '{vendor_id}::{ld_milestone_node_id}'"
+  },
+  "landed_cost": [
+    {
+      "base_quoted_total_usd": 1380000.0,
+      "landed_cost_complete": true,
+      "plug_cost_total_usd": 0.0,
+      "revision_adjustment_total_usd": 0.0,
+      "true_landed_cost_usd": 1380000.0,
+      "unresolved_line_ids": [],
+      "vendor_id": "VEND-APEX-001"
+    },
+    {
+      "base_quoted_total_usd": 1295000.0,
+      "landed_cost_complete": true,
+      "plug_cost_total_usd": 0.0,
+      "revision_adjustment_total_usd": 0.0,
+      "true_landed_cost_usd": 1295000.0,
+      "unresolved_line_ids": [],
+      "vendor_id": "VEND-MERIDIAN-003"
+    },
+    {
+      "base_quoted_total_usd": 1310000.0,
+      "landed_cost_complete": false,
+      "plug_cost_total_usd": 0.0,
+      "revision_adjustment_total_usd": 0.0,
+      "true_landed_cost_usd": 1310000.0,
+      "unresolved_line_ids": [
+        "A-02"
+      ],
+      "vendor_id": "VEND-NEXUS-004"
+    },
+    {
+      "base_quoted_total_usd": 1140000.0,
+      "landed_cost_complete": true,
+      "plug_cost_total_usd": 67100.0,
+      "revision_adjustment_total_usd": 455000.0,
+      "true_landed_cost_usd": 1662100.0,
+      "unresolved_line_ids": [],
+      "vendor_id": "VEND-VOLTCORE-002"
+    }
+  ],
+  "oracle_notice": "Benchmark labels for evaluation only; never runtime input; not derived from agent output",
+  "package_id": "package_a_switchgear",
+  "precedence": [
+    {
+      "governing_clause_id": "26-2413-2.3.A",
+      "governing_doc_id": "Spec_Div26_262413",
+      "parameter": "busbar_material",
+      "superseded_clause_ids": []
+    },
+    {
+      "governing_clause_id": "RFI-104-R2",
+      "governing_doc_id": "RFI_104_Addendum",
+      "parameter": "dual_feed_ats",
+      "superseded_clause_ids": []
+    },
+    {
+      "governing_clause_id": "RFI-104-R1",
+      "governing_doc_id": "RFI_104_Addendum",
+      "parameter": "sccr",
+      "superseded_clause_ids": [
+        "26-2413-2.2.B"
+      ]
+    },
+    {
+      "governing_clause_id": "26-2413-2.2.A",
+      "governing_doc_id": "Spec_Div26_262413",
+      "parameter": "system_voltage",
+      "superseded_clause_ids": []
+    }
+  ],
+  "prequal": [
+    {
+      "bid_value_usd": 1380000.0,
+      "citation_doc_id": "vendor_prequal_registry",
+      "conflict_fields": [],
+      "conflicting_evidence": false,
+      "expected_risk_triggers": [],
+      "expected_verdict": "PASS",
+      "vendor_id": "VEND-APEX-001"
+    },
+    {
+      "bid_value_usd": 1295000.0,
+      "citation_doc_id": "vendor_prequal_registry",
+      "conflict_fields": [],
+      "conflicting_evidence": false,
+      "expected_risk_triggers": [
+        "SCHEDULE_VARIANCE_RISK"
+      ],
+      "expected_verdict": "PASS",
+      "vendor_id": "VEND-MERIDIAN-003"
+    },
+    {
+      "bid_value_usd": 1310000.0,
+      "citation_doc_id": "vendor_prequal_registry",
+      "conflict_fields": [
+        "osha_evidence_present"
+      ],
+      "conflicting_evidence": true,
+      "expected_risk_triggers": [
+        "MISSING:osha_evidence_present",
+        "SCHEDULE_VARIANCE_RISK",
+        "CONFLICTING_EVIDENCE:osha_evidence_present"
+      ],
+      "expected_verdict": "ALERT",
+      "vendor_id": "VEND-NEXUS-004"
+    },
+    {
+      "bid_value_usd": 1662100.0,
+      "citation_doc_id": "vendor_prequal_registry",
+      "conflict_fields": [],
+      "conflicting_evidence": false,
+      "expected_risk_triggers": [],
+      "expected_verdict": "PASS",
+      "vendor_id": "VEND-VOLTCORE-002"
+    }
+  ],
+  "quantity_reconciliation": [
+    {
+      "additional_cost_usd": 455000.0,
+      "additional_quantity": 1.0,
+      "line_id": "A-01",
+      "quoted_quantity": 2.0,
+      "revised_quantity": 3.0,
+      "unit_price": 455000.0,
+      "vendor_id": "VEND-VOLTCORE-002"
+    },
+    {
+      "additional_cost_usd": 0.0,
+      "additional_quantity": 1.0,
+      "line_id": "A-03",
+      "quoted_quantity": 2.0,
+      "revised_quantity": 3.0,
+      "unit_price": 0.0,
+      "vendor_id": "VEND-VOLTCORE-002"
+    }
+  ],
+  "required_provenance": {
+    "cwicr_ids": [
+      "AEGIS-CWICR-DIV26-001",
+      "AEGIS-CWICR-DIV26-002",
+      "AEGIS-CWICR-DIV26-003",
+      "AEGIS-CWICR-DIV26-004"
+    ],
+    "doc_ids": [
+      "Apex_Power_Systems",
+      "Meridian_Electrical",
+      "Nexus_Switchgear",
+      "RFI_104_Addendum",
+      "Spec_Div26_262413",
+      "VoltCore_Industrial",
+      "cwicr_rates",
+      "hyperion_revA",
+      "hyperion_revB",
+      "oem_equivalents",
+      "vendor_prequal_registry"
+    ],
+    "ifc_guids": [
+      "14NhcO_iTUJRCyZG8md27j",
+      "1N3Vl1uLzTEgTQoA9i0Dzr",
+      "1Q4_STdCHQVQs4ezkZYiOA"
+    ],
+    "oem_skus": [
+      "ABB-RELIAGEAR-SG",
+      "EATON-MAGNUM-PXR"
+    ]
+  },
+  "rules_reference": "DATASET_CONTRACT.md sections E and J",
+  "schedule": [
+    {
+      "cpm_node_id": "M-14",
+      "exceeds_2m": false,
+      "forecast_node_id": "VEND-APEX-001::M-14",
+      "ld_class": "NO_LD_EXPOSURE",
+      "ld_exposure_analytic_p80_usd": 0.0,
+      "ld_exposure_lower_bound_usd": 0.0,
+      "p80_weeks_analytic": 42.0,
+      "p_on_time_analytic": 0.958333,
+      "target_week": 42.0,
+      "vendor_id": "VEND-APEX-001"
+    },
+    {
+      "cpm_node_id": "M-14",
+      "exceeds_2m": true,
+      "forecast_node_id": "VEND-MERIDIAN-003::M-14",
+      "ld_class": "LD_EXPOSURE",
+      "ld_exposure_analytic_p80_usd": 6021843.45,
+      "ld_exposure_lower_bound_usd": 5250000.0,
+      "p80_weeks_analytic": 53.4702,
+      "p_on_time_analytic": 0.0,
+      "target_week": 42.0,
+      "vendor_id": "VEND-MERIDIAN-003"
+    },
+    {
+      "cpm_node_id": "M-14",
+      "exceeds_2m": false,
+      "forecast_node_id": "VEND-NEXUS-004::M-14",
+      "ld_class": "NO_LD_EXPOSURE",
+      "ld_exposure_analytic_p80_usd": 0.0,
+      "ld_exposure_lower_bound_usd": 0.0,
+      "p80_weeks_analytic": 42.0,
+      "p_on_time_analytic": 0.958333,
+      "target_week": 42.0,
+      "vendor_id": "VEND-NEXUS-004"
+    },
+    {
+      "cpm_node_id": "M-14",
+      "exceeds_2m": false,
+      "forecast_node_id": "VEND-VOLTCORE-002::M-14",
+      "ld_class": "NO_LD_EXPOSURE",
+      "ld_exposure_analytic_p80_usd": 0.0,
+      "ld_exposure_lower_bound_usd": 0.0,
+      "p80_weeks_analytic": 42.0,
+      "p_on_time_analytic": 0.958333,
+      "target_week": 42.0,
+      "vendor_id": "VEND-VOLTCORE-002"
+    }
+  ],
+  "schema_version": 1
+}

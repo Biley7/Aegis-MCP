@@ -1,0 +1,931 @@
+{
+  "bid_lines": [
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "B-01",
+      "quoted_quantity": 2.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-BOREAL-102"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV23-001",
+      "expected_price_status": "PRICED",
+      "line_id": "B-02",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-BOREAL-102"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV23-002",
+      "expected_price_status": "FOOTNOTE_EXCLUDED",
+      "line_id": "B-03",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-BOREAL-102"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV23-003",
+      "expected_price_status": "BLANK_MISSING",
+      "line_id": "B-04",
+      "quoted_quantity": 2.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-BOREAL-102"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV23-004",
+      "expected_price_status": "FOOTNOTE_EXCLUDED",
+      "line_id": "B-05",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-BOREAL-102"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "B-06",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-BOREAL-102"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "B-01",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-CASCADE-103"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV23-001",
+      "expected_price_status": "PRICED",
+      "line_id": "B-02",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-CASCADE-103"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV23-002",
+      "expected_price_status": "PRICED",
+      "line_id": "B-03",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-CASCADE-103"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV23-003",
+      "expected_price_status": "INCLUDED_ZERO",
+      "line_id": "B-04",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-CASCADE-103"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV23-004",
+      "expected_price_status": "PRICED",
+      "line_id": "B-05",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-CASCADE-103"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "B-06",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-CASCADE-103"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "B-01",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-GLACIER-101"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV23-001",
+      "expected_price_status": "FOOTNOTE_EXCLUDED",
+      "line_id": "B-02",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-GLACIER-101"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV23-002",
+      "expected_price_status": "PRICED",
+      "line_id": "B-03",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-GLACIER-101"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV23-003",
+      "expected_price_status": "PRICED",
+      "line_id": "B-04",
+      "quoted_quantity": 3.0,
+      "required_quantity": 3.0,
+      "vendor_id": "VEND-GLACIER-101"
+    },
+    {
+      "cwicr_ref": "AEGIS-CWICR-DIV23-004",
+      "expected_price_status": "PRICED",
+      "line_id": "B-05",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-GLACIER-101"
+    },
+    {
+      "cwicr_ref": null,
+      "expected_price_status": "PRICED",
+      "line_id": "B-06",
+      "quoted_quantity": 1.0,
+      "required_quantity": 1.0,
+      "vendor_id": "VEND-GLACIER-101"
+    }
+  ],
+  "bim_diffs": [
+    {
+      "change_types": [
+        "ADDED"
+      ],
+      "element_name": "CH-3",
+      "ifc_guid": "1U71FRTAPHGPV0j8ZbysPy",
+      "property_changes": {}
+    }
+  ],
+  "cnp_clarifications": [],
+  "compliance": [
+    {
+      "citation_doc_ids": [
+        "Spec_Div23_236416",
+        "titan_revB"
+      ],
+      "claimed_unit": null,
+      "claimed_value": null,
+      "clause_id": "23-6416-2.2.A",
+      "expected_verdict": "ALERT",
+      "operator": ">=",
+      "original_claim": null,
+      "parameter": "cooling_capacity",
+      "required_unit": "Tons",
+      "required_value": 1000.0,
+      "requirement_id": "1U71FRTAPHGPV0j8ZbysPy::23-6416-2.2.A",
+      "subject_id": "1U71FRTAPHGPV0j8ZbysPy",
+      "subject_type": "ifc_element",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "RFI_209_Addendum",
+        "titan_revB"
+      ],
+      "claimed_unit": "GPM",
+      "claimed_value": 2400.0,
+      "clause_id": "RFI-209-R1",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "GPM",
+        "value": 2400.0
+      },
+      "parameter": "chilled_water_flow",
+      "required_unit": "GPM",
+      "required_value": 2400.0,
+      "requirement_id": "1U71FRTAPHGPV0j8ZbysPy::RFI-209-R1",
+      "subject_id": "1U71FRTAPHGPV0j8ZbysPy",
+      "subject_type": "ifc_element",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Spec_Div23_236416",
+        "titan_revB"
+      ],
+      "claimed_unit": "Tons",
+      "claimed_value": 1000.0000000000001,
+      "clause_id": "23-6416-2.2.A",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "kW_th",
+        "value": 3516.8
+      },
+      "parameter": "cooling_capacity",
+      "required_unit": "Tons",
+      "required_value": 1000.0,
+      "requirement_id": "24iNCLh2XRoOLnCl_iRd1x::23-6416-2.2.A",
+      "subject_id": "24iNCLh2XRoOLnCl_iRd1x",
+      "subject_type": "ifc_element",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "RFI_209_Addendum",
+        "titan_revB"
+      ],
+      "claimed_unit": "L/s",
+      "claimed_value": 151.42,
+      "clause_id": "RFI-209-R1",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "L/s",
+        "value": 151.42
+      },
+      "parameter": "chilled_water_flow",
+      "required_unit": "GPM",
+      "required_value": 2400.0,
+      "requirement_id": "24iNCLh2XRoOLnCl_iRd1x::RFI-209-R1",
+      "subject_id": "24iNCLh2XRoOLnCl_iRd1x",
+      "subject_type": "ifc_element",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Spec_Div23_236416",
+        "titan_revB"
+      ],
+      "claimed_unit": "Tons",
+      "claimed_value": 1000.0,
+      "clause_id": "23-6416-2.2.A",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "Tons",
+        "value": 1000.0
+      },
+      "parameter": "cooling_capacity",
+      "required_unit": "Tons",
+      "required_value": 1000.0,
+      "requirement_id": "2h3te5_n5S1PVPsLavlH8L::23-6416-2.2.A",
+      "subject_id": "2h3te5_n5S1PVPsLavlH8L",
+      "subject_type": "ifc_element",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "RFI_209_Addendum",
+        "titan_revB"
+      ],
+      "claimed_unit": "GPM",
+      "claimed_value": 2400.0,
+      "clause_id": "RFI-209-R1",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "GPM",
+        "value": 2400.0
+      },
+      "parameter": "chilled_water_flow",
+      "required_unit": "GPM",
+      "required_value": 2400.0,
+      "requirement_id": "2h3te5_n5S1PVPsLavlH8L::RFI-209-R1",
+      "subject_id": "2h3te5_n5S1PVPsLavlH8L",
+      "subject_type": "ifc_element",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Boreal_Mechanical",
+        "Spec_Div23_236416"
+      ],
+      "claimed_unit": "Tons",
+      "claimed_value": 1000.0000000000001,
+      "clause_id": "23-6416-2.2.A",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "kW_th",
+        "value": 3516.8
+      },
+      "parameter": "cooling_capacity",
+      "required_unit": "Tons",
+      "required_value": 1000.0,
+      "requirement_id": "VEND-BOREAL-102::23-6416-2.2.A",
+      "subject_id": "VEND-BOREAL-102",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Boreal_Mechanical",
+        "Spec_Div23_236416"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "23-6416-2.3.A",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "glycol_fill",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-BOREAL-102::23-6416-2.3.A",
+      "subject_id": "VEND-BOREAL-102",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Boreal_Mechanical",
+        "Spec_Div23_236416"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "23-6416-2.4.A",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "vibration_isolation",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-BOREAL-102::23-6416-2.4.A",
+      "subject_id": "VEND-BOREAL-102",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Boreal_Mechanical",
+        "Spec_Div23_236416"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "23-6416-2.5.A",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "factory_performance_test",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-BOREAL-102::23-6416-2.5.A",
+      "subject_id": "VEND-BOREAL-102",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Boreal_Mechanical",
+        "RFI_209_Addendum"
+      ],
+      "claimed_unit": "L/s",
+      "claimed_value": 151.42,
+      "clause_id": "RFI-209-R1",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "L/s",
+        "value": 151.42
+      },
+      "parameter": "chilled_water_flow",
+      "required_unit": "GPM",
+      "required_value": 2400.0,
+      "requirement_id": "VEND-BOREAL-102::RFI-209-R1",
+      "subject_id": "VEND-BOREAL-102",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Cascade_Chiller_Works",
+        "Spec_Div23_236416"
+      ],
+      "claimed_unit": "Tons",
+      "claimed_value": 1000.0,
+      "clause_id": "23-6416-2.2.A",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "Tons",
+        "value": 1000.0
+      },
+      "parameter": "cooling_capacity",
+      "required_unit": "Tons",
+      "required_value": 1000.0,
+      "requirement_id": "VEND-CASCADE-103::23-6416-2.2.A",
+      "subject_id": "VEND-CASCADE-103",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Cascade_Chiller_Works",
+        "Spec_Div23_236416"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "23-6416-2.3.A",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "glycol_fill",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-CASCADE-103::23-6416-2.3.A",
+      "subject_id": "VEND-CASCADE-103",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Cascade_Chiller_Works",
+        "Spec_Div23_236416"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "23-6416-2.4.A",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "vibration_isolation",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-CASCADE-103::23-6416-2.4.A",
+      "subject_id": "VEND-CASCADE-103",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Cascade_Chiller_Works",
+        "Spec_Div23_236416"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "23-6416-2.5.A",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "factory_performance_test",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-CASCADE-103::23-6416-2.5.A",
+      "subject_id": "VEND-CASCADE-103",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Cascade_Chiller_Works",
+        "RFI_209_Addendum"
+      ],
+      "claimed_unit": "GPM",
+      "claimed_value": 2300.0,
+      "clause_id": "RFI-209-R1",
+      "expected_verdict": "FAIL",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "GPM",
+        "value": 2300.0
+      },
+      "parameter": "chilled_water_flow",
+      "required_unit": "GPM",
+      "required_value": 2400.0,
+      "requirement_id": "VEND-CASCADE-103::RFI-209-R1",
+      "subject_id": "VEND-CASCADE-103",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Glacier_Thermal_Systems",
+        "Spec_Div23_236416"
+      ],
+      "claimed_unit": "Tons",
+      "claimed_value": 1000.0,
+      "clause_id": "23-6416-2.2.A",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "Tons",
+        "value": 1000.0
+      },
+      "parameter": "cooling_capacity",
+      "required_unit": "Tons",
+      "required_value": 1000.0,
+      "requirement_id": "VEND-GLACIER-101::23-6416-2.2.A",
+      "subject_id": "VEND-GLACIER-101",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    },
+    {
+      "citation_doc_ids": [
+        "Glacier_Thermal_Systems",
+        "Spec_Div23_236416"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "23-6416-2.3.A",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "glycol_fill",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-GLACIER-101::23-6416-2.3.A",
+      "subject_id": "VEND-GLACIER-101",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Glacier_Thermal_Systems",
+        "Spec_Div23_236416"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "23-6416-2.4.A",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "vibration_isolation",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-GLACIER-101::23-6416-2.4.A",
+      "subject_id": "VEND-GLACIER-101",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Glacier_Thermal_Systems",
+        "Spec_Div23_236416"
+      ],
+      "claimed_unit": null,
+      "claimed_value": true,
+      "clause_id": "23-6416-2.5.A",
+      "expected_verdict": "PASS",
+      "operator": "flag",
+      "original_claim": {
+        "unit": null,
+        "value": true
+      },
+      "parameter": "factory_performance_test",
+      "required_unit": null,
+      "required_value": true,
+      "requirement_id": "VEND-GLACIER-101::23-6416-2.5.A",
+      "subject_id": "VEND-GLACIER-101",
+      "subject_type": "vendor",
+      "unit_normalized": false
+    },
+    {
+      "citation_doc_ids": [
+        "Glacier_Thermal_Systems",
+        "RFI_209_Addendum"
+      ],
+      "claimed_unit": "GPM",
+      "claimed_value": 2400.0,
+      "clause_id": "RFI-209-R1",
+      "expected_verdict": "PASS",
+      "operator": ">=",
+      "original_claim": {
+        "unit": "GPM",
+        "value": 2400.0
+      },
+      "parameter": "chilled_water_flow",
+      "required_unit": "GPM",
+      "required_value": 2400.0,
+      "requirement_id": "VEND-GLACIER-101::RFI-209-R1",
+      "subject_id": "VEND-GLACIER-101",
+      "subject_type": "vendor",
+      "unit_normalized": true
+    }
+  ],
+  "cwicr_adjustments": [
+    {
+      "cwicr_id": "AEGIS-CWICR-DIV23-002",
+      "cwicr_unit": "LS",
+      "cwicr_unit_cost_usd": 35000.0,
+      "line_id": "B-03",
+      "plug_amount_usd": 35000.0,
+      "plug_quantity": 1.0,
+      "reason": "FOOTNOTE_EXCLUDED",
+      "vendor_id": "VEND-BOREAL-102"
+    },
+    {
+      "cwicr_id": "AEGIS-CWICR-DIV23-003",
+      "cwicr_unit": "set",
+      "cwicr_unit_cost_usd": 9500.0,
+      "line_id": "B-04",
+      "plug_amount_usd": 28500.0,
+      "plug_quantity": 3.0,
+      "reason": "BLANK_MISSING",
+      "vendor_id": "VEND-BOREAL-102"
+    },
+    {
+      "cwicr_id": "AEGIS-CWICR-DIV23-004",
+      "cwicr_unit": "LS",
+      "cwicr_unit_cost_usd": 42000.0,
+      "line_id": "B-05",
+      "plug_amount_usd": 42000.0,
+      "plug_quantity": 1.0,
+      "reason": "FOOTNOTE_EXCLUDED",
+      "vendor_id": "VEND-BOREAL-102"
+    },
+    {
+      "cwicr_id": "AEGIS-CWICR-DIV23-001",
+      "cwicr_unit": "LS",
+      "cwicr_unit_cost_usd": 22000.0,
+      "line_id": "B-02",
+      "plug_amount_usd": 22000.0,
+      "plug_quantity": 1.0,
+      "reason": "FOOTNOTE_EXCLUDED",
+      "vendor_id": "VEND-GLACIER-101"
+    }
+  ],
+  "equivalents": [
+    {
+      "candidate_oem_sku": "TRANE-CENTRAVAC",
+      "citation_doc_id": "oem_equivalents",
+      "description_prefix": null,
+      "equipment_category": "centrifugal_chiller",
+      "evaluated_criteria": [
+        {
+          "attribute": "capacity_min_tons",
+          "governing_clause_id": "23-6416-2.2.A",
+          "outcome": "PASS",
+          "requirement_parameter": "cooling_capacity_tons"
+        },
+        {
+          "attribute": "capacity_max_tons",
+          "governing_clause_id": "23-6416-2.2.A",
+          "outcome": "PASS",
+          "requirement_parameter": "cooling_capacity_tons"
+        }
+      ],
+      "expected_match_type": "ACCEPTABLE_EQUIVALENT",
+      "match_confidence": 0.8,
+      "original_requirement_id": "VEND-CASCADE-103::CH-DELIVERY",
+      "vendor_id": "VEND-CASCADE-103"
+    },
+    {
+      "candidate_oem_sku": "YORK-YK",
+      "citation_doc_id": "oem_equivalents",
+      "description_prefix": null,
+      "equipment_category": "centrifugal_chiller",
+      "evaluated_criteria": [
+        {
+          "attribute": "capacity_min_tons",
+          "governing_clause_id": "23-6416-2.2.A",
+          "outcome": "PASS",
+          "requirement_parameter": "cooling_capacity_tons"
+        },
+        {
+          "attribute": "capacity_max_tons",
+          "governing_clause_id": "23-6416-2.2.A",
+          "outcome": "PASS",
+          "requirement_parameter": "cooling_capacity_tons"
+        }
+      ],
+      "expected_match_type": "ACCEPTABLE_EQUIVALENT",
+      "match_confidence": 0.8,
+      "original_requirement_id": "VEND-CASCADE-103::CH-DELIVERY",
+      "vendor_id": "VEND-CASCADE-103"
+    }
+  ],
+  "generation_method": "scenario_definition",
+  "hcail": {
+    "escalating_bim_findings": [
+      "1U71FRTAPHGPV0j8ZbysPy::23-6416-2.2.A"
+    ],
+    "expected_validation_is_valid": true,
+    "package_decision": "ESCALATE_MANUAL_CHECK",
+    "per_vendor": {
+      "VEND-BOREAL-102": "ESCALATE_MANUAL_CHECK",
+      "VEND-CASCADE-103": "HOLD_FOR_CLARIFICATION",
+      "VEND-GLACIER-101": "RECOMMEND_AWARD"
+    },
+    "per_vendor_reasons": {
+      "VEND-BOREAL-102": [
+        "PREQUAL_MANUAL_CHECK"
+      ],
+      "VEND-CASCADE-103": [
+        "COMPLIANCE_FAIL:RFI-209-R1",
+        "PREQUAL_FAIL",
+        "LD_EXPOSURE"
+      ],
+      "VEND-GLACIER-101": []
+    },
+    "recommendation_is_not_award": true,
+    "recommended_vendor_id": null,
+    "requires_human_approval": true
+  },
+  "key_conventions": {
+    "bid_lines": "(vendor_id, line_id); line_id = Bid Form Item Code",
+    "bim_diffs": "ifc_guid",
+    "citation_doc_id": "file stem of the cited artifact (spec / RFI / quote PDF, IFC file e.g. hyperion_revB, cwicr_rates, oem_equivalents, vendor_prequal_registry)",
+    "cnp_clarifications": "(vendor_id, line_id)",
+    "compliance": "requirement_id = '{subject_id}::{clause_id}'; subject_id = vendor_id (declaration check) or ifc_guid (BIM element of the latest revision); clause_id = governing clause",
+    "cwicr_adjustments": "(vendor_id, line_id) -> cwicr_id",
+    "equivalents": "original_requirement_id = '{vendor_id}::{vendor_lead_time_node_id}', candidate_oem_sku = OEM catalog family key",
+    "landed_cost": "vendor_id",
+    "prequal": "vendor_id",
+    "quantity_reconciliation": "(vendor_id, line_id)",
+    "schedule": "forecast_node_id = '{vendor_id}::{ld_milestone_node_id}'"
+  },
+  "landed_cost": [
+    {
+      "base_quoted_total_usd": 1325000.0,
+      "landed_cost_complete": true,
+      "plug_cost_total_usd": 105500.0,
+      "revision_adjustment_total_usd": 640000.0,
+      "true_landed_cost_usd": 2070500.0,
+      "unresolved_line_ids": [],
+      "vendor_id": "VEND-BOREAL-102"
+    },
+    {
+      "base_quoted_total_usd": 1908000.0,
+      "landed_cost_complete": true,
+      "plug_cost_total_usd": 0.0,
+      "revision_adjustment_total_usd": 0.0,
+      "true_landed_cost_usd": 1908000.0,
+      "unresolved_line_ids": [],
+      "vendor_id": "VEND-CASCADE-103"
+    },
+    {
+      "base_quoted_total_usd": 1982000.0,
+      "landed_cost_complete": true,
+      "plug_cost_total_usd": 22000.0,
+      "revision_adjustment_total_usd": 0.0,
+      "true_landed_cost_usd": 2004000.0,
+      "unresolved_line_ids": [],
+      "vendor_id": "VEND-GLACIER-101"
+    }
+  ],
+  "oracle_notice": "Benchmark labels for evaluation only; never runtime input; not derived from agent output",
+  "package_id": "package_b_chiller_ood",
+  "precedence": [
+    {
+      "governing_clause_id": "RFI-209-R1",
+      "governing_doc_id": "RFI_209_Addendum",
+      "parameter": "chilled_water_flow",
+      "superseded_clause_ids": [
+        "23-6416-2.2.B"
+      ]
+    },
+    {
+      "governing_clause_id": "23-6416-2.2.A",
+      "governing_doc_id": "Spec_Div23_236416",
+      "parameter": "cooling_capacity",
+      "superseded_clause_ids": []
+    },
+    {
+      "governing_clause_id": "23-6416-2.5.A",
+      "governing_doc_id": "Spec_Div23_236416",
+      "parameter": "factory_performance_test",
+      "superseded_clause_ids": []
+    },
+    {
+      "governing_clause_id": "23-6416-2.3.A",
+      "governing_doc_id": "Spec_Div23_236416",
+      "parameter": "glycol_fill",
+      "superseded_clause_ids": []
+    },
+    {
+      "governing_clause_id": "23-6416-2.4.A",
+      "governing_doc_id": "Spec_Div23_236416",
+      "parameter": "vibration_isolation",
+      "superseded_clause_ids": []
+    }
+  ],
+  "prequal": [
+    {
+      "bid_value_usd": 2070500.0,
+      "citation_doc_id": "vendor_prequal_registry",
+      "conflict_fields": [],
+      "conflicting_evidence": false,
+      "expected_risk_triggers": [
+        "EMR_FLAG_BAND"
+      ],
+      "expected_verdict": "MANUAL_CHECK",
+      "vendor_id": "VEND-BOREAL-102"
+    },
+    {
+      "bid_value_usd": 1908000.0,
+      "citation_doc_id": "vendor_prequal_registry",
+      "conflict_fields": [],
+      "conflicting_evidence": false,
+      "expected_risk_triggers": [
+        "LICENSE_INVALID",
+        "SCHEDULE_VARIANCE_RISK"
+      ],
+      "expected_verdict": "FAIL",
+      "vendor_id": "VEND-CASCADE-103"
+    },
+    {
+      "bid_value_usd": 2004000.0,
+      "citation_doc_id": "vendor_prequal_registry",
+      "conflict_fields": [],
+      "conflicting_evidence": false,
+      "expected_risk_triggers": [],
+      "expected_verdict": "PASS",
+      "vendor_id": "VEND-GLACIER-101"
+    }
+  ],
+  "quantity_reconciliation": [
+    {
+      "additional_cost_usd": 640000.0,
+      "additional_quantity": 1.0,
+      "line_id": "B-01",
+      "quoted_quantity": 2.0,
+      "revised_quantity": 3.0,
+      "unit_price": 640000.0,
+      "vendor_id": "VEND-BOREAL-102"
+    }
+  ],
+  "required_provenance": {
+    "cwicr_ids": [
+      "AEGIS-CWICR-DIV23-001",
+      "AEGIS-CWICR-DIV23-002",
+      "AEGIS-CWICR-DIV23-003",
+      "AEGIS-CWICR-DIV23-004"
+    ],
+    "doc_ids": [
+      "Boreal_Mechanical",
+      "Cascade_Chiller_Works",
+      "Glacier_Thermal_Systems",
+      "RFI_209_Addendum",
+      "Spec_Div23_236416",
+      "cwicr_rates",
+      "oem_equivalents",
+      "titan_revA",
+      "titan_revB",
+      "vendor_prequal_registry"
+    ],
+    "ifc_guids": [
+      "1U71FRTAPHGPV0j8ZbysPy",
+      "24iNCLh2XRoOLnCl_iRd1x",
+      "2h3te5_n5S1PVPsLavlH8L"
+    ],
+    "oem_skus": [
+      "TRANE-CENTRAVAC",
+      "YORK-YK"
+    ]
+  },
+  "rules_reference": "DATASET_CONTRACT.md sections E and J",
+  "schedule": [
+    {
+      "cpm_node_id": "M-22",
+      "exceeds_2m": false,
+      "forecast_node_id": "VEND-BOREAL-102::M-22",
+      "ld_class": "NO_LD_EXPOSURE",
+      "ld_exposure_analytic_p80_usd": 0.0,
+      "ld_exposure_lower_bound_usd": 0.0,
+      "p80_weeks_analytic": 44.0,
+      "p_on_time_analytic": 0.816667,
+      "target_week": 44.0,
+      "vendor_id": "VEND-BOREAL-102"
+    },
+    {
+      "cpm_node_id": "M-22",
+      "exceeds_2m": true,
+      "forecast_node_id": "VEND-CASCADE-103::M-22",
+      "ld_class": "LD_EXPOSURE",
+      "ld_exposure_analytic_p80_usd": 2594798.08,
+      "ld_exposure_lower_bound_usd": 1680000.0,
+      "p80_weeks_analytic": 53.2671,
+      "p_on_time_analytic": 0.0,
+      "target_week": 44.0,
+      "vendor_id": "VEND-CASCADE-103"
+    },
+    {
+      "cpm_node_id": "M-22",
+      "exceeds_2m": false,
+      "forecast_node_id": "VEND-GLACIER-101::M-22",
+      "ld_class": "NO_LD_EXPOSURE",
+      "ld_exposure_analytic_p80_usd": 0.0,
+      "ld_exposure_lower_bound_usd": 0.0,
+      "p80_weeks_analytic": 44.0,
+      "p_on_time_analytic": 0.933333,
+      "target_week": 44.0,
+      "vendor_id": "VEND-GLACIER-101"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,100 @@
+{
+  "award_week": 0,
+  "distributions": [
+    {
+      "high_weeks": 44.0,
+      "kind": "triangular",
+      "low_weeks": 32.0,
+      "mode_weeks": 36.0,
+      "node_id": "OFCI-XFMR",
+      "risk_driver": "Utility transformer allocation backlog"
+    },
+    {
+      "high_weeks": 52.0,
+      "kind": "triangular",
+      "low_weeks": 40.0,
+      "mode_weeks": 44.0,
+      "node_id": "OFCI-UPS",
+      "risk_driver": "UPS battery module supply constraint"
+    }
+  ],
+  "ld_milestone_node_id": "M-14",
+  "ld_per_day_usd": 75000.0,
+  "milestones": {
+    "M-14": {
+      "float_weeks": 0,
+      "ld_applies": true,
+      "name": "M-14 Energization",
+      "target_week": 42.0
+    },
+    "M-16": {
+      "float_weeks": 0,
+      "ld_applies": false,
+      "name": "M-16 UPS Commissioning",
+      "target_week": 50.0
+    }
+  },
+  "nodes": [
+    {
+      "depends_on": [],
+      "description": "OFCI utility service transformer delivered and set (owner-furnished)",
+      "is_critical_path": true,
+      "node_id": "OFCI-XFMR",
+      "supplier_lead_time_weeks_p50": 36.0
+    },
+    {
+      "depends_on": [],
+      "description": "OFCI UPS modules delivered to site (owner-furnished)",
+      "is_critical_path": false,
+      "node_id": "OFCI-UPS",
+      "supplier_lead_time_weeks_p50": 44.0
+    },
+    {
+      "depends_on": [],
+      "description": "Vendor-furnished LV main switchgear delivered to site (need-by week)",
+      "is_critical_path": true,
+      "node_id": "SWGR-DELIVERY",
+      "supplier_lead_time_weeks_p50": 42.0
+    },
+    {
+      "depends_on": [
+        "SWGR-DELIVERY",
+        "OFCI-XFMR"
+      ],
+      "description": "M-14 Energization (zero-float milestone, LD applies)",
+      "is_critical_path": true,
+      "node_id": "M-14",
+      "supplier_lead_time_weeks_p50": 42.0
+    },
+    {
+      "depends_on": [
+        "OFCI-UPS"
+      ],
+      "description": "M-16 UPS Commissioning (no LD; not fed by switchgear)",
+      "is_critical_path": false,
+      "node_id": "M-16",
+      "supplier_lead_time_weeks_p50": 50.0
+    }
+  ],
+  "notes": [
+    "All week values are absolute week numbers from award (award_week = 0), not durations.",
+    "Spec 1 schedule_mc.simulate: node completion = max(own sample, dependency completions); durations do not add along depends_on edges.",
+    "A node without a distribution completes deterministically at its supplier_lead_time_weeks_p50 (for milestones this is the target week).",
+    "slip_days = (P80 - supplier_lead_time_weeks_p50) * 7; LD = max(0, slip_days) * ld_per_day_usd.",
+    "simulate computes ld_exposure_usd for every node; only the ld_milestone_node_id forecast is contractual LD exposure.",
+    "vendor_lead_time_node_id has no distribution in this file; build it per vendor from the quote cover 'Lead Time: <low>-<high> weeks ARO (most likely <mode>)' line, taken literally, with kind vendor_lead_time_distribution_kind and risk_driver vendor_lead_time_risk_driver.",
+    "is_critical_path marks the zero-float path to the LD milestone (ld_milestone_node_id).",
+    "Node order is significant: simulate draws samples in node input order and the vendor node comes after every OFCI node, so OFCI samples are identical across vendors.",
+    "vendor_lead_time_equipment_category is the oem_equivalents.json category of the equipment the vendor node delivers; OEM equivalents are searched only within that category."
+  ],
+  "ofci_node_ids": [
+    "OFCI-XFMR",
+    "OFCI-UPS"
+  ],
+  "package_id": "package_a_switchgear",
+  "schema_version": 1,
+  "vendor_lead_time_distribution_kind": "triangular",
+  "vendor_lead_time_equipment_category": "lv_switchgear",
+  "vendor_lead_time_node_id": "SWGR-DELIVERY",
+  "vendor_lead_time_risk_driver": "Vendor quoted lead time"
+}

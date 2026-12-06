@@ -25,6 +25,9 @@ dependencies = [
     "pytest-asyncio",
 ]
 
+[project.scripts]
+aegis-mcp = "aegis_procure.server:main"
+
 [dependency-groups]
 dev = [
     "ruff",
@@ -38,6 +41,8 @@ packages = ["src/aegis_procure"]
 line-length = 100
 target-version = "py311"
 src = ["src", "tests"]
+# Spec documents under .kiro/ are not code; ruff 0.17 formats Python fences in Markdown.
+extend-exclude = [".kiro"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "N", "SIM", "RUF"]

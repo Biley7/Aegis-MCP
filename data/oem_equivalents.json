@@ -1,0 +1,618 @@
+{
+  "criterion_operators": {
+    "<=": "attribute value <= requirement value",
+    "==": "attribute value equals requirement value (case-insensitive for strings)",
+    ">=": "attribute value >= requirement value",
+    "contains": "requirement value is an element of the attribute's list value"
+  },
+  "families": [
+    {
+      "attribute_sources": {
+        "listing_standard": {
+          "accessed_or_version": "manufacturer overview document (PDF)",
+          "publisher": "ABB",
+          "title": "SACE Emax 2 power circuit breakers for UL 1066 - overview",
+          "url": "https://library.e.abb.com/public/0da9701989f8327185257dac00797b69/Emax2OverviewPanorama.pdf"
+        }
+      },
+      "attributes": {
+        "frame_current_max_a": 6000,
+        "frame_current_min_a": 400,
+        "frame_size_count": 4,
+        "listing_standard": "UL 1066",
+        "max_interrupting_rating_ka_at_480v": 100
+      },
+      "category": "lv_power_circuit_breaker",
+      "compatibility_criteria": [
+        {
+          "attribute": "category",
+          "operator": "==",
+          "requirement_parameter": "equipment_category",
+          "unit": null
+        },
+        {
+          "attribute": "frame_current_max_a",
+          "operator": ">=",
+          "requirement_parameter": "breaker_frame_current_a",
+          "unit": "A"
+        },
+        {
+          "attribute": "max_interrupting_rating_ka_at_480v",
+          "operator": ">=",
+          "requirement_parameter": "interrupting_rating_ka",
+          "unit": "kA"
+        },
+        {
+          "attribute": "max_voltage_vac",
+          "operator": ">=",
+          "requirement_parameter": "system_voltage_v",
+          "unit": "V"
+        }
+      ],
+      "equivalence_scope": "Component level: an alternate main or feeder low-voltage power circuit breaker (air circuit breaker) inside an assembly. NOT an equivalent for an assembled switchgear lineup or switchboard; an assembly's short-circuit rating belongs to the tested assembly, not to a breaker family alone.",
+      "manufacturer": "ABB",
+      "match_basis": "Evaluate every compatibility criterion whose requirement_parameter the requirement supplies. EXACT_MATCH only if the requirement names this manufacturer and product family. ACCEPTABLE_EQUIVALENT only if the category criterion and at least one technical criterion are evaluated and all evaluated criteria pass on verified attributes. If any applicable criterion references an unverified attribute, the result is MANUAL_CHECK. If a criterion fails on a verified attribute, this family is not a candidate.",
+      "oem_sku": "ABB-EMAX-2",
+      "product_family": "SACE Emax 2 air circuit breakers (UL 1066 / ANSI)",
+      "public_reference": {
+        "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+        "publisher": "ABB",
+        "title": "SACE Emax 2",
+        "url": "https://www.abb.com/global/en/areas/electrification/low-voltage/circuit-breakers/air-circuit-breakers/emax2"
+      },
+      "reference_note": "Frame count, 400-6000 A range and up to 100 kA at 480 V are from ABB's Emax 2 page; the UL 1066 listing is from ABB's Emax 2 UL overview document. Maximum rated voltage was not confirmed.",
+      "unverified_attributes": [
+        "max_voltage_vac"
+      ],
+      "verified_attributes": [
+        "frame_current_max_a",
+        "frame_current_min_a",
+        "frame_size_count",
+        "listing_standard",
+        "max_interrupting_rating_ka_at_480v"
+      ]
+    },
+    {
+      "attribute_sources": {},
+      "attributes": {
+        "breaker_family": "SACE Emax 2",
+        "breaker_frame_current_max_a": 6000,
+        "breaker_frame_current_min_a": 800,
+        "main_bus_rating_max_a": 8000,
+        "main_bus_rating_min_a": 2000,
+        "max_voltage_vac": 600
+      },
+      "category": "lv_switchgear",
+      "compatibility_criteria": [
+        {
+          "attribute": "category",
+          "operator": "==",
+          "requirement_parameter": "equipment_category",
+          "unit": null
+        },
+        {
+          "attribute": "max_voltage_vac",
+          "operator": ">=",
+          "requirement_parameter": "system_voltage_v",
+          "unit": "V"
+        },
+        {
+          "attribute": "max_short_circuit_rating_ka",
+          "operator": ">=",
+          "requirement_parameter": "sccr_ka",
+          "unit": "kA"
+        },
+        {
+          "attribute": "bus_conductor_material",
+          "operator": "==",
+          "requirement_parameter": "busbar_material",
+          "unit": null
+        },
+        {
+          "attribute": "main_bus_rating_max_a",
+          "operator": ">=",
+          "requirement_parameter": "main_bus_rating_a",
+          "unit": "A"
+        }
+      ],
+      "equivalence_scope": "Assembled, metal-enclosed low-voltage drawout power-circuit-breaker switchgear lineup (e.g. a 480 V main switchgear lineup). Candidate equivalent only for requirements whose equipment_category is lv_switchgear. Not an equivalent for a switchboard or for a single component breaker.",
+      "manufacturer": "ABB",
+      "match_basis": "Evaluate every compatibility criterion whose requirement_parameter the requirement supplies. EXACT_MATCH only if the requirement names this manufacturer and product family. ACCEPTABLE_EQUIVALENT only if the category criterion and at least one technical criterion are evaluated and all evaluated criteria pass on verified attributes. If any applicable criterion references an unverified attribute, the result is MANUAL_CHECK. If a criterion fails on a verified attribute, this family is not a candidate.",
+      "oem_sku": "ABB-RELIAGEAR-SG",
+      "product_family": "ReliaGear LV SG low-voltage switchgear",
+      "public_reference": {
+        "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+        "publisher": "ABB Electrification U.S.",
+        "title": "ReliaGear Low Voltage SG switchgear",
+        "url": "https://electrification.us.abb.com/products/switchgear/reliagear-lv-sg-switchgear"
+      },
+      "reference_note": "ABB publishes a ReliaGear LV SG specification guide citing UL 1558, but only via a signed, expiring document-library URL, so the listing is not recorded. ABB's 'up to 150 kAIC at 480 V' statement belongs to the ReliaGear switchboard, a different product line, and is not used here. The switchgear lineup's short-circuit rating and bus conductor material were not confirmed.",
+      "unverified_attributes": [
+        "bus_conductor_material",
+        "listing_standard",
+        "max_short_circuit_rating_ka"
+      ],
+      "verified_attributes": [
+        "breaker_family",
+        "breaker_frame_current_max_a",
+        "breaker_frame_current_min_a",
+        "main_bus_rating_max_a",
+        "main_bus_rating_min_a",
+        "max_voltage_vac"
+      ]
+    },
+    {
+      "attribute_sources": {
+        "bus_conductor_material": {
+          "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+          "publisher": "Eaton",
+          "title": "Front-access Magnum PXR low-voltage switchgear",
+          "url": "https://www.eaton.com/ca/en-gb/catalog/low-voltage-power-distribution-controls-systems/front-access-magnum-pxr-low-voltage-switchgear.html"
+        },
+        "bus_plating_optional": {
+          "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+          "publisher": "Eaton",
+          "title": "Front-access Magnum PXR low-voltage switchgear",
+          "url": "https://www.eaton.com/ca/en-gb/catalog/low-voltage-power-distribution-controls-systems/front-access-magnum-pxr-low-voltage-switchgear.html"
+        },
+        "bus_plating_standard": {
+          "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+          "publisher": "Eaton",
+          "title": "Front-access Magnum PXR low-voltage switchgear",
+          "url": "https://www.eaton.com/ca/en-gb/catalog/low-voltage-power-distribution-controls-systems/front-access-magnum-pxr-low-voltage-switchgear.html"
+        },
+        "listing_standard": {
+          "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+          "publisher": "Eaton",
+          "title": "Front-access Magnum PXR low-voltage switchgear",
+          "url": "https://www.eaton.com/ca/en-gb/catalog/low-voltage-power-distribution-controls-systems/front-access-magnum-pxr-low-voltage-switchgear.html"
+        },
+        "max_continuous_current_a": {
+          "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+          "publisher": "Eaton",
+          "title": "Front-access Magnum PXR low-voltage switchgear",
+          "url": "https://www.eaton.com/ca/en-gb/catalog/low-voltage-power-distribution-controls-systems/front-access-magnum-pxr-low-voltage-switchgear.html"
+        },
+        "max_short_circuit_rating_ka": {
+          "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+          "publisher": "Eaton",
+          "title": "Front-access Magnum PXR low-voltage switchgear",
+          "url": "https://www.eaton.com/ca/en-gb/catalog/low-voltage-power-distribution-controls-systems/front-access-magnum-pxr-low-voltage-switchgear.html"
+        }
+      },
+      "attributes": {
+        "bus_conductor_material": "copper",
+        "bus_plating_optional": [
+          "tin"
+        ],
+        "bus_plating_standard": "silver",
+        "listing_standard": "UL 1558",
+        "max_continuous_current_a": 6000,
+        "max_short_circuit_rating_ka": 100,
+        "max_voltage_vac": 600
+      },
+      "category": "lv_switchgear",
+      "compatibility_criteria": [
+        {
+          "attribute": "category",
+          "operator": "==",
+          "requirement_parameter": "equipment_category",
+          "unit": null
+        },
+        {
+          "attribute": "max_voltage_vac",
+          "operator": ">=",
+          "requirement_parameter": "system_voltage_v",
+          "unit": "V"
+        },
+        {
+          "attribute": "max_short_circuit_rating_ka",
+          "operator": ">=",
+          "requirement_parameter": "sccr_ka",
+          "unit": "kA"
+        },
+        {
+          "attribute": "bus_conductor_material",
+          "operator": "==",
+          "requirement_parameter": "busbar_material",
+          "unit": null
+        },
+        {
+          "attribute": "max_continuous_current_a",
+          "operator": ">=",
+          "requirement_parameter": "main_bus_rating_a",
+          "unit": "A"
+        }
+      ],
+      "equivalence_scope": "Assembled, metal-enclosed low-voltage drawout power-circuit-breaker switchgear lineup (e.g. a 480 V main switchgear lineup). Candidate equivalent only for requirements whose equipment_category is lv_switchgear. Not an equivalent for a switchboard or for a single component breaker.",
+      "manufacturer": "Eaton",
+      "match_basis": "Evaluate every compatibility criterion whose requirement_parameter the requirement supplies. EXACT_MATCH only if the requirement names this manufacturer and product family. ACCEPTABLE_EQUIVALENT only if the category criterion and at least one technical criterion are evaluated and all evaluated criteria pass on verified attributes. If any applicable criterion references an unverified attribute, the result is MANUAL_CHECK. If a criterion fails on a verified attribute, this family is not a candidate.",
+      "oem_sku": "EATON-MAGNUM-PXR",
+      "product_family": "Magnum PXR low-voltage switchgear",
+      "public_reference": {
+        "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+        "publisher": "Eaton",
+        "title": "Magnum PXR low-voltage switchgear",
+        "url": "https://www.eaton.com/us/en-us/catalog/low-voltage-power-distribution-controls-systems/magnum-pxr-low-voltage-switchgear.html"
+      },
+      "reference_note": "The 600 V class is from Eaton's Magnum PXR switchgear page. Current, short-circuit, bus and listing values are from Eaton's front-access Magnum PXR page (up to 6000 A, 100 kA, silver-plated copper bus standard with tin optional, UL 1558). Eaton literature shows other Magnum PXR configurations with higher ratings; those are not recorded because the configuration they apply to was not confirmed.",
+      "unverified_attributes": [],
+      "verified_attributes": [
+        "bus_conductor_material",
+        "bus_plating_optional",
+        "bus_plating_standard",
+        "listing_standard",
+        "max_continuous_current_a",
+        "max_short_circuit_rating_ka",
+        "max_voltage_vac"
+      ]
+    },
+    {
+      "attribute_sources": {},
+      "attributes": {
+        "main_bus_rating_max_a": 6000,
+        "max_voltage_vac": 600
+      },
+      "category": "lv_switchboard",
+      "compatibility_criteria": [
+        {
+          "attribute": "category",
+          "operator": "==",
+          "requirement_parameter": "equipment_category",
+          "unit": null
+        },
+        {
+          "attribute": "max_voltage_vac",
+          "operator": ">=",
+          "requirement_parameter": "system_voltage_v",
+          "unit": "V"
+        },
+        {
+          "attribute": "max_short_circuit_rating_ka",
+          "operator": ">=",
+          "requirement_parameter": "sccr_ka",
+          "unit": "kA"
+        },
+        {
+          "attribute": "bus_conductor_material",
+          "operator": "==",
+          "requirement_parameter": "busbar_material",
+          "unit": null
+        },
+        {
+          "attribute": "main_bus_rating_max_a",
+          "operator": ">=",
+          "requirement_parameter": "main_bus_rating_a",
+          "unit": "A"
+        }
+      ],
+      "equivalence_scope": "Assembled low-voltage distribution switchboard. A switchboard is a different equipment class from metal-enclosed drawout power-circuit-breaker switchgear, so it is a candidate equivalent only for requirements whose equipment_category is lv_switchboard, never for an lv_switchgear lineup.",
+      "manufacturer": "Eaton",
+      "match_basis": "Evaluate every compatibility criterion whose requirement_parameter the requirement supplies. EXACT_MATCH only if the requirement names this manufacturer and product family. ACCEPTABLE_EQUIVALENT only if the category criterion and at least one technical criterion are evaluated and all evaluated criteria pass on verified attributes. If any applicable criterion references an unverified attribute, the result is MANUAL_CHECK. If a criterion fails on a verified attribute, this family is not a candidate.",
+      "oem_sku": "EATON-POW-R-LINE-C",
+      "product_family": "Pow-R-Line C general purpose distribution switchboards",
+      "public_reference": {
+        "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+        "publisher": "Eaton",
+        "title": "Pow-R-Line C general purpose distribution switchboard overview",
+        "url": "https://www.eaton.com/us/en-us/catalog/low-voltage-power-distribution-controls-systems/pow-r-line-c-switchboards.html"
+      },
+      "reference_note": "Pow-R-Line is a broad Eaton panelboard and switchboard brand; this entry is scoped to the Pow-R-Line C distribution switchboard (max 6000 A main bus, max 600 Vac). Short-circuit rating, bus material and listing standard were not confirmed. The Pow-R-Line XD compartmentalized switchboard is a separate product and is not merged into this entry.",
+      "unverified_attributes": [
+        "bus_conductor_material",
+        "listing_standard",
+        "max_short_circuit_rating_ka"
+      ],
+      "verified_attributes": [
+        "main_bus_rating_max_a",
+        "max_voltage_vac"
+      ]
+    },
+    {
+      "attribute_sources": {
+        "frame_current_max_a": {
+          "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+          "publisher": "Schneider Electric",
+          "title": "MasterPact MTZ Circuit Breakers",
+          "url": "https://www.se.com/us/en/work/products/explore/masterpact-mtz/"
+        },
+        "frame_current_min_a": {
+          "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+          "publisher": "Schneider Electric",
+          "title": "MasterPact MTZ Circuit Breakers",
+          "url": "https://www.se.com/us/en/work/products/explore/masterpact-mtz/"
+        }
+      },
+      "attributes": {
+        "frame_current_max_a": 6000,
+        "frame_current_min_a": 800,
+        "frame_size_count": 3
+      },
+      "category": "lv_power_circuit_breaker",
+      "compatibility_criteria": [
+        {
+          "attribute": "category",
+          "operator": "==",
+          "requirement_parameter": "equipment_category",
+          "unit": null
+        },
+        {
+          "attribute": "frame_current_max_a",
+          "operator": ">=",
+          "requirement_parameter": "breaker_frame_current_a",
+          "unit": "A"
+        },
+        {
+          "attribute": "max_interrupting_rating_ka_at_480v",
+          "operator": ">=",
+          "requirement_parameter": "interrupting_rating_ka",
+          "unit": "kA"
+        },
+        {
+          "attribute": "max_voltage_vac",
+          "operator": ">=",
+          "requirement_parameter": "system_voltage_v",
+          "unit": "V"
+        }
+      ],
+      "equivalence_scope": "Component level: an alternate main or feeder low-voltage power circuit breaker (air circuit breaker) inside an assembly. NOT an equivalent for an assembled switchgear lineup or switchboard; an assembly's short-circuit rating belongs to the tested assembly, not to a breaker family alone.",
+      "manufacturer": "Schneider Electric",
+      "match_basis": "Evaluate every compatibility criterion whose requirement_parameter the requirement supplies. EXACT_MATCH only if the requirement names this manufacturer and product family. ACCEPTABLE_EQUIVALENT only if the category criterion and at least one technical criterion are evaluated and all evaluated criteria pass on verified attributes. If any applicable criterion references an unverified attribute, the result is MANUAL_CHECK. If a criterion fails on a verified attribute, this family is not a candidate.",
+      "oem_sku": "SCHNEIDER-MASTERPACT-MTZ",
+      "product_family": "MasterPacT MTZ circuit breakers (UL/ANSI range)",
+      "public_reference": {
+        "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+        "publisher": "Schneider Electric",
+        "title": "MasterPacT MTZ Circuit Breakers - UL/ANSI",
+        "url": "https://www.se.com/us/en/product-range/65745-masterpact-mtz-circuit-breakers-ul-ansi/"
+      },
+      "reference_note": "Three frame sizes are from the UL/ANSI range page and 800-6000 A from Schneider Electric's MasterPact MTZ page. An interrupting range at 480 Vac and UL 489 / UL 1066 applicability appear only on a distributor listing, not a Schneider Electric source, so interrupting rating, voltage and listing stay unverified. The selection catalog 0614CT1701 (https://www.se.com/us/en/download/document/0614CT1701/) is the manufacturer source to confirm them.",
+      "unverified_attributes": [
+        "listing_standard",
+        "max_interrupting_rating_ka_at_480v",
+        "max_voltage_vac"
+      ],
+      "verified_attributes": [
+        "frame_current_max_a",
+        "frame_current_min_a",
+        "frame_size_count"
+      ]
+    },
+    {
+      "attribute_sources": {
+        "max_overcurrent_device_a": {
+          "accessed_or_version": "Digest Plus online catalog section",
+          "publisher": "Schneider Electric",
+          "title": "Schneider Electric Digest Plus - QED-2 low voltage switchboards",
+          "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17711_MAIN%20(bookmap)_0000065704.xml/$/_17711002_57266"
+        }
+      },
+      "attributes": {
+        "max_overcurrent_device_a": 5000,
+        "max_short_circuit_rating_ka": 200,
+        "max_voltage_vac": 600
+      },
+      "category": "lv_switchboard",
+      "compatibility_criteria": [
+        {
+          "attribute": "category",
+          "operator": "==",
+          "requirement_parameter": "equipment_category",
+          "unit": null
+        },
+        {
+          "attribute": "max_voltage_vac",
+          "operator": ">=",
+          "requirement_parameter": "system_voltage_v",
+          "unit": "V"
+        },
+        {
+          "attribute": "max_short_circuit_rating_ka",
+          "operator": ">=",
+          "requirement_parameter": "sccr_ka",
+          "unit": "kA"
+        },
+        {
+          "attribute": "bus_conductor_material",
+          "operator": "==",
+          "requirement_parameter": "busbar_material",
+          "unit": null
+        },
+        {
+          "attribute": "main_bus_rating_max_a",
+          "operator": ">=",
+          "requirement_parameter": "main_bus_rating_a",
+          "unit": "A"
+        }
+      ],
+      "equivalence_scope": "Assembled low-voltage distribution switchboard. A switchboard is a different equipment class from metal-enclosed drawout power-circuit-breaker switchgear, so it is a candidate equivalent only for requirements whose equipment_category is lv_switchboard, never for an lv_switchgear lineup.",
+      "manufacturer": "Schneider Electric",
+      "match_basis": "Evaluate every compatibility criterion whose requirement_parameter the requirement supplies. EXACT_MATCH only if the requirement names this manufacturer and product family. ACCEPTABLE_EQUIVALENT only if the category criterion and at least one technical criterion are evaluated and all evaluated criteria pass on verified attributes. If any applicable criterion references an unverified attribute, the result is MANUAL_CHECK. If a criterion fails on a verified attribute, this family is not a candidate.",
+      "oem_sku": "SCHNEIDER-QED-2",
+      "product_family": "Square D QED-2 low-voltage switchboards",
+      "public_reference": {
+        "accessed_or_version": "manufacturer document ML_Product_QED-2_One_Pager (PDF)",
+        "publisher": "Schneider Electric",
+        "title": "Square D QED-2 switchboard one-pager (Key ratings)",
+        "url": "https://download.se.com/files?amp&p_Doc_Ref=ML_Product_QED-2_One_Pager"
+      },
+      "reference_note": "Up to 600 VAC and max 200 kAIC are from Schneider Electric's QED-2 one-pager; overcurrent protection up to 5000 A is from the Digest Plus catalog. The QED-2 Rapide quick-ship sheet lists tin-plated aluminum bus and lower fault ratings for that restricted program only, so it is not used for the family. Bus material, main bus rating and listing standard for standard QED-2 configurations were not confirmed.",
+      "unverified_attributes": [
+        "bus_conductor_material",
+        "listing_standard",
+        "main_bus_rating_max_a"
+      ],
+      "verified_attributes": [
+        "max_overcurrent_device_a",
+        "max_short_circuit_rating_ka",
+        "max_voltage_vac"
+      ]
+    },
+    {
+      "attribute_sources": {
+        "compressor_type": {
+          "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+          "publisher": "Trane",
+          "title": "Water-Cooled Centrifugal Chillers (Asia Pacific - Philippines)",
+          "url": "https://www.trane.com/commercial/asia-pacific/ph/en/products-systems/chillers/water-cooled-centrifugal-chillers2.html"
+        },
+        "refrigerant_options": {
+          "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+          "publisher": "Trane",
+          "title": "Water-Cooled Centrifugal Chillers (Asia Pacific - Philippines)",
+          "url": "https://www.trane.com/commercial/asia-pacific/ph/en/products-systems/chillers/water-cooled-centrifugal-chillers2.html"
+        }
+      },
+      "attributes": {
+        "capacity_max_tons": 3950,
+        "capacity_min_tons": 200,
+        "compressor_type": "centrifugal",
+        "refrigerant_options": [
+          "R-1233zd(E)",
+          "R-514A"
+        ]
+      },
+      "category": "centrifugal_chiller",
+      "compatibility_criteria": [
+        {
+          "attribute": "category",
+          "operator": "==",
+          "requirement_parameter": "equipment_category",
+          "unit": null
+        },
+        {
+          "attribute": "capacity_min_tons",
+          "operator": "<=",
+          "requirement_parameter": "cooling_capacity_tons",
+          "unit": "ton"
+        },
+        {
+          "attribute": "capacity_max_tons",
+          "operator": ">=",
+          "requirement_parameter": "cooling_capacity_tons",
+          "unit": "ton"
+        },
+        {
+          "attribute": "refrigerant_options",
+          "operator": "contains",
+          "requirement_parameter": "refrigerant",
+          "unit": null
+        },
+        {
+          "attribute": "full_load_efficiency_kw_per_ton",
+          "operator": "<=",
+          "requirement_parameter": "max_full_load_kw_per_ton",
+          "unit": "kW/ton"
+        }
+      ],
+      "equivalence_scope": "Water-cooled centrifugal chiller unit (e.g. a ~2,000-ton chiller in a central plant). Candidate equivalent only for requirements whose equipment_category is centrifugal_chiller. Capacity is a family range; a specific selection still needs a manufacturer rating at the project's design conditions.",
+      "manufacturer": "Trane",
+      "match_basis": "Evaluate every compatibility criterion whose requirement_parameter the requirement supplies. EXACT_MATCH only if the requirement names this manufacturer and product family. ACCEPTABLE_EQUIVALENT only if the category criterion and at least one technical criterion are evaluated and all evaluated criteria pass on verified attributes. If any applicable criterion references an unverified attribute, the result is MANUAL_CHECK. If a criterion fails on a verified attribute, this family is not a candidate.",
+      "oem_sku": "TRANE-CENTRAVAC",
+      "product_family": "CenTraVac water-cooled centrifugal chillers",
+      "public_reference": {
+        "accessed_or_version": "manufacturer web page; content as confirmed during Spec 2 task 3.1",
+        "publisher": "Trane",
+        "title": "CenTraVac Water-Cooled Centrifugal Chillers (North America - Canada)",
+        "url": "https://www.trane.com/commercial/north-america/canada/en/products-systems/chillers/water-cooled-chillers/centrifugal-liquid-cooled-chillers.html"
+      },
+      "reference_note": "Trane's regional pages state different CenTraVac capacity ranges (120 to 2,000+ tons on a Latin America page, 150-4,000+ tons on an Asia-Pacific page, 200 to 3,950 tons on the North America (Canada) page). The North America range is recorded. Refrigerants R-514A and R-1233zd(E) are from the Asia-Pacific page. Full-load efficiency depends on selection and was not recorded.",
+      "unverified_attributes": [
+        "full_load_efficiency_kw_per_ton"
+      ],
+      "verified_attributes": [
+        "capacity_max_tons",
+        "capacity_min_tons",
+        "compressor_type",
+        "refrigerant_options"
+      ]
+    },
+    {
+      "attribute_sources": {
+        "refrigerant_options": {
+          "accessed_or_version": "Form 160.76-O1 (425)",
+          "publisher": "Johnson Controls",
+          "title": "Model YK Style H, with R-134a, R-513A, or R-1234ze Refrigerant Operations Guide (Form 160.76-O1)",
+          "url": "https://docs.johnsoncontrols.com/chillers/api/khub/documents/ptFrwCR8vKfS2WmvR73ZqA/content"
+        }
+      },
+      "attributes": {
+        "capacity_max_kw_th": 10500,
+        "capacity_max_tons": 3000,
+        "capacity_min_kw_th": 879,
+        "capacity_min_tons": 250,
+        "compressor_type": "centrifugal",
+        "refrigerant_options": [
+          "R-1234ze",
+          "R-134a",
+          "R-513A"
+        ]
+      },
+      "category": "centrifugal_chiller",
+      "compatibility_criteria": [
+        {
+          "attribute": "category",
+          "operator": "==",
+          "requirement_parameter": "equipment_category",
+          "unit": null
+        },
+        {
+          "attribute": "capacity_min_tons",
+          "operator": "<=",
+          "requirement_parameter": "cooling_capacity_tons",
+          "unit": "ton"
+        },
+        {
+          "attribute": "capacity_max_tons",
+          "operator": ">=",
+          "requirement_parameter": "cooling_capacity_tons",
+          "unit": "ton"
+        },
+        {
+          "attribute": "refrigerant_options",
+          "operator": "contains",
+          "requirement_parameter": "refrigerant",
+          "unit": null
+        },
+        {
+          "attribute": "full_load_efficiency_kw_per_ton",
+          "operator": "<=",
+          "requirement_parameter": "max_full_load_kw_per_ton",
+          "unit": "kW/ton"
+        }
+      ],
+      "equivalence_scope": "Water-cooled centrifugal chiller unit (e.g. a ~2,000-ton chiller in a central plant). Candidate equivalent only for requirements whose equipment_category is centrifugal_chiller. Capacity is a family range; a specific selection still needs a manufacturer rating at the project's design conditions.",
+      "manufacturer": "Johnson Controls (YORK)",
+      "match_basis": "Evaluate every compatibility criterion whose requirement_parameter the requirement supplies. EXACT_MATCH only if the requirement names this manufacturer and product family. ACCEPTABLE_EQUIVALENT only if the category criterion and at least one technical criterion are evaluated and all evaluated criteria pass on verified attributes. If any applicable criterion references an unverified attribute, the result is MANUAL_CHECK. If a criterion fails on a verified attribute, this family is not a candidate.",
+      "oem_sku": "YORK-YK",
+      "product_family": "YORK YK centrifugal liquid chillers",
+      "public_reference": {
+        "accessed_or_version": "Form 160.75-EG1 (1121)",
+        "publisher": "Johnson Controls",
+        "title": "YK Style G Centrifugal Liquid Chiller Engineering Guide (Form 160.75-EG1)",
+        "url": "https://docs.johnsoncontrols.com/chillers/api/khub/documents/xtvt31Ap7Ykiyu4GFigbrQ/content"
+      },
+      "reference_note": "The 250-3,000 ton (879-10,500 kW) range is from the YK Style G engineering guide. Refrigerant options are from the YK Style H operations guide title; availability can vary by style and region. Full-load efficiency depends on selection and was not recorded.",
+      "unverified_attributes": [
+        "full_load_efficiency_kw_per_ton"
+      ],
+      "verified_attributes": [
+        "capacity_max_kw_th",
+        "capacity_max_tons",
+        "capacity_min_kw_th",
+        "capacity_min_tons",
+        "compressor_type",
+        "refrigerant_options"
+      ]
+    }
+  ],
+  "identifier_note": "oem_sku is a project catalog FAMILY KEY (e.g. EATON-MAGNUM-PXR), not a manufacturer part number, catalog number, or SKU.",
+  "match_evaluation_note": "match_type is computed at runtime for a specific requirement; it is not stored per entry. A criterion is applicable when the requirement supplies its requirement_parameter. A family whose category differs, or whose verified attribute fails an applicable criterion, is not a candidate.",
+  "match_type_definitions": {
+    "ACCEPTABLE_EQUIVALENT": "A different manufacturer or product family whose category equals the requirement's equipment_category, with at least one technical (non-category) criterion evaluated and every applicable criterion passing on a verified attribute. Sharing an equipment category alone is never sufficient.",
+    "EXACT_MATCH": "The requirement names this manufacturer and product family, the equipment category matches, and every applicable compatibility criterion passes on a verified attribute.",
+    "MANUAL_CHECK": "Insufficient public evidence: an applicable criterion references an attribute in unverified_attributes, or no technical criterion could be evaluated. A human must confirm; an unverified attribute is never treated as zero or as satisfying the requirement."
+  },
+  "schema_version": 1,
+  "source_note": "Hand-authored catalog of real manufacturer product families. Attribute values were transcribed only from the manufacturer pages or documents cited per entry (public_reference, or attribute_sources where a value comes from a different source). No model numbers, SKUs, ratings, capacities or claims are invented. A value not confirmed from a manufacturer source is listed in unverified_attributes and omitted from attributes. Values are family-level marketing/catalog statements, not a configured product; a submittal must still confirm ratings for the specific configuration. The catalog is generated offline and needs no network access."
+}
