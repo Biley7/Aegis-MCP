@@ -4,6 +4,7 @@ import type { PipelineRunState, StageState, StageUiStatus } from "../hooks/usePi
 import type { RunDetailOut } from "../types/contracts";
 import Panel from "./ui/Panel";
 import VerdictBadge from "./ui/VerdictBadge";
+import { humanizeStageSummary } from "../lib/format";
 
 export type StepperViewId = "summary" | "bim" | "bids" | "schedule" | "hcail";
 
@@ -82,25 +83,22 @@ function formatElapsed(ms: number): string {
 }
 
 function VerdictSummary({ summary }: { summary: NonNullable<StageState["verdictSummary"]> }) {
-  const entries = Object.entries(summary);
-  if (entries.length === 0) return null;
+  const entries = Object.entries(summary).filter(([key]) => key.startsWith("verdict:"));
+  const labels = humanizeStageSummary(summary);
+  if (entries.length === 0 && labels.length === 0) return null;
   return (
     <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
-      {entries.map(([key, value]) => {
-        if (key.startsWith("verdict:")) {
-          return (
-            <span key={key} className="inline-flex items-center gap-1">
-              <VerdictBadge verdict={key.slice("verdict:".length)} />
-              <span className="num text-xs font-semibold text-ink">{String(value)}</span>
-            </span>
-          );
-        }
-        return (
-          <span key={key} className="text-xs text-secondary">
-            {key}: <span className="num text-ink">{String(value)}</span>
-          </span>
-        );
-      })}
+      {entries.map(([key, value]) => (
+        <span key={key} className="inline-flex items-center gap-1">
+          <VerdictBadge verdict={key.slice("verdict:".length)} />
+          <span className="num text-xs font-semibold text-ink">{String(value)}</span>
+        </span>
+      ))}
+      {labels.map((label) => (
+        <span key={label} className="num text-xs text-secondary">
+          {label}
+        </span>
+      ))}
     </div>
   );
 }
@@ -156,12 +154,12 @@ export default function PipelineStepper({ stages, run, phase, onNavigate, previe
                 type="button"
                 onClick={() => onNavigate(def.view)}
                 aria-current={running ? "step" : undefined}
-                className={`h-full w-full rounded-md border bg-panel p-3 text-left hover:bg-canvas focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${
+                className={`flex h-full w-full flex-col items-start justify-start rounded-md border bg-panel p-3 text-left hover:bg-canvas focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${
                   running ? "border-accent" : "border-border"
                 }`}
                 style={running ? { boxShadow: "inset 3px 0 0 var(--accent)" } : undefined}
               >
-                <div className="flex items-center justify-between gap-2">
+                <div className="flex w-full items-center justify-between gap-2">
                   <span className="num text-xs text-muted">{idx + 1}</span>
                   <StatusIcon status={st.status} />
                 </div>

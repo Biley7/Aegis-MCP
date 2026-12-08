@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { useAppState } from "../state/store";
+import { formatLatencyMs, formatUsd, titleCase } from "../lib/format";
 
 export const NOT_REPORTED = "not reported";
 
@@ -78,26 +79,30 @@ export default function TelemetryStrip() {
           )}
         </Item>
         <Item label="Latency">
-          {latency !== null ? <span className="num">{latency} ms</span> : absent()}
+          {latency !== null ? <span className="num tabular-nums">{formatLatencyMs(latency)}</span> : absent()}
         </Item>
         <Item label="Cost">
           {cost !== null ? (
-            <span className="num">
-              ${cost.toFixed(4)}
-              {run?.cost_status ? <span className="mono ml-1 text-muted">{run.cost_status}</span> : null}
+            <span className="num tabular-nums">
+              {formatUsd(cost)}
+              {run?.cost_status ? (
+                <span className="ml-1 text-muted">
+                  {run.cost_status === "zero_local" ? "Local Air-Gap" : titleCase(run.cost_status)}
+                </span>
+              ) : null}
             </span>
           ) : (
             absent()
           )}
         </Item>
         <Item label="Citations">
-          {provenanceCount !== null ? <span className="num">{provenanceCount}</span> : absent()}
+          {provenanceCount !== null ? <span className="num tabular-nums">{provenanceCount}</span> : absent()}
         </Item>
         <Item label="Hallucinations" note={hallucination !== null ? "validator-measured" : undefined}>
-          {hallucination !== null ? <span className="num">{hallucination}</span> : absent()}
+          {hallucination !== null ? <span className="num tabular-nums">{hallucination}</span> : absent()}
         </Item>
         <Item label="Gate">
-          {run?.gate_status ? <span className="mono">{run.gate_status}</span> : absent()}
+          {run?.gate_status ? <span>{titleCase(run.gate_status)}</span> : absent()}
         </Item>
       </dl>
     </div>

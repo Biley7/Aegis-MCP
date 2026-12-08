@@ -1,7 +1,7 @@
 import { ShieldAlert } from "lucide-react";
 import Banner from "./ui/Banner";
 import Panel from "./ui/Panel";
-import { formatUsd } from "../lib/format";
+import { formatRecommendation, formatUsd } from "../lib/format";
 import type { LeadTimeForecast, RunDetailOut, VendorLeveledBid } from "../types/contracts";
 
 export const GOVERNANCE_NOTICE =
@@ -93,11 +93,11 @@ export default function ExecutiveSummary({ run, preview }: ExecutiveSummaryProps
             <p className="mono text-lg text-ink">{vendorId}</p>
           )}
           <p className="mt-1 text-xs text-muted">
-            Machine action: <span className="mono">{run.recommended_action}</span>
+            Recommendation: {formatRecommendation(run.recommended_action)}
           </p>
         </Panel>
 
-        <Panel title="Cost relationship (as supplied by backend)">
+        <Panel title="Award Cost Breakdown">
           {costBids.length === 0 ? (
             <p className="text-sm text-secondary">No vendor cost data</p>
           ) : (
@@ -107,7 +107,6 @@ export default function ExecutiveSummary({ run, preview }: ExecutiveSummaryProps
               ))}
             </div>
           )}
-          <p className="mt-3 text-xs text-muted">Savings figure not provided by backend</p>
         </Panel>
 
         <Panel title="Max Schedule LD Exposure">

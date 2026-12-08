@@ -4,6 +4,7 @@ import Brand from "./Brand";
 import Button from "./ui/Button";
 import { useAppStore } from "../state/store";
 import { toggleTheme } from "../lib/theme";
+import { formatShortTimestamp, shortPackageLabel } from "../lib/format";
 import type { AegisMode, LlmBackend, PackageOut } from "../types/contracts";
 
 const PACKAGE_LABELS: Record<string, string> = {
@@ -169,7 +170,7 @@ export default function TopBar({ running, onRunAudit, onLoadRun, onPackageChange
               </option>
               {state.history.map(({ value }) => (
                 <option key={value.run_id} value={value.run_id}>
-                  {`${value.created_at} · ${value.gate_status} · ${value.run_id.slice(0, 8)}`}
+                  {`${formatShortTimestamp(value.created_at)} · ${shortPackageLabel(value.package_id)}`}
                 </option>
               ))}
             </select>
