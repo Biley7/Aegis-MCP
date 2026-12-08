@@ -1,25 +1,106 @@
-# AEGIS-PROCURE MCP
+<p align="center">
+  <img src="docs/assets/banner.png" alt="AEGIS-PROCURE MCP" width="100%">
+</p>
 
-Air-gapped, neuro-symbolic, BIM-linked procurement specialist suite. It exposes a deterministic procurement audit pipeline to an orchestrating agent as typed FastMCP tools and to human reviewers through a local Control Tower UI. Built for the Kaya AI Grand Challenge, Track 03 (Vertical Agents + Private Deployment).
+<p align="center">
+  <em>Air-gapped neuro-symbolic construction procurement &amp; BIM verification MCP suite built for Kaya AI's <strong>Amber</strong> orchestrator.</em>
+</p>
 
-Python package: `aegis_procure` (`src/aegis_procure/`). Python 3.11+, managed with `uv`.
+<p align="center">
+  <img alt="Kaya AI Track 03" src="https://img.shields.io/badge/Kaya%20AI-Track%2003-0b3d91?style=flat-square">
+  <img alt="Tests: 932 Passing" src="https://img.shields.io/badge/Tests-932%20Passing-2e7d32?style=flat-square">
+  <img alt="Air-Gap: Strict ($0.00/run)" src="https://img.shields.io/badge/Air--Gap-Strict%20(%240.00%2Frun)-111827?style=flat-square">
+  <img alt="Hallucinations: 0.0000" src="https://img.shields.io/badge/Hallucinations-0.0000-2e7d32?style=flat-square">
+  <img alt="MCP: stdio + /mcp" src="https://img.shields.io/badge/MCP-stdio%20%2B%20%2Fmcp-5b21b6?style=flat-square">
+  <img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-3776ab?style=flat-square">
+  <img alt="React + TypeScript" src="https://img.shields.io/badge/React%20%2B%20TypeScript-Control%20Tower-0369a1?style=flat-square">
+</p>
 
-## 1. Overview
+<p align="center">
+  <a href="#demo-video">Demo Video</a> &middot;
+  <a href="#research-backed-engineering-foundations">Research Foundations</a> &middot;
+  <a href="#architecture">Architecture</a> &middot;
+  <a href="#visual-tour">Visual Tour</a> &middot;
+  <a href="#mcp-tools">MCP Tools</a> &middot;
+  <a href="#benchmarks">Benchmarks</a> &middot;
+  <a href="#quickstart">Quickstart</a> &middot;
+  <a href="#provenance">Provenance</a>
+</p>
 
-The system audits a procurement package (specification, RFI addendum, vendor quotes, IFC model revisions, schedule) and produces a **machine recommendation**. It never produces an award.
+---
 
-- **Five typed FastMCP tools**, served over `stdio` and `streamable-http` (`src/aegis_procure/server.py`):
-  1. `audit_bim_and_submittal_compliance`
-  2. `level_bids_and_clarify`
-  3. `forecast_disruption_and_equivalents`
-  4. `vet_vendor_prequalification`
-  5. `run_procurement_pipeline` (runs the full fixed-order pipeline)
-- **Orchestrator:** Kaya AI's Amber is the intended MCP client. `amber_client_demo.py` is a stand-in MCP client that spawns the server over stdio with the MCP Python SDK.
-- **Fixed pipeline order:** Compliance, Bid Leveling and CNP, Schedule Risk and Equivalents, Vendor Pre-Qualification, Validator Service, H-CAIL Gate. An LLM cannot reorder or skip stages.
-- **Five-state verdicts:** every check emits one of `PASS | FAIL | ALERT | MANUAL_CHECK | NA`. Missing, corrupted or ambiguous evidence is never guessed.
-- **Machine recommendation versus human authorization.** The pipeline ends at the H-CAIL Gate with a status such as `RECOMMEND_AWARD` or `ESCALATE_MANUAL_CHECK` and a gate status of `PENDING_HUMAN_REVIEW`. A human reviewer must approve (or reject, or request clarification) through the H-CAIL review endpoint, and a separate final authorization step is allowed only after approval of a `RECOMMEND_AWARD` run. `MANUAL_CHECK`, `ALERT` and award recommendations always require a human. No LLM authorizes an award.
+## Demo Video
 
-## 2. Architecture
+<p align="center">
+  <a href="https://youtu.be/rTyGcJ3K-EU">
+    <img src="https://img.youtube.com/vi/rTyGcJ3K-EU/maxresdefault.jpg" alt="AEGIS-PROCURE MCP technical demo" width="80%">
+  </a>
+  <br>
+  <a href="https://youtu.be/rTyGcJ3K-EU"><strong>Watch Full Technical Demo on YouTube</strong></a>
+</p>
+
+The demo shows:
+
+- **Project Hyperion** (CSI Division 26 switchgear): BIM Rev A to Rev B delta, bid leveling and schedule-risk exposure on the seen package.
+- **Project Titan** (CSI Division 23 chillers): an unseen, out-of-distribution package run with no package-specific rules.
+- **REST-only H-CAIL authorization**: a human approves and authorizes over the Control Tower REST API, and the decision is sealed into a SHA-256 hash-chained audit trail that can be re-verified.
+
+---
+
+## The Problem: Why Naive LLM Procurement Agents Fail
+
+> *"An agent that says 'not sure — check with a human' saves millions over one that confidently guesses wrong."*
+
+| Concern | Naive Single-Prompt LLM | AEGIS-PROCURE MCP |
+|---|---|---|
+| Spec / BIM verification | Reads the spec as prose and judges compliance in free text. | Z3/Python compliance proofs and IfcOpenShell property-set diffs; every changed element keeps its IFC GUID. |
+| Missing / footnote pricing | Skips `TBD`, blank scope and Page 4 exclusions, or invents a number. | Plug costs from the local CWICR table, true landed cost from a bid-accounting solver, and a bounded two-round clarification for lines that stay ambiguous. |
+| Uncertainty handling | Always answers. | Five-state verdicts `PASS \| FAIL \| ALERT \| MANUAL_CHECK \| NA`. Missing or ambiguous evidence is never guessed. |
+| Citation integrity | Citations are unchecked text. | Every finding cites `doc_id`, `page_no`, `row_idx`, `bbox`, `ifc_guid`, `cwicr_id` or `oem_sku`; the Validator Service checks them against disk and downgrades failures to `ALERT`. |
+| Data privacy / cost | Sends bid and design data to a hosted API. | Strict air-gap guard blocks non-loopback network access (`AirGapViolationError`). Local execution cost is modeled at $0.00 per run. |
+| Award governance | May state an award. | MCP tools recommend only. Review and final authorization exist only on the REST API and need a human. |
+
+---
+
+## Research-Backed Engineering Foundations
+
+AEGIS-PROCURE is built on neuro-symbolic verification, multi-agent negotiation and formal evaluation methodology. Each pillar maps to code and to a specific procurement failure it prevents.
+
+| Pillar | Implementation | Failure prevented |
+|---|---|---|
+| **Neuro-Symbolic Verification (Epistemic Firewall)**, from Reliability-LLM | An AST-enforced boundary isolates LLM extraction from Z3 SMT proofs, IfcOpenShell BIM diffs and a fixed-seed 5,000-trial Monte Carlo over the CPM subgraph (`src/aegis_procure/solvers/`). | An LLM doing arithmetic, unit conversion or a compliance proof. |
+| **LLM-MR-CNP (Multi-Round Contract Net Protocol)** | Bounded two-round vendor clarification (`cfp`, `propose`, `refine`) over missing or ambiguous bid lines (`TBD`, blank scope, Page 4 exclusions). | An unresolved line priced by guesswork, or a clarification loop that never ends. |
+| **ARCHER Union Accuracy and Pareto framing** | Full-package Union Accuracy (A<sub>U</sub>) over seen (Div 26) and unseen out-of-distribution (Div 23) packages, with a Pareto view of cost and latency (`benchmarks/`). | Silent omissions that per-item accuracy hides. |
+| **H-CAIL (Human-Centered AI in the Loop)** | Hard authority split: MCP tools recommend only. Human review and final authorization happen over REST into a SHA-256 hash-chained SQLite audit trail. | A model authorizing an award, or an unreviewed `ALERT` or `MANUAL_CHECK`. |
+| **Grounded cost and citation verification (CWICR + Validator)** | Local planning rates plus deterministic disk-receipt verification. Citations that do not resolve are downgraded to `ALERT`. | Fabricated vendors, SKUs, IFC GUIDs, rates or source documents. |
+
+AORCHESTRA (curated `(Instruction, Curated_Context, Minimal_Tools, Model_Tier)` tuples per specialist) and MAS-DecStream (worker, service and support agent separation) also inform the design.
+
+> **Attribution note.** The repository records these works by name only; it contains no bibliographic entries, so none are reproduced here. They are architectural inspiration. The project claims no affiliation with their authors and no experimental validation of those works. The only external data reference in the repository is the DDC-CWICR dataset structure ([upstream](https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR)), see [Provenance](#provenance).
+
+---
+
+## Architecture
+
+<p align="center">
+  <img src="docs/assets/01-epistemic-firewall.png" alt="Epistemic firewall architecture" width="100%">
+  <br>
+  <sub><strong>Epistemic firewall.</strong> LLMs extract, draft and summarize. Solvers calculate and prove. The Validator checks citations, and the H-CAIL gate hands the decision to a human.</sub>
+</p>
+
+The pipeline runs six stages in a fixed order. An LLM cannot reorder or skip a stage.
+
+| # | Stage | Role |
+|---|---|---|
+| 1 | BIM & Compliance | Clause precedence, Z3 compliance proofs, IFC Rev A to Rev B property-set and quantity diff. |
+| 2 | Bid Leveling & CNP | CWICR plug costs, landed cost, bounded two-round clarification. |
+| 3 | Schedule Risk & OEM | Monte Carlo P50/P80/P95 slip, LD exposure, grounded OEM equivalents. |
+| 4 | Vendor Prequalification | Deterministic scoring from the local registry; the final verdict uses the five-state contract. |
+| 5 | Citation Validator | Checks every citation against disk and downgrades invalid findings to `ALERT`. |
+| 6 | H-CAIL Gate | Emits `RECOMMEND_AWARD`, `HOLD_FOR_CLARIFICATION` or `ESCALATE_MANUAL_CHECK`, always pending human review. |
+
+<details>
+<summary>Mermaid architecture flowchart (text-native)</summary>
 
 ```mermaid
 flowchart TB
@@ -66,119 +147,196 @@ flowchart TB
     HG --> STORE
 ```
 
-**Epistemic firewall.** LLMs may only extract structured information, draft clarifications and synthesize evidence-grounded rationale. Arithmetic, unit conversion, engineering inequalities, bid accounting, the fixed-seed 5,000-trial Monte Carlo (P50/P80/P95), liquidated-damages exposure and compliance proofs run in `src/aegis_procure/solvers/`, which does not import or call any LLM. Every finding must cite a verifiable source identifier (`doc_id`, `page_no`, `row_idx`, `bbox`, `ifc_guid`, `cwicr_id` or `oem_sku`), and the Validator Service checks citations.
+</details>
 
-**Architectural and research foundations.** The design draws on the following ideas. They are used as architectural inspiration only. This project claims no affiliation with their authors and no experimental validation of those works.
+---
 
-| Foundation | How it informs the design |
-|---|---|
-| Reliability-LLM | Strict separation of LLM extraction from deterministic calculation. |
-| ARCHER | Fixed execution order and the five-state verdict space; union-accuracy style benchmark. |
-| AORCHESTRA | Each specialist gets an explicit `(Instruction, Curated_Context, Minimal_Tools, Model_Tier)` tuple. |
-| MAS-DecStream / LLM-MR-CNP | Bounded two-round clarification (`cfp`, `propose`, `refine`) and worker, service and support agent separation. |
-| H-CAIL | Human authorization gate for high-stakes and uncertain outcomes. |
+## Visual Tour
 
-## 3. Quickstart
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/assets/02-control-tower-overview.png" alt="Control Tower overview">
+      <br><sub><strong>Control Tower.</strong> Strict air-gapped mode ($0.00/run) and six-stage SSE pipeline telemetry.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/assets/03-package-a-bim-bids.png" alt="Package A BIM and bids">
+      <br><sub><strong>Project Hyperion (Div 26 switchgear).</strong> BIM Rev A to Rev B delta, and the VoltCore $1.14M to $1.66M plug-cost trap against Apex at $1.38M.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/assets/04-schedule-oem-risk.png" alt="Schedule and OEM risk">
+      <br><sub><strong>5,000-trial Monte Carlo schedule risk.</strong> Meridian carries about $6.0M of LD exposure; OEM equivalents (Eaton, ABB) come from the grounded local catalog.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/assets/05-package-b-ood-alert.png" alt="Package B unseen OOD alert">
+      <br><sub><strong>Unseen Project Titan (Div 23 chillers).</strong> No hardcoded rules. Missing Chiller CH-3 capacity raises <code>ALERT</code> and the run ends <code>ESCALATED — NO AWARD</code>.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/assets/06-hcail-audit-trail.png" alt="H-CAIL audit trail">
+      <br><sub><strong>H-CAIL human authority gate.</strong> Verified citations, then REST-only human Approve and Authorize sealed into a SHA-256 hash chain.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/assets/07-archer-pareto.png" alt="ARCHER Pareto view">
+      <br><sub><strong>ARCHER Union Accuracy and Pareto cost profiles.</strong> 29.33% for the naive baseline against 100% for the deterministic harness, across seen and unseen packages.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/assets/08-mcp-and-tests.png" alt="FastMCP integration and tests">
+      <br><sub><strong>Live FastMCP integration and test rigor.</strong> Five Amber tools registered in Kiro, and 932 tests passed under <code>AEGIS_AIRGAP_STRICT=1</code>.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/assets/09-firewall-code-proof.png%20.png" alt="Epistemic firewall code proof">
+      <br><sub><strong>Code-level epistemic firewall.</strong> Frozen five-state <code>Verdict</code> contracts and an automated AST guard that forbids LLM imports inside solvers.</sub>
+    </td>
+  </tr>
+</table>
 
-Prerequisites: `uv`, Node.js and npm. Nothing is downloaded at run time in strict air-gap mode, so the Python environment (`uv sync`) and UI dependencies must be installed beforehand.
+---
 
-### Backend (strict air-gap)
+## MCP Tools
 
-```bash
-./run_airgapped.sh                              # deterministic_test backend (default)
-./run_airgapped.sh --backend deterministic_test
-./run_airgapped.sh --backend live               # needs local Ollama with gemma4:e4b and qwen3.5
-./run_airgapped.sh --port 8000 --skip-benchmark
+Five FastMCP tools (`src/aegis_procure/server.py`) are served over `stdio` and Streamable HTTP. All five are read-only and idempotent (`readOnlyHint`, `idempotentHint`) and take one argument, `package`: a package directory name under the data directory.
+
+| Tool | Input | Output | Scope |
+|---|---|---|---|
+| `audit_bim_and_submittal_compliance` | `package: str` | `ComplianceToolResult` (`package_id`, `report`) | Clause precedence, Z3 verdicts per clause, IFC revision changes with GUIDs. Ungated specialist output. |
+| `level_bids_and_clarify` | `package: str` | `BidLevelingToolResult` (`package_id`, `report`) | CWICR-grounded plug costs, true landed cost, at most two CNP clarification rounds. Unresolved prices stay unresolved. Ungated. |
+| `forecast_disruption_and_equivalents` | `package: str` | `ScheduleRiskToolResult` (`package_id`, `report`) | Fixed-seed 5,000-trial Monte Carlo P50/P80/P95, LD exposure = max(0, P80 slip days) x LD per day, grounded OEM equivalents. Ungated. |
+| `vet_vendor_prequalification` | `package: str` | `PrequalificationToolResult` (`package_id`, `report`) | Deterministic registry scoring; missing or conflicting evidence yields `ALERT` or `MANUAL_CHECK`. Ungated. |
+| `run_procurement_pipeline` | `package: str` | `PipelineToolResult` (`result`, `summary`) | Full fixed six-stage pipeline with Validator and H-CAIL gate. Returns a recommendation, never an award. |
+
+> **Governance.** None of the five MCP tools can authorize an award. Human review (`POST /api/runs/{run_id}/hcail-decision`) and final authorization (`POST /api/runs/{run_id}/authorize`) exist only on the Control Tower REST API. Final authorization is allowed only after a human approval of a `RECOMMEND_AWARD` run.
+
+<details>
+<summary>Client configuration for Amber, Kiro and Claude Desktop (stdio)</summary>
+
+```json
+{
+  "mcpServers": {
+    "aegis-procure": {
+      "command": "uv",
+      "args": ["run", "--directory", "/absolute/path/to/Aegis-MCP", "aegis-mcp"],
+      "env": {
+        "AEGIS_MODE": "airgapped",
+        "AEGIS_AIRGAP_STRICT": "1",
+        "AEGIS_LLM_BACKEND": "deterministic_test"
+      }
+    }
+  }
+}
 ```
 
-The script exports `AEGIS_MODE=airgapped` and `AEGIS_AIRGAP_STRICT=1`, checks the environment and datasets, runs the benchmark (unless skipped), then starts `aegis-api` on `127.0.0.1` (default port 8000). It never switches backend on failure. `AEGIS_PREFLIGHT_ONLY=1 ./run_airgapped.sh` runs the checks and exits.
+Streamable HTTP is available at `http://127.0.0.1:8000/mcp` when the API is running (use exactly `/mcp`), or from the standalone server with `uv run aegis-mcp --transport streamable-http` (default `127.0.0.1:8765`).
 
-The same process mounts the MCP streamable-HTTP endpoint at `/mcp`. A standalone MCP server is available through `uv run aegis-mcp` (`--transport stdio|streamable-http`).
+</details>
 
-### Control Tower UI
+---
+
+## Case Studies: Seen vs. Unseen Generalization
+
+| | Project Hyperion | Project Titan |
+|---|---|---|
+| Package | `package_a_switchgear` | `package_b_chiller_ood` |
+| CSI division | 26 (switchgear) | 23 (chillers), out of distribution |
+| Vendor quotes | 4 | 3 |
+| Verified citations | 150 of 150 | 111 of 111 |
+| Hallucinations | 0 | 0 |
+| Gate outcome (deterministic harness) | `RECOMMEND_AWARD`, pending human review | `ESCALATE_MANUAL_CHECK`, pending human review |
+| Injected fake references | 5 of 5 flagged invalid and downgraded to `ALERT` | 5 of 5 flagged invalid and downgraded to `ALERT` |
+| Zero-hardcoding guard | Static tests fail if specialist, server or benchmark source contains package, vendor or document literals. | Same guards apply; Titan needed no package-specific code. |
+
+Fake-reference injection (a fabricated OEM SKU, IFC GUID, CWICR id, document id and page number) is covered by `tests/test_validator_service.py` on both packages. Static guards: `tests/test_compliance_agent.py`, `test_bid_leveling_agent.py`, `test_prequal_agent.py`, `test_risk_equivalents_agent.py`, `test_mcp_contracts.py`, `test_benchmark.py` and `test_spec3_boundaries.py`.
+
+---
+
+## Benchmarks
+
+Source: `benchmarks/results.json` (schema 1, generated `2026-12-06T11:10:52Z`, digest `86be69a1...e7b61`). Full report: [`benchmarks/BENCHMARK_REPORT.md`](benchmarks/BENCHMARK_REPORT.md).
+
+| Profile | Package A (Div 26) | Unseen Package B (Div 23) | Aggregate | Hallucination rate | Modeled cost / run |
+|---|---|---|---|---|---|
+| `naive_single_prompt` | 29.27% | 29.41% | 29.33% | 0.0000 (not applicable, no citations) | $0.0000 |
+| `aegis_airgapped_local` | 100.00% | 100.00% | 100.00% | 0.0000 (0 / 261) | $0.0000 |
+| `aegis_cloud_frontier` | 100.00% | 100.00% | 100.00% | 0.0000 (0 / 261) | $0.0637 |
+| `aegis_hybrid_pareto` | 100.00% | 100.00% | 100.00% | 0.0000 (0 / 261) | $0.0200 |
+
+Values are ARCHER Union Accuracy (A<sub>U</sub>). Aggregate is the micro average across packages.
+
+> **Disclosure: deterministic harness verification.** These results come from the `deterministic_test` backend on synthetic fixtures. Cost and latency are modeled from `benchmarks/modeled_assumptions.json`, not measured or billed. The run verifies pipeline determinism and harness scoring, not live LLM quality. The three `aegis_*` profiles are equal on accuracy by construction. The naive baseline has no citations, so its 0.0000 hallucination rate is a placeholder.
+
+Engineering rigor:
+
+- 932 pytest tests pass under `AEGIS_MODE=airgapped AEGIS_AIRGAP_STRICT=1` (225 Spec 1, 433 Spec 2, 274 Spec 3), with no failures or skips in the Spec 4 gate run.
+- 65 files are Ruff-formatted (`ruff format --check`).
+- 30 of 30 live API and Vite-proxy smoke checks pass (`ui/scripts/smoke-api.mjs`; 28 of 28 direct to the API).
+- Not verified: live Ollama inference, any cloud inference, Docker builds, and incremental SSE delivery through the Vite proxy.
+
+---
+
+## Quickstart
+
+Prerequisites: `uv`, Node.js and npm. Install dependencies first (`uv sync`, `cd ui && npm install`); strict mode never downloads at run time.
+
+**macOS / Linux: air-gapped backend and `/mcp`**
+
+```bash
+./run_airgapped.sh --backend deterministic_test --skip-benchmark
+```
+
+**Windows PowerShell: backend**
+
+```powershell
+$env:AEGIS_MODE = "airgapped"
+$env:AEGIS_AIRGAP_STRICT = "1"
+$env:AEGIS_LLM_BACKEND = "deterministic_test"
+$env:HF_HUB_OFFLINE = "1"
+uv run aegis-api --host 127.0.0.1 --port 8000
+```
+
+**Control Tower frontend** (start the backend on port 8000 first; open `http://localhost:5173`, not `127.0.0.1`)
 
 ```bash
 cd ui && npm install && npm run dev
 ```
 
-Vite serves on `localhost` (it bound to `[::1]` in verification, so use `http://localhost:<port>`, not `127.0.0.1`). The dev server proxies `/api` to `http://127.0.0.1:8000`, so start the backend on port 8000 first. If the backend is unreachable, the UI shows the banner "Backend offline - viewing fixture preview" and renders clearly labeled illustrative fixtures (`ILLUSTRATIVE FIXTURE`). Fixtures are invented, the preview audit trail is empty, and the UI never shows "Chain Verified" in preview. Use Reconnect to return to live data.
-
-Views: pipeline stepper (six stages, live over SSE), BIM compliance, bid leveling matrix with CNP drawer, schedule risk and OEM equivalents, H-CAIL gate panel (review, then final authorization), audit timeline, provenance drawer and citation popovers, telemetry strip, executive summary, and the benchmark Pareto view.
-
-### Amber MCP client demo
+**Amber stdio MCP client demo**
 
 ```bash
 uv run python amber_client_demo.py                                  # Package A
 uv run python amber_client_demo.py --package package_b_chiller_ood  # Package B
-uv run python amber_client_demo.py --json > result.json
 ```
 
-The demo launches the server as a child process over stdio, lists the five tools, calls `run_procurement_pipeline` and prints the audit report. It defaults to `AEGIS_MODE=airgapped`, `AEGIS_AIRGAP_STRICT=1`, `AEGIS_LLM_BACKEND=deterministic_test`.
-
-### Packages
-
-- **Package A** (`data/package_a_switchgear/`): switchgear, with IFC revisions A and B, specification, RFI addendum, four vendor quotes and a schedule.
-- **Package B** (`data/package_b_chiller_ood/`): unseen out-of-distribution chiller package, with three vendor quotes.
-
-Run either from the UI package selector, from `POST /api/pipeline/run` or `POST /api/pipeline/run/stream` (SSE), or through the demo with `--package`.
-
-**Custom packages.** `GET /api/packages` discovers packages from the data directory. A custom package therefore needs to be a folder under `data/` that the discovery and dataset validation accept, in the same layout as the two packages above (specification and addendum PDFs, `quotes/` PDFs, IFC revision files, `schedule_cpm.json`, `y_gold.json`). Package names are validated against the discovered list. No upload endpoint exists, and the vendor registry and OEM catalog (`data/vendor_prequal_registry.json`, `data/oem_equivalents.json`) are shared files.
-
-### Live Ollama diagnostic (not run in this project's final gate)
+**Full air-gapped test suite and live Ollama verification**
 
 ```bash
-uv run python scripts/verify_live_ollama.py [--package PACKAGE_ID]
+AEGIS_MODE=airgapped AEGIS_AIRGAP_STRICT=1 uv run pytest tests/ -q
+uv run python scripts/verify_live_ollama.py   # needs local Ollama with gemma4:e4b and qwen3.5
 ```
 
-Runs the six-stage pipeline against local Ollama under strict air-gap with the live backend and reports what happened. Exit codes: 0 live execution observed, 2 usage error, 3 Ollama unreachable, 4 model missing, 5 pipeline failure. It is available but was **not run** during verification of this project.
+<details>
+<summary>Running on custom unseen packages</summary>
 
-## 4. Verified results
+`GET /api/packages` discovers packages at call time. Add a folder under `data/` in the same layout as the two shipped packages: specification and addendum PDFs, `quotes/` PDFs, IFC revision files, `schedule_cpm.json` and `y_gold.json`. The package then appears in the UI selector, in `POST /api/pipeline/run`, and as a valid `package` argument for the MCP tools, with no code change. There is no upload endpoint, and `data/vendor_prequal_registry.json` and `data/oem_equivalents.json` are shared files.
 
-Measured during the Spec 4 Verification Gate, from commands run and files read.
+</details>
 
-| Check | Result |
-|---|---|
-| Backend tests, `uv run pytest tests/ -q` (strict air-gap, `deterministic_test`) | `932 passed, 1 warning in 253.15s (0:04:13)`; no failures, no skips. The warning is a third-party `DeprecationWarning`. |
-| Frontend `npx tsc --noEmit` | exit 0 |
-| Frontend `npm run build` | exit 0 |
-| API smoke test (`ui/scripts/smoke-api.mjs`), direct to API | 28 passed, 0 failed |
-| API smoke test through the Vite `/api` proxy | 30 passed, 0 failed |
-| `AEGIS_PREFLIGHT_ONLY=1 ./run_airgapped.sh` | exit 0, `PREFLIGHT OK` |
+---
 
-The smoke test covered health, packages, provenance, benchmarks, SSE runs for Package A and B (13 frames each), run retrieval and history, audit trail, review then authorize, and error shapes. Not verified: incremental (non-burst) SSE delivery through the proxy, and the exact SIGTERM exit code of the API.
+## Provenance
 
-### Benchmark (`benchmarks/results.json`, `benchmarks/BENCHMARK_REPORT.md`)
+- **Synthetic procurement fixtures.** Specifications, RFIs, vendor quotes, IFC models and schedules are generated by `data/generate_datasets.py`. They are not real projects.
+- **CWICR rates are derived.** Identifiers use the project namespace `AEGIS-CWICR-DIV{23|26}-NNN` (`is_source_native_id = 0`). They are not official DDC-CWICR codes, and rates are project-modeled planning values. The table layout follows the public DDC-CWICR dataset; no upstream data is copied. See [`data/CWICR_PROVENANCE.md`](data/CWICR_PROVENANCE.md).
+- **Vendor registry is synthetic.** `data/vendor_prequal_registry.json` describes no real vendors or decisions.
+- **OEM equivalents.** 7 of 8 catalog families carry unverified attributes. Unverified attributes are never treated as verified and resolve to `MANUAL_CHECK`.
+- **Limits.** No authentication: reviewer and authorizer identities are self-reported and the API is for local use. Authorizer notes are stored outside the hash chain.
 
-**Deterministic harness verification. Cost and latency are modeled, not measured. This verifies the harness, not model quality. The `aegis_*` profiles are equal by construction.**
-
-Backend `deterministic_test`; `cost_basis` and `latency_basis` are `modeled` for all profiles; generated `2026-12-06T11:10:52Z`. Aggregate over Package A and Package B.
-
-| Profile | Union accuracy | Modeled avg cost (USD) | Modeled avg latency (ms) | Verified / total citations | Hallucination rate |
-|---|---|---|---|---|---|
-| `naive_single_prompt` (baseline) | 0.2933 | 0.0 | 800 | 0 / 0 | 0.0 (placeholder, `not_applicable_deterministic_baseline`) |
-| `aegis_airgapped_local` | 1.0 | 0.0 | 157500 | 261 / 261 | 0.0 |
-| `aegis_cloud_frontier` | 1.0 | 0.0637 | 33500 | 261 / 261 | 0.0 |
-| `aegis_hybrid_pareto` | 1.0 | 0.02 | 167500 | 261 / 261 | 0.0 |
-
-- Air-gapped execution cost is reported as `0.0` USD (`cost_status` `zero_local`), a modeled assumption.
-- Cloud and hybrid costs are computed from assumptions in `benchmarks/modeled_assumptions.json` (modeled `gemini-2.5-flash` and `gemini-2.5-pro`), not from any Gemini API charge.
-- Hallucination rate for `aegis_*` profiles is invalid citations over total citations as judged by the Validator Service. The naive baseline has no citations, so its rate is not applicable.
-- The Pareto frontier lists `aegis_airgapped_local`, `aegis_cloud_frontier` and `naive_single_prompt` as optimal and `aegis_hybrid_pareto` as dominated by `aegis_airgapped_local`. Because accuracy is 1.0 by construction in deterministic mode, this is not a model-quality comparison.
-
-## 5. Data provenance and limitations
-
-- **CWICR rates are derived planning values.** `data/cwicr_rates.sqlite` is generated offline by `data/generate_datasets.py`. Identifiers use the project namespace `AEGIS-CWICR-DIV{23|26}-NNN` (`is_source_native_id = 0`) and are not official DDC-CWICR codes. Rates are project-modeled, not published CWICR rates. See `data/CWICR_PROVENANCE.md`.
-- **Vendor registry is synthetic.** `data/vendor_prequal_registry.json` and the vendor quotes are generated fixtures, not real vendors or real decisions.
-- **OEM equivalents are partly unverified.** In `data/oem_equivalents.json`, 7 of 8 families carry attributes marked unverified (as also reported by the provenance endpoint's `families_with_unverified_attributes`). Unverified attributes are never treated as verified and resolve to `MANUAL_CHECK`.
-- **Deterministic harness versus live inference.** All reported results come from the deterministic backend (fixtures). Live Ollama inference was not exercised for these results.
-- **Not verified in this project:** live Ollama (including `scripts/verify_live_ollama.py`), Gemini or any cloud inference, and Docker. `docker build` and `docker compose` were never run.
-- **Air-gap limits.** Strict mode blocks non-loopback outbound connections (`AirGapViolationError`), and the API binds `127.0.0.1`. The Docker `airgapped` profile publishes no ports, so the API is not reachable from the host in that profile. Strict mode does not sandbox the process beyond the in-process network guard.
-- **No authentication.** Reviewer and authorizer identities are self-reported and unauthenticated. The API is intended for local use only.
-- **Authorizer notes are outside the hash chain.** The `FINAL_AUTHORIZATION` audit event does not hash the notes; they are stored in `human_decision.final_authorization.notes`, and the UI labels them accordingly.
-- **Fields not exposed by the API.** The pipeline result does not carry the BIM structured diff (`BimDiffDelta`), the Z3 proof, savings figures or per-field confidence, so the UI does not display them.
-- **Benchmark figures are modeled.** Cost and latency come from assumptions, and the synthetic fixtures are not real-world measurements.
-
-## Repository layout
+<details>
+<summary>Repository structure</summary>
 
 ```text
 src/aegis_procure/   contracts, config, ingestion, solvers, specialists, services, server, api, pipeline
@@ -187,4 +345,14 @@ benchmarks/          ARCHER harness, results.json, BENCHMARK_REPORT.md
 ui/                  Control Tower (React, Vite, Tailwind, Recharts)
 scripts/             verify_live_ollama.py
 tests/               backend test suite
+docs/assets/         README images
 ```
+
+</details>
+
+---
+
+<p align="center">
+  <strong>Binayak Roy</strong> &amp; <strong>Dighal Saha</strong><br>
+  Kaya AI Grand Challenge (Track 03: Vertical Agents, Student Division)
+</p>
